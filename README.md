@@ -15,6 +15,7 @@ an algorithm group them by topic, and counted. It is an update of Kirchner et al
 **Also start here:**
 
 - Read the paper: [`paper/field-overview-2026.pdf`](paper/field-overview-2026.pdf)
+- Get the dataset: [`data/ai_safety_publications_2026.csv`](data/ai_safety_publications_2026.csv), one row per publication. It opens in Excel, pandas or R.
 - Explore the field in 3D: download [`figures/explorer_3d_k9.html`](figures/explorer_3d_k9.html) and open it in a browser. Every dot is a publication.
 
 ## What we found
@@ -23,6 +24,37 @@ an algorithm group them by topic, and counted. It is an update of Kirchner et al
 2. **The field became empirical.** Up to 2022 it was mostly agent foundations and arguments about AI risk. In 2026, 80% of publications are empirical work such as LLM evaluations, jailbreak defenses and mechanistic interpretability.
 3. **Almost everyone is new.** 86% of the authors who published in 2025–2026 had never published in AI safety before.
 4. **The field moved to the arXiv.** In 2022, 85% of publications were forum posts. In 2026, 73% are arXiv papers.
+
+## The dataset in one file
+
+[`data/ai_safety_publications_2026.csv`](data/ai_safety_publications_2026.csv) is the dataset the paper analyzes:
+23,878 AI safety publications, one per row.
+
+| Column | Meaning |
+| --- | --- |
+| `id` | Our identifier: the source, then the source's own ID (for example `arxiv:2412.14093`). |
+| `source` | Where it was published: arXiv, LessWrong, Alignment Forum, Blog, 80,000 Hours or Alignment Newsletter. A post that is on both the Alignment Forum and LessWrong is listed as Alignment Forum. |
+| `title` | Title of the paper or post. |
+| `authors` | Author names, separated by `; `. Forum usernames are replaced by real names where we could match them. |
+| `date` | Publication date (`YYYY-MM-DD`). Empty for 44 publications with no date. |
+| `url` | Link to the publication. |
+| `classifier_score` | The classifier's score between 0 and 1 that this is AI safety research. Everything in the file passed the cutoff (0.8 for the arXiv, 0.65 for the rest). |
+| `area` | Research area, 1 to 9, from k-means. The numbers match the paper. |
+| `area_name` | Name of the area, for example "Mechanistic interpretability". |
+| `map_x`, `map_y` | Position on the 2D map in the paper's Fig. 1. Publications on similar topics are close together. |
+
+For example, to count publications per area and year in Python:
+
+```python
+import pandas as pd
+
+df = pd.read_csv("data/ai_safety_publications_2026.csv")
+df["year"] = df["date"].str[:4]
+print(df.groupby(["year", "area_name"]).size().unstack(fill_value=0).tail())
+```
+
+The file has titles and links, not the text of the publications. The scraped text is in `data/raw/`, described
+below. `scripts/corpus/make_dataset.py` rebuilds the file from the other data.
 
 ## How it works
 
@@ -114,6 +146,11 @@ Each figure in the paper comes from one script in `scripts/analysis/`:
 
 After redrawing, `python scripts/analysis/copy_figures_to_paper.py` copies the paper's figures into
 `paper/figures/`.
+
+## License
+
+The code is released under the MIT license (see [`LICENSE`](LICENSE)). The scraped papers and posts in `data/raw/`
+belong to their authors and stay under their original terms.
 
 ## Citation
 
