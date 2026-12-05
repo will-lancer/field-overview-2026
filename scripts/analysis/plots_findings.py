@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Highlight figures for the findings the paper leads with, on the headline corpus
-(in_jev minus count_exclude: 23,878 counted items). Areas: k-means k = 9, numbered and coloured as in the 3D explorer
+(in_jev minus count_exclude: 23,881 counted items). Areas: k-means k = 9, numbered and coloured as in the 3D explorer
 and the Kirchner gallery. Authors: scripts/analysis/authors_common.py.
   h1 leaders then and now       h2 largest area each year       h3 year-over-year growth and arXiv share
   h4 growth 2022 -> 2026         h5 topics that appeared / faded  h6 two author communities
