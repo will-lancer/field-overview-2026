@@ -128,29 +128,29 @@
  },
  "replication2022": {
   "0": {
-   "kirchner_cluster": 2,
-   "name": "Alignment foundations",
-   "kirchner_n": 988
+   "kirchner_cluster": 4,
+   "name": "AI governance",
+   "kirchner_n": 383
   },
   "1": {
-   "kirchner_cluster": 3,
-   "name": "Tool alignment",
-   "kirchner_n": 593
-  },
-  "2": {
    "kirchner_cluster": 1,
    "name": "Agent alignment",
    "kirchner_n": 567
   },
-  "3": {
+  "2": {
    "kirchner_cluster": 5,
    "name": "Value alignment",
    "kirchner_n": 670
   },
+  "3": {
+   "kirchner_cluster": 2,
+   "name": "Alignment foundations",
+   "kirchner_n": 988
+  },
   "4": {
-   "kirchner_cluster": 4,
-   "name": "AI governance",
-   "kirchner_n": 383
+   "kirchner_cluster": 3,
+   "name": "Tool alignment",
+   "kirchner_n": 593
   }
  },
  "9_kirchner": {

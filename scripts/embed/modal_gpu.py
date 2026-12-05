@@ -6,6 +6,7 @@ Usage (from field-overview-2026/):
   modal run scripts/embed/modal_gpu.py --stage all
   modal run scripts/embed/modal_gpu.py --stage final     # final k-means (k = 5, 9), both corpus versions
   modal run scripts/embed/modal_gpu.py --stage maps      # UMAP 2D/3D (nn 250), HDBSCAN check, 2022 SPECTER replication
+  modal run scripts/embed/modal_gpu.py --stage replication   # only the 2022 SPECTER replication
 Input:  data/embeddings/embed_input.jsonl.gz (28,948 union items), uploaded to the Modal volume "field-overview-2026".
 Output: data/embeddings/ (emb_*.npy fp16, L2-normalized; uids.json; bakeoff.json; umap_sweep.csv;
         kmeans_sweep.csv; umap2d_*.npy for seed 0).
@@ -282,12 +283,14 @@ def main(stage: str = "all"):
         res = dict(zip(("in_jev", "in_kirchner"), final_kmeans.map([win] * 2, ["in_jev", "in_kirchner"], [[5, 9]] * 2)))
         (LOCAL_OUT / f"kmeans_labels_{win}.json").write_text(json.dumps(res))
         print("final k-means done", flush=True)
-    if stage in ("maps", "final+maps"):
+    if stage in ("maps", "final+maps", "replication"):
         rows = [json.loads(l) for l in gzip.open(LOCAL_IN, "rt")]
         meta = json.loads(pathlib.Path("data/corpus/replication_mask.json").read_text())
         jobs = [("jasper", "in_jev", [r["in_jev"] for r in rows], (), True),
                 ("jasper", "in_kirchner", [r["in_kirchner"] for r in rows], (), True),
                 ("specter", "replication2022", meta["mask"], (5,), False)]
+        if stage == "replication":
+            jobs = jobs[2:]
         for (emb, name, *_), res in zip(jobs, final_maps.starmap(jobs)):
             (LOCAL_OUT / f"maps_{name}_{emb}.json").write_text(json.dumps(res))
             print("maps done", name, res["n"], flush=True)

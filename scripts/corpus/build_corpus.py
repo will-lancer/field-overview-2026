@@ -45,6 +45,21 @@ def iso(d):
     return (d or "")[:10] or None
 
 
+# The OAI-PMH harvest's `created` is the date of a paper's latest version. Use the first-submission date instead:
+# from the arXiv API for every paper in the corpus (scripts/scrape/arxiv_first_dates.py), and for the papers that
+# did not pass the classifier the month in the arXiv identifier (YYMM), which is all the statistics need.
+FIRST = json.load(open("data/raw/arxiv_sweep/first_dates.json"))
+
+
+def first_date(arxiv_id, fallback):
+    if arxiv_id in FIRST:
+        return FIRST[arxiv_id]
+    m = re.match(r"(?:[a-z-]+(?:\.[A-Z]{2})?/)?(\d\d)(\d\d)", arxiv_id)
+    if m and 1 <= int(m.group(2)) <= 12:
+        return f"{'19' if m.group(1) >= '91' else '20'}{m.group(1)}-{m.group(2)}"
+    return fallback
+
+
 rows = []
 # --- forums
 lw_s, af_ids = scores("data/jev/lesswrong_scores.jsonl"), set()
@@ -75,7 +90,8 @@ for l in open("data/raw/arxiv_sweep/records.jsonl"):
     seen.add(r["arxiv_id"])
     lv = lvl0.get(r["arxiv_id"])
     rows.append({"source": "arxiv", "source_id": r["arxiv_id"], "title": r["title"], "text": r["abstract"] or "",
-                 "n_chars": len(r["abstract"] or ""), "date": r["created"], "authors": r["authors"],
+                 "n_chars": len(r["abstract"] or ""), "date": first_date(r["arxiv_id"], r["created"]),
+                 "authors": r["authors"],
                  "url": f"https://arxiv.org/abs/{r['arxiv_id']}", "categories": r["categories"],
                  "seed_sources": lv["seed_sources"] if lv else [], "jev_p": ax_s.get(r["arxiv_id"]),
                  "curated": bool(lv and any(CUR(s) for s in lv["seed_sources"]))})
@@ -83,8 +99,8 @@ for i, r in lvl0.items():
     if i in seen:
         continue
     rows.append({"source": "arxiv", "source_id": i, "title": r["title"], "text": r["abstract"] or "",
-                 "n_chars": len(r["abstract"] or ""), "date": iso(r["date"]), "authors": r["authors"],
-                 "url": f"https://arxiv.org/abs/{i}", "categories": r["categories"], "seed_sources": r["seed_sources"],
+                 "n_chars": len(r["abstract"] or ""), "date": first_date(i, iso(r["date"])),
+                 "authors": r["authors"], "url": f"https://arxiv.org/abs/{i}", "categories": r["categories"], "seed_sources": r["seed_sources"],
                  "jev_p": ax_s.get(i), "curated": any(CUR(s) for s in r["seed_sources"])})
 # --- blogs, 80k
 bl_s = scores("data/jev/blogs_scores.jsonl")

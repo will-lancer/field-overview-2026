@@ -19,49 +19,49 @@
    "Blogs & podcasts": 0
   },
   "2019": {
-   "arXiv": 2,
+   "arXiv": 4,
    "Alignment Forum": 2,
    "LessWrong": 1,
    "Blogs & podcasts": 0
   },
   "2020": {
-   "arXiv": 4,
+   "arXiv": 7,
    "Alignment Forum": 3,
    "LessWrong": 2,
    "Blogs & podcasts": 1
   },
   "2021": {
-   "arXiv": 14,
+   "arXiv": 13,
    "Alignment Forum": 11,
    "LessWrong": 4,
    "Blogs & podcasts": 6
   },
   "2022": {
-   "arXiv": 21,
+   "arXiv": 22,
    "Alignment Forum": 17,
    "LessWrong": 13,
    "Blogs & podcasts": 8
   },
   "2023": {
-   "arXiv": 95,
+   "arXiv": 140,
    "Alignment Forum": 54,
    "LessWrong": 61,
    "Blogs & podcasts": 17
   },
   "2024": {
-   "arXiv": 257,
+   "arXiv": 306,
    "Alignment Forum": 43,
    "LessWrong": 49,
    "Blogs & podcasts": 17
   },
   "2025": {
-   "arXiv": 593,
+   "arXiv": 671,
    "Alignment Forum": 78,
    "LessWrong": 158,
    "Blogs & podcasts": 58
   },
   "2026": {
-   "arXiv": 1636,
+   "arXiv": 1462,
    "Alignment Forum": 40,
    "LessWrong": 419,
    "Blogs & podcasts": 56
@@ -69,67 +69,67 @@
  },
  "2. Preference learning & RLHF": {
   "2016": {
-   "arXiv": 0,
+   "arXiv": 1,
    "Alignment Forum": 0,
    "LessWrong": 0,
    "Blogs & podcasts": 0
   },
   "2017": {
-   "arXiv": 0,
+   "arXiv": 1,
    "Alignment Forum": 2,
    "LessWrong": 1,
    "Blogs & podcasts": 1
   },
   "2018": {
-   "arXiv": 3,
+   "arXiv": 4,
    "Alignment Forum": 1,
    "LessWrong": 0,
    "Blogs & podcasts": 1
   },
   "2019": {
-   "arXiv": 4,
+   "arXiv": 6,
    "Alignment Forum": 4,
    "LessWrong": 0,
    "Blogs & podcasts": 6
   },
   "2020": {
-   "arXiv": 7,
+   "arXiv": 6,
    "Alignment Forum": 2,
    "LessWrong": 1,
    "Blogs & podcasts": 2
   },
   "2021": {
-   "arXiv": 7,
+   "arXiv": 6,
    "Alignment Forum": 3,
    "LessWrong": 0,
    "Blogs & podcasts": 4
   },
   "2022": {
-   "arXiv": 16,
+   "arXiv": 22,
    "Alignment Forum": 6,
    "LessWrong": 3,
    "Blogs & podcasts": 4
   },
   "2023": {
-   "arXiv": 65,
+   "arXiv": 112,
    "Alignment Forum": 8,
    "LessWrong": 2,
    "Blogs & podcasts": 1
   },
   "2024": {
-   "arXiv": 369,
+   "arXiv": 469,
    "Alignment Forum": 4,
    "LessWrong": 5,
    "Blogs & podcasts": 3
   },
   "2025": {
-   "arXiv": 556,
+   "arXiv": 572,
    "Alignment Forum": 4,
    "LessWrong": 4,
    "Blogs & podcasts": 2
   },
   "2026": {
-   "arXiv": 717,
+   "arXiv": 548,
    "Alignment Forum": 1,
    "LessWrong": 19,
    "Blogs & podcasts": 3
@@ -155,7 +155,7 @@
    "Blogs & podcasts": 1
   },
   "2019": {
-   "arXiv": 1,
+   "arXiv": 2,
    "Alignment Forum": 6,
    "LessWrong": 3,
    "Blogs & podcasts": 1
@@ -173,31 +173,31 @@
    "Blogs & podcasts": 4
   },
   "2022": {
-   "arXiv": 7,
+   "arXiv": 9,
    "Alignment Forum": 81,
    "LessWrong": 38,
    "Blogs & podcasts": 10
   },
   "2023": {
-   "arXiv": 9,
+   "arXiv": 15,
    "Alignment Forum": 111,
    "LessWrong": 83,
    "Blogs & podcasts": 20
   },
   "2024": {
-   "arXiv": 29,
+   "arXiv": 36,
    "Alignment Forum": 70,
    "LessWrong": 123,
    "Blogs & podcasts": 28
   },
   "2025": {
-   "arXiv": 77,
+   "arXiv": 88,
    "Alignment Forum": 62,
    "LessWrong": 130,
    "Blogs & podcasts": 47
   },
   "2026": {
-   "arXiv": 288,
+   "arXiv": 264,
    "Alignment Forum": 27,
    "LessWrong": 287,
    "Blogs & podcasts": 45
@@ -205,13 +205,13 @@
  },
  "4. AI risk arguments & futures": {
   "2016": {
-   "arXiv": 4,
+   "arXiv": 3,
    "Alignment Forum": 2,
    "LessWrong": 17,
    "Blogs & podcasts": 5
   },
   "2017": {
-   "arXiv": 2,
+   "arXiv": 3,
    "Alignment Forum": 12,
    "LessWrong": 36,
    "Blogs & podcasts": 5
@@ -223,7 +223,7 @@
    "Blogs & podcasts": 10
   },
   "2019": {
-   "arXiv": 1,
+   "arXiv": 2,
    "Alignment Forum": 25,
    "LessWrong": 30,
    "Blogs & podcasts": 6
@@ -235,13 +235,13 @@
    "Blogs & podcasts": 16
   },
   "2021": {
-   "arXiv": 3,
+   "arXiv": 2,
    "Alignment Forum": 42,
    "LessWrong": 53,
    "Blogs & podcasts": 14
   },
   "2022": {
-   "arXiv": 2,
+   "arXiv": 3,
    "Alignment Forum": 52,
    "LessWrong": 233,
    "Blogs & podcasts": 15
@@ -259,7 +259,7 @@
    "Blogs & podcasts": 7
   },
   "2025": {
-   "arXiv": 11,
+   "arXiv": 9,
    "Alignment Forum": 38,
    "LessWrong": 357,
    "Blogs & podcasts": 35
@@ -279,61 +279,61 @@
    "Blogs & podcasts": 3
   },
   "2017": {
-   "arXiv": 1,
+   "arXiv": 2,
    "Alignment Forum": 2,
    "LessWrong": 8,
    "Blogs & podcasts": 3
   },
   "2018": {
-   "arXiv": 4,
+   "arXiv": 5,
    "Alignment Forum": 6,
    "LessWrong": 14,
    "Blogs & podcasts": 10
   },
   "2019": {
-   "arXiv": 5,
+   "arXiv": 7,
    "Alignment Forum": 9,
    "LessWrong": 9,
    "Blogs & podcasts": 12
   },
   "2020": {
-   "arXiv": 11,
+   "arXiv": 10,
    "Alignment Forum": 17,
    "LessWrong": 13,
    "Blogs & podcasts": 30
   },
   "2021": {
-   "arXiv": 6,
+   "arXiv": 8,
    "Alignment Forum": 23,
    "LessWrong": 16,
    "Blogs & podcasts": 26
   },
   "2022": {
-   "arXiv": 14,
+   "arXiv": 15,
    "Alignment Forum": 46,
    "LessWrong": 67,
    "Blogs & podcasts": 16
   },
   "2023": {
-   "arXiv": 44,
+   "arXiv": 47,
    "Alignment Forum": 52,
    "LessWrong": 188,
    "Blogs & podcasts": 68
   },
   "2024": {
-   "arXiv": 84,
+   "arXiv": 99,
    "Alignment Forum": 60,
    "LessWrong": 154,
    "Blogs & podcasts": 82
   },
   "2025": {
-   "arXiv": 174,
+   "arXiv": 176,
    "Alignment Forum": 70,
    "LessWrong": 205,
    "Blogs & podcasts": 126
   },
   "2026": {
-   "arXiv": 205,
+   "arXiv": 179,
    "Alignment Forum": 25,
    "LessWrong": 491,
    "Blogs & podcasts": 129
@@ -341,67 +341,67 @@
  },
  "6. Alignment problem & research agendas": {
   "2016": {
-   "arXiv": 0,
+   "arXiv": 1,
    "Alignment Forum": 7,
    "LessWrong": 6,
    "Blogs & podcasts": 1
   },
   "2017": {
-   "arXiv": 2,
+   "arXiv": 7,
    "Alignment Forum": 10,
    "LessWrong": 9,
    "Blogs & podcasts": 3
   },
   "2018": {
-   "arXiv": 11,
+   "arXiv": 8,
    "Alignment Forum": 47,
    "LessWrong": 23,
    "Blogs & podcasts": 23
   },
   "2019": {
-   "arXiv": 9,
+   "arXiv": 6,
    "Alignment Forum": 65,
    "LessWrong": 14,
    "Blogs & podcasts": 15
   },
   "2020": {
-   "arXiv": 5,
+   "arXiv": 7,
    "Alignment Forum": 66,
    "LessWrong": 14,
    "Blogs & podcasts": 20
   },
   "2021": {
-   "arXiv": 8,
+   "arXiv": 6,
    "Alignment Forum": 101,
    "LessWrong": 28,
    "Blogs & podcasts": 12
   },
   "2022": {
-   "arXiv": 8,
+   "arXiv": 10,
    "Alignment Forum": 177,
    "LessWrong": 171,
    "Blogs & podcasts": 6
   },
   "2023": {
-   "arXiv": 26,
+   "arXiv": 34,
    "Alignment Forum": 148,
    "LessWrong": 236,
    "Blogs & podcasts": 9
   },
   "2024": {
-   "arXiv": 38,
+   "arXiv": 48,
    "Alignment Forum": 60,
    "LessWrong": 118,
    "Blogs & podcasts": 5
   },
   "2025": {
-   "arXiv": 78,
+   "arXiv": 71,
    "Alignment Forum": 76,
    "LessWrong": 209,
    "Blogs & podcasts": 23
   },
   "2026": {
-   "arXiv": 113,
+   "arXiv": 100,
    "Alignment Forum": 39,
    "LessWrong": 305,
    "Blogs & podcasts": 26
@@ -415,7 +415,7 @@
    "Blogs & podcasts": 0
   },
   "2017": {
-   "arXiv": 0,
+   "arXiv": 1,
    "Alignment Forum": 0,
    "LessWrong": 0,
    "Blogs & podcasts": 1
@@ -427,49 +427,49 @@
    "Blogs & podcasts": 0
   },
   "2019": {
-   "arXiv": 3,
+   "arXiv": 2,
    "Alignment Forum": 0,
    "LessWrong": 0,
    "Blogs & podcasts": 1
   },
   "2020": {
-   "arXiv": 3,
+   "arXiv": 5,
    "Alignment Forum": 0,
    "LessWrong": 1,
    "Blogs & podcasts": 1
   },
   "2021": {
-   "arXiv": 13,
+   "arXiv": 19,
    "Alignment Forum": 0,
    "LessWrong": 0,
    "Blogs & podcasts": 1
   },
   "2022": {
-   "arXiv": 30,
+   "arXiv": 32,
    "Alignment Forum": 3,
    "LessWrong": 1,
    "Blogs & podcasts": 5
   },
   "2023": {
-   "arXiv": 116,
+   "arXiv": 186,
    "Alignment Forum": 7,
    "LessWrong": 16,
    "Blogs & podcasts": 4
   },
   "2024": {
-   "arXiv": 582,
+   "arXiv": 785,
    "Alignment Forum": 15,
    "LessWrong": 20,
    "Blogs & podcasts": 22
   },
   "2025": {
-   "arXiv": 1223,
+   "arXiv": 1329,
    "Alignment Forum": 13,
    "LessWrong": 33,
    "Blogs & podcasts": 34
   },
   "2026": {
-   "arXiv": 2090,
+   "arXiv": 1706,
    "Alignment Forum": 1,
    "LessWrong": 78,
    "Blogs & podcasts": 43
@@ -477,67 +477,67 @@
  },
  "8. Agent safety & AI control": {
   "2016": {
-   "arXiv": 3,
+   "arXiv": 5,
    "Alignment Forum": 4,
    "LessWrong": 0,
    "Blogs & podcasts": 2
   },
   "2017": {
-   "arXiv": 12,
+   "arXiv": 14,
    "Alignment Forum": 2,
    "LessWrong": 2,
    "Blogs & podcasts": 1
   },
   "2018": {
-   "arXiv": 17,
+   "arXiv": 18,
    "Alignment Forum": 4,
    "LessWrong": 1,
    "Blogs & podcasts": 5
   },
   "2019": {
-   "arXiv": 24,
+   "arXiv": 29,
    "Alignment Forum": 12,
    "LessWrong": 2,
    "Blogs & podcasts": 11
   },
   "2020": {
-   "arXiv": 34,
+   "arXiv": 40,
    "Alignment Forum": 6,
    "LessWrong": 1,
    "Blogs & podcasts": 7
   },
   "2021": {
-   "arXiv": 57,
+   "arXiv": 65,
    "Alignment Forum": 4,
    "LessWrong": 1,
    "Blogs & podcasts": 3
   },
   "2022": {
-   "arXiv": 57,
+   "arXiv": 62,
    "Alignment Forum": 7,
    "LessWrong": 3,
    "Blogs & podcasts": 1
   },
   "2023": {
-   "arXiv": 85,
+   "arXiv": 78,
    "Alignment Forum": 11,
    "LessWrong": 10,
    "Blogs & podcasts": 3
   },
   "2024": {
-   "arXiv": 116,
+   "arXiv": 140,
    "Alignment Forum": 9,
    "LessWrong": 11,
    "Blogs & podcasts": 16
   },
   "2025": {
-   "arXiv": 324,
+   "arXiv": 415,
    "Alignment Forum": 29,
    "LessWrong": 45,
    "Blogs & podcasts": 42
   },
   "2026": {
-   "arXiv": 1911,
+   "arXiv": 1779,
    "Alignment Forum": 17,
    "LessWrong": 180,
    "Blogs & podcasts": 77
@@ -545,37 +545,37 @@
  },
  "9. Agent foundations & decision theory": {
   "2016": {
-   "arXiv": 3,
+   "arXiv": 4,
    "Alignment Forum": 81,
    "LessWrong": 20,
    "Blogs & podcasts": 1
   },
   "2017": {
-   "arXiv": 3,
+   "arXiv": 5,
    "Alignment Forum": 110,
    "LessWrong": 44,
    "Blogs & podcasts": 4
   },
   "2018": {
-   "arXiv": 3,
+   "arXiv": 6,
    "Alignment Forum": 92,
    "LessWrong": 51,
    "Blogs & podcasts": 24
   },
   "2019": {
-   "arXiv": 9,
+   "arXiv": 8,
    "Alignment Forum": 131,
    "LessWrong": 30,
    "Blogs & podcasts": 26
   },
   "2020": {
-   "arXiv": 11,
+   "arXiv": 12,
    "Alignment Forum": 123,
    "LessWrong": 21,
    "Blogs & podcasts": 15
   },
   "2021": {
-   "arXiv": 11,
+   "arXiv": 10,
    "Alignment Forum": 103,
    "LessWrong": 25,
    "Blogs & podcasts": 10
@@ -587,25 +587,25 @@
    "Blogs & podcasts": 2
   },
   "2023": {
-   "arXiv": 8,
+   "arXiv": 6,
    "Alignment Forum": 89,
    "LessWrong": 108,
    "Blogs & podcasts": 2
   },
   "2024": {
-   "arXiv": 10,
+   "arXiv": 12,
    "Alignment Forum": 39,
    "LessWrong": 102,
    "Blogs & podcasts": 1
   },
   "2025": {
-   "arXiv": 11,
+   "arXiv": 9,
    "Alignment Forum": 49,
    "LessWrong": 70,
    "Blogs & podcasts": 3
   },
   "2026": {
-   "arXiv": 29,
+   "arXiv": 26,
    "Alignment Forum": 11,
    "LessWrong": 147,
    "Blogs & podcasts": 9

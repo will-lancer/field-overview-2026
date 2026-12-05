@@ -167,7 +167,7 @@ FOV = np.deg2rad(38)
 
 
 def project(X, k):
-    d = rad[k] * (1.13 + 0.5 * (1 - ease[k])) / np.tan(FOV / 2)  # wider early, settling close  # distance so the spread fills ~70-80% of the frame height
+    d = rad[k] * (1.2 + 0.43 * (1 - ease[k])) / np.tan(FOV / 2)  # wider early, settling close  # distance so the spread fills ~70-80% of the frame height
     eye = cen[k] + d * np.array([np.cos(EL[k]) * np.cos(AZ[k]), np.cos(EL[k]) * np.sin(AZ[k]), np.sin(EL[k])])
     f = cen[k] - eye
     f /= np.linalg.norm(f)

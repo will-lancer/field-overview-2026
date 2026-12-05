@@ -4,7 +4,7 @@ This repository holds the paper, code, data and figures for *An Unsupervised Ana
 (Will Lancer, 2026).
 
 The paper asks a simple question: what does the field of AI safety look like right now? To answer it, we
-collected every AI safety paper and blog post we could find (23,878 of them, up to November 30, 2026), let
+collected every AI safety paper and blog post we could find (23,881 of them, up to November 30, 2026), let
 an algorithm group them by topic, and counted. It is an update of Kirchner et al.'s 2022 paper,
 [*Researching Alignment Research: Unsupervised Analysis*](https://arxiv.org/abs/2206.02841).
 
@@ -20,15 +20,15 @@ an algorithm group them by topic, and counted. It is an update of Kirchner et al
 
 ## What we found
 
-1. **The field is growing very fast.** The number of publications grows by about 65% per year, and 40% of all AI safety work was published in 2026 alone.
-2. **The field became empirical.** Up to 2022 it was mostly agent foundations and arguments about AI risk. In 2026, 80% of publications are empirical work such as LLM evaluations, jailbreak defenses and mechanistic interpretability.
-3. **Almost everyone is new.** 86% of the authors who published in 2025–2026 had never published in AI safety before.
-4. **The field moved to the arXiv.** In 2022, 85% of publications were forum posts. In 2026, 73% are arXiv papers.
+1. **The field is growing very fast.** The number of publications grows by about 60% per year, and 37% of all AI safety work was published in 2026 alone.
+2. **The field became empirical.** Up to 2022 it was mostly agent foundations and arguments about AI risk. In 2026, 78% of publications are empirical work such as LLM evaluations, jailbreak defenses and mechanistic interpretability.
+3. **Almost everyone is new.** 83% of the authors who published in 2025–2026 had never published in AI safety before.
+4. **The field moved to the arXiv.** In 2022, 83% of publications were forum posts. In 2026, 70% are arXiv papers.
 
 ## The dataset in one file
 
 [`data/ai_safety_publications_2026.csv`](data/ai_safety_publications_2026.csv) is the dataset the paper analyzes:
-23,878 AI safety publications, one per row.
+23,881 AI safety publications, one per row.
 
 | Column | Meaning |
 | --- | --- |

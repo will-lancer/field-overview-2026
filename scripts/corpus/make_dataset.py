@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Write the dataset as one table: data/ai_safety_publications_2026.csv, one row per publication in the paper's main
-dataset (23,878 rows). Columns are described in the README ("The dataset in one file").
+dataset (23,881 rows). Columns are described in the README ("The dataset in one file").
 Usage (from the repository root): python scripts/corpus/make_dataset.py
 Inputs: data/corpus/union_slim.jsonl, data/corpus/count_exclude.json, data/embeddings/kmeans_labels_jasper.json,
 data/embeddings/maps_in_jev_jasper.json, data/clusters/labels_jev.json."""

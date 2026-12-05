@@ -1,155 +1,155 @@
 {
  "nearest_centroid_agreement": 0.991,
- "n_2022": 5484,
- "n_2022_in_headline": 3347,
+ "n_2022": 5628,
+ "n_2022_in_headline": 3400,
  "flow": {
   "K1: Agent alignment": {
    "1. LLM behavior & alignment evals": 4,
-   "2. Preference learning & RLHF": 290,
-   "3. Mechanistic interpretability": 31,
+   "2. Preference learning & RLHF": 308,
+   "3. Mechanistic interpretability": 30,
    "4. AI risk arguments & futures": 5,
-   "5. Governance, policy & strategy": 5,
-   "6. Alignment problem & research agendas": 62,
+   "5. Governance, policy & strategy": 4,
+   "6. Alignment problem & research agendas": 50,
    "7. Jailbreaks & adversarial attacks": 1,
-   "8. Agent safety & AI control": 320,
-   "9. Agent foundations & decision theory": 199
+   "8. Agent safety & AI control": 355,
+   "9. Agent foundations & decision theory": 193
   },
   "K2: Alignment foundations": {
-   "1. LLM behavior & alignment evals": 23,
-   "2. Preference learning & RLHF": 12,
+   "1. LLM behavior & alignment evals": 28,
+   "2. Preference learning & RLHF": 14,
    "3. Mechanistic interpretability": 39,
-   "4. AI risk arguments & futures": 98,
-   "5. Governance, policy & strategy": 7,
-   "6. Alignment problem & research agendas": 93,
+   "4. AI risk arguments & futures": 85,
+   "5. Governance, policy & strategy": 5,
+   "6. Alignment problem & research agendas": 78,
    "7. Jailbreaks & adversarial attacks": 0,
    "8. Agent safety & AI control": 38,
-   "9. Agent foundations & decision theory": 1327
+   "9. Agent foundations & decision theory": 1269
   },
   "K3: Tool alignment": {
-   "1. LLM behavior & alignment evals": 104,
-   "2. Preference learning & RLHF": 44,
-   "3. Mechanistic interpretability": 427,
-   "4. AI risk arguments & futures": 42,
-   "5. Governance, policy & strategy": 28,
-   "6. Alignment problem & research agendas": 111,
-   "7. Jailbreaks & adversarial attacks": 109,
-   "8. Agent safety & AI control": 32,
-   "9. Agent foundations & decision theory": 42
+   "1. LLM behavior & alignment evals": 106,
+   "2. Preference learning & RLHF": 45,
+   "3. Mechanistic interpretability": 447,
+   "4. AI risk arguments & futures": 39,
+   "5. Governance, policy & strategy": 30,
+   "6. Alignment problem & research agendas": 104,
+   "7. Jailbreaks & adversarial attacks": 124,
+   "8. Agent safety & AI control": 41,
+   "9. Agent foundations & decision theory": 34
   },
   "K4: AI governance": {
-   "1. LLM behavior & alignment evals": 11,
-   "2. Preference learning & RLHF": 1,
-   "3. Mechanistic interpretability": 0,
-   "4. AI risk arguments & futures": 273,
-   "5. Governance, policy & strategy": 335,
-   "6. Alignment problem & research agendas": 152,
+   "1. LLM behavior & alignment evals": 15,
+   "2. Preference learning & RLHF": 3,
+   "3. Mechanistic interpretability": 4,
+   "4. AI risk arguments & futures": 306,
+   "5. Governance, policy & strategy": 373,
+   "6. Alignment problem & research agendas": 196,
    "7. Jailbreaks & adversarial attacks": 2,
-   "8. Agent safety & AI control": 25,
-   "9. Agent foundations & decision theory": 30
+   "8. Agent safety & AI control": 34,
+   "9. Agent foundations & decision theory": 28
   },
   "K5: Value alignment": {
    "1. LLM behavior & alignment evals": 7,
-   "2. Preference learning & RLHF": 2,
-   "3. Mechanistic interpretability": 23,
-   "4. AI risk arguments & futures": 532,
-   "5. Governance, policy & strategy": 41,
-   "6. Alignment problem & research agendas": 287,
+   "2. Preference learning & RLHF": 1,
+   "3. Mechanistic interpretability": 22,
+   "4. AI risk arguments & futures": 516,
+   "5. Governance, policy & strategy": 16,
+   "6. Alignment problem & research agendas": 279,
    "7. Jailbreaks & adversarial attacks": 0,
-   "8. Agent safety & AI control": 39,
-   "9. Agent foundations & decision theory": 231
+   "8. Agent safety & AI control": 30,
+   "9. Agent foundations & decision theory": 320
   }
  },
  "growth_multiple": {
   "1. LLM behavior & alignment evals": [
-   149,
-   3522,
-   23.6
+   160,
+   3523,
+   22.0
   ],
   "2. Preference learning & RLHF": [
-   349,
-   1805,
-   5.2
+   371,
+   1807,
+   4.9
   ],
   "3. Mechanistic interpretability": [
-   520,
-   1575,
-   3.0
-  ],
-  "4. AI risk arguments & futures": [
-   950,
-   2708,
+   542,
+   1578,
    2.9
   ],
+  "4. AI risk arguments & futures": [
+   951,
+   2707,
+   2.8
+  ],
   "5. Governance, policy & strategy": [
-   416,
-   2426,
-   5.8
+   428,
+   2424,
+   5.7
   ],
   "6. Alignment problem & research agendas": [
-   705,
-   2305,
+   707,
+   2302,
    3.3
   ],
   "7. Jailbreaks & adversarial attacks": [
-   112,
-   4259,
-   38.0
+   127,
+   4263,
+   33.6
   ],
   "8. Agent safety & AI control": [
-   454,
-   3035,
-   6.7
+   498,
+   3036,
+   6.1
   ],
   "9. Agent foundations & decision theory": [
-   1829,
-   2243,
+   1844,
+   2241,
    1.2
   ]
  },
  "growth_multiple_headline_base": {
   "1. LLM behavior & alignment evals": [
-   60,
-   3522,
-   58.7
+   64,
+   3523,
+   55.0
   ],
   "2. Preference learning & RLHF": [
-   48,
-   1805,
-   37.6
+   51,
+   1807,
+   35.4
   ],
   "3. Mechanistic interpretability": [
-   88,
-   1575,
-   17.9
+   89,
+   1578,
+   17.7
   ],
   "4. AI risk arguments & futures": [
-   851,
-   2708,
+   852,
+   2707,
    3.2
   ],
   "5. Governance, policy & strategy": [
-   262,
-   2426,
-   9.3
+   265,
+   2424,
+   9.1
   ],
   "6. Alignment problem & research agendas": [
-   539,
-   2305,
+   538,
+   2302,
    4.3
   ],
   "7. Jailbreaks & adversarial attacks": [
-   33,
-   4259,
-   129.1
+   42,
+   4263,
+   101.5
   ],
   "8. Agent safety & AI control": [
-   223,
-   3035,
-   13.6
+   250,
+   3036,
+   12.1
   ],
   "9. Agent foundations & decision theory": [
-   1404,
-   2243,
+   1405,
+   2241,
    1.6
   ]
  },
