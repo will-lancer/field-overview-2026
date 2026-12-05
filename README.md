@@ -110,7 +110,13 @@ step 2 needs a Jev API key (set `JEV_API_KEY`, or put it in a `.env` file) and s
 | `data/clusters/` | The names of the nine areas. |
 | `data/stats/` | The numbers behind the figures and the text of the paper. |
 
-Four files are too large for GitHub (over 100 MB each) and are not in the repository:
+Four files are too large for GitHub (over 100 MB each). They are on Hugging Face, at the same paths:
+[huggingface.co/datasets/wlancer/ai-safety-research-2026](https://huggingface.co/datasets/wlancer/ai-safety-research-2026).
+To download them into your copy of the repository:
+
+```bash
+uvx --from huggingface_hub hf download wlancer/ai-safety-research-2026 --repo-type dataset --include "data/*" --local-dir .
+```
 
 | File | What it is | Script that rebuilds it |
 | --- | --- | --- |
@@ -120,7 +126,7 @@ Four files are too large for GitHub (over 100 MB each) and are not in the reposi
 | `data/embeddings/emb_jasper.npy` | the Jasper embeddings | `modal run scripts/embed/modal_gpu.py --stage embed` |
 
 Most of the analysis works without them. A few scripts need them and will stop with a "file not found"
-error: `plots.py`, `plots_kirchner.py`, `plot_fig1_kirchner_style.py`, `stats.py`, `then_now.py` and
+error until you download them: `plots.py`, `plots_kirchner.py`, `plot_fig1_kirchner_style.py`, `stats.py`, `then_now.py` and
 `explorer3d_k9.py`.
 
 ## Which script makes which figure
