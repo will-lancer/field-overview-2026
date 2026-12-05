@@ -226,7 +226,7 @@ analysis (Figs.~\ref{fig:K2} and~\ref{fig:M1}).
   \footnotesize
   \setlength{\tabcolsep}{2.5pt}
   \renewcommand{\arraystretch}{1.3}
-  \makebox[\textwidth][c]{\begin{tabular}{>{\raggedright\arraybackslash}p{0.2\textwidth}|>{\raggedright\arraybackslash}p{0.2\textwidth}|>{\raggedright\arraybackslash}p{0.235\textwidth}|>{\raggedright\arraybackslash}p{0.21\textwidth}|>{\raggedright\arraybackslash}p{0.25\textwidth}}
+  \resizebox{\textwidth}{!}{\begin{tabular}{>{\raggedright\arraybackslash}p{0.2\textwidth}|>{\raggedright\arraybackslash}p{0.2\textwidth}|>{\raggedright\arraybackslash}p{0.235\textwidth}|>{\raggedright\arraybackslash}p{0.21\textwidth}|>{\raggedright\arraybackslash}p{0.25\textwidth}}
     \hline
     \textbf{area 1}; $N = 3{,}522$\newline(\textit{LLM behavior \& alignment evals}) & \textbf{area 2}; $N = 1{,}805$\newline(\textit{Preference learning \& RLHF}) & \textbf{area 3}; $N = 1{,}575$\newline(\textit{Mechanistic interpretability}) & \textbf{area 4}; $N = 2{,}708$\newline(\textit{AI risk arguments \& futures}) & \textbf{area 5}; $N = 2{,}426$\newline(\textit{Governance, policy \& strategy}) \\
     \hline\hline
@@ -259,7 +259,8 @@ analysis (Figs.~\ref{fig:K2} and~\ref{fig:M1}).
     \hline
   \end{tabular}}
   \caption{\textbf{Top authors per area.} Authors with the most publications in each
-  of the $k$-means clusters.}
+  of the $k$-means clusters. \note{Authors are matched by full name, so different researchers
+  with the same name are counted as one.}}
   \label{tab:top-authors}
 \end{table*}
     \item \textbf{AI risk arguments \& futures}. This subject aims to make the dialectical case for
@@ -813,7 +814,7 @@ to update this dataset in 2027 and draw conclusions from it.
 
 We'd like to thank Jan Kirchner for the problem suggestion, and
 the Meridian co-working space for their wonderful selection of vegan snacks.
-Claude was thoroughly used through the duration of this project, 
+Claude was thoroughly used throughout the duration of this project, 
 and the author takes full responsibility for the content in this paper.
 
 \appendix

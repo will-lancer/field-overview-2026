@@ -196,7 +196,6 @@ for g, c in GROUPS:
     ax.scatter([], [], s=25, c=c, label=g)
 ax.legend(loc="lower left", fontsize=7, markerscale=1)
 strip(ax)
-letter(ax, "b")
 ax = axs[1]
 for c in ORD[::-1]:
     ax.scatter(*XY[KK == c].T, s=0.8, c=COL[c], alpha=0.55, lw=0, rasterized=True)
@@ -205,7 +204,6 @@ for c in ORD:
     ax.text(*pos[c], str(NUM[c]), ha="center", va="center", fontsize=9,
             bbox=dict(boxstyle="round,pad=0.2", fc=(1, 1, 1, 0.8), ec="none"))
 strip(ax)
-letter(ax, "c")
 area_key(fig, y=0.06)
 save(fig, "fig2", "Figure 2 — the map by source and by cluster",
      "UMAP (n_neighbors 250) of Jasper embeddings. (b) Colour = source. (c) k-means k = 9, numbered as in the key. "
