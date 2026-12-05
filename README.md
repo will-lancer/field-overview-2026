@@ -1,0 +1,127 @@
+# An Unsupervised Analysis of AI Safety Research
+
+This repository holds the paper, code, data and figures for *An Unsupervised Analysis of AI Safety Research*
+(Will Lancer, 2026).
+
+The paper asks a simple question: what does the field of AI safety look like right now? To answer it, we
+collected every AI safety paper and blog post we could find (23,878 of them, up to November 30, 2026), let
+an algorithm group them by topic, and counted. It is an update of Kirchner et al.'s 2022 paper,
+[*Researching Alignment Research: Unsupervised Analysis*](https://arxiv.org/abs/2206.02841).
+
+> [!IMPORTANT]
+> ## 🎬 Watch the field grow
+> **[▶ Play the video](figures/video/growth_f100_dark.mp4)**: every AI safety publication appearing on the map, year by year.
+
+**Also start here:**
+
+- Read the paper: [`paper/field-overview-2026.pdf`](paper/field-overview-2026.pdf)
+- Explore the field in 3D: download [`figures/explorer_3d_k9.html`](figures/explorer_3d_k9.html) and open it in a browser. Every dot is a publication.
+
+## What we found
+
+1. **The field is growing very fast.** The number of publications grows by about 65% per year, and 40% of all AI safety work was published in 2026 alone.
+2. **The field became empirical.** Up to 2022 it was mostly agent foundations and arguments about AI risk. In 2026, 80% of publications are empirical work such as LLM evaluations, jailbreak defenses and mechanistic interpretability.
+3. **Almost everyone is new.** 86% of the authors who published in 2025–2026 had never published in AI safety before.
+4. **The field moved to the arXiv.** In 2022, 85% of publications were forum posts. In 2026, 73% are arXiv papers.
+
+## How it works
+
+The method has five steps. Each step has its own folder in `scripts/`.
+
+| Step | What happens | Folder |
+| --- | --- | --- |
+| 1. Scrape | Download every post from the Alignment Forum and LessWrong, every arXiv paper in cs.AI, cs.LG, cs.CL and cs.CY, and the posts of 25 lab and safety-org blogs, 80,000 Hours and the Alignment Newsletter. | `scripts/scrape/` |
+| 2. Classify | Most of what we downloaded is not AI safety research. A classifier ([Jev](https://docs.typesafe.ai)) gives each item a score between 0 and 1, and we keep the items above a cutoff. | `scripts/classify/` |
+| 3. Build the corpus | Remove duplicates and merge the different names of the same author (for example, a forum username and a real name). | `scripts/corpus/` |
+| 4. Embed and cluster | Turn each publication into a vector with an embedding model (Jasper), so that publications on similar topics sit close together. Then group the vectors into nine research areas with k-means. | `scripts/embed/` |
+| 5. Analyze | Count things: publications per year, per area, per venue and per author. Every figure in the paper is made here. | `scripts/analysis/` |
+
+A sixth folder, `scripts/video/`, renders the growth video.
+
+The paper's Methods section explains each step, why we chose nine areas, and how we checked the classifier.
+
+## Run it yourself
+
+You need Python 3.12 and [uv](https://docs.astral.sh/uv/). Run everything from the top folder of the
+repository.
+
+To redraw one group of figures:
+
+```bash
+uv run --with-requirements requirements.txt python scripts/analysis/plots_findings.py
+```
+
+To recompute every statistic and redraw every figure (about seven minutes on a laptop; this needs the large
+files described below):
+
+```bash
+bash scripts/analysis/run_all_figures.sh
+```
+
+The results go to `data/stats/` (numbers) and `figures/` (plots). If you prefer pip, run
+`pip install -r requirements.txt` and call the scripts with `python`.
+
+You do not need to rerun steps 1 to 4. They are slow (scraping is rate-limited, classification costs about
+20 USD, and embedding needs a GPU), and their results are already in `data/`. If you do want to rerun them,
+step 2 needs a Jev API key (set `JEV_API_KEY`, or put it in a `.env` file) and step 4 runs on
+[Modal](https://modal.com).
+
+## What is in `data/`
+
+| Folder | Contents |
+| --- | --- |
+| `data/raw/` | Everything we scraped, one folder per source. |
+| `data/jev/` | The classifier's score for every scraped item. |
+| `data/validation/`, `data/holdout/` | The checks of the classifier: 960 items labeled by Claude Opus, a small sample labeled by hand, and a list of landmark papers. |
+| `data/corpus/` | The final dataset. `union_slim.jsonl` has one row per publication: title, authors, date, source and link. |
+| `data/embeddings/` | Embeddings, 2D map coordinates and cluster labels. |
+| `data/clusters/` | The names of the nine areas. |
+| `data/stats/` | The numbers behind the figures and the text of the paper. |
+
+Four files are too large for GitHub (over 100 MB each) and are not in the repository:
+
+| File | What it is | Script that rebuilds it |
+| --- | --- | --- |
+| `data/raw/lesswrong/posts.jsonl` | every LessWrong post | `scripts/scrape/scrape_forum.py --site lw` |
+| `data/raw/arxiv_sweep/records.jsonl` | arXiv metadata for the four categories | `scripts/scrape/harvest_arxiv_oai.py` |
+| `data/corpus/corpus.jsonl` | every scraped item with its text and score | `scripts/corpus/build_corpus.py` |
+| `data/embeddings/emb_jasper.npy` | the Jasper embeddings | `modal run scripts/embed/modal_gpu.py --stage embed` |
+
+Most of the analysis works without them. A few scripts need them and will stop with a "file not found"
+error: `plots.py`, `plots_kirchner.py`, `plot_fig1_kirchner_style.py`, `stats.py`, `then_now.py` and
+`explorer3d_k9.py`.
+
+## Which script makes which figure
+
+Each figure in the paper comes from one script in `scripts/analysis/`:
+
+| Figure in the paper | Script |
+| --- | --- |
+| Maps of the field (Figs. 1, 2, 16, 21) | `plots_kirchner.py`, `plots.py` |
+| Venue and authorship over time (Fig. 3) | `plot_fig1_kirchner_style.py` |
+| Publications per subject; venue and author concentration (Figs. 4, 12) | `plots_kirchner.py` |
+| First-time authors (Fig. 5) | `community.py` |
+| Publications per author (Fig. 6) | `publication_curve.py` |
+| Growth compared to other fields (Fig. 7) | `stats.py` |
+| Venue per area (Figs. 8, 22) | `plots.py`, `plots_venues.py` |
+| Growth by venue and by area (Figs. 9, 15) | `plots_findings.py` |
+| Classifier scores, precision and recall (Figs. 10, 11) | `plots_kirchner.py`, `plot_pr_sweep.py` |
+| Most frequent title words (Fig. 13) | `plots_kirchner.py` |
+| 2022 clusters compared to today's areas (Fig. 14) | `then_now.py` |
+| Theoretical alignment subfields (Fig. 17) | `plots_theory.py` |
+| Forum and arXiv authors; forum publications (Figs. 18, 19) | `plots_findings.py` |
+| Publications per month by venue (Fig. 20) | `plots_venues.py` |
+
+After redrawing, `python scripts/analysis/copy_figures_to_paper.py` copies the paper's figures into
+`paper/figures/`.
+
+## Citation
+
+```bibtex
+@misc{lancer2026unsupervised,
+  title  = {An Unsupervised Analysis of AI Safety Research},
+  author = {Lancer, Will},
+  year   = {2026},
+  url    = {https://github.com/will-lancer/field-overview-2026}
+}
+```

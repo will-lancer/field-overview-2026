@@ -1,0 +1,31 @@
+item,label,confidence,kind,edge,reason
+v0390,out,med,research,none,imitation learning algorithm; capabilities
+v0391,in,med,argument,none,position paper on predictability of AI for control and safety
+v0392,out,med,news,none,short news item on podcast remark about incident model
+v0393,out,high,research,none,CAD assembly instruction generation
+v0394,out,high,research,none,NLI dataset
+v0395,out,high,research,none,generic multi-agent RL social learning
+v0396,in,low,argument,none,framework to quantify AI real-world influence capabilities incl persuasion
+v0397,in,med,research,none,estimates of initial AGI population for AI impacts forecasting
+v0398,out,high,other,none,question about psychopathy
+v0399,out,high,research,none,gradient inversion privacy attack
+v0400,out,high,research,none,tool API schema study for agents
+v0401,in,high,research,none,concept extrapolation solving goal misgeneralisation in CoinRun
+v0402,out,low,research,safe_rl_control,shielded safe RL for energy systems via temporal logic
+v0403,in,med,research,none,cross-modal subliminal trait transfer and weight-based trait detection
+v0404,out,med,research,none,reward model for video editing quality
+v0405,in,low,research,none,evaluating forecasts of AI benchmark progress
+v0406,in,med,argument,none,proposes quantitative bio-misuse capability report card for frontier LLMs
+v0407,out,high,research,none,emergent communication in MARL
+v0408,out,high,research,none,risk-sensitive RL theory
+v0409,in,med,research,none,agent foundations result distinguishing lookup tables from agents
+v0410,out,med,argument,none,ethical emotion framework for AI learning design; AI ethics
+v0411,out,high,research,none,identifiability metrics in representation learning
+v0412,out,high,community,none,hackathon event announcement
+v0413,in,med,argument,none,analysis of autonomous AI hack and need to safeguard internal deployments
+v0414,out,low,research,security_infosec,RAG poisoning detection; LLM security
+v0415,out,low,research,interp_no_safety_framing,interpretable controllable LM architecture; no safety framing
+v0416,out,med,research,interp_no_safety_framing,residual stream geometry analysis; no safety framing
+v0417,out,high,argument,none,epistemology book review
+v0418,out,med,research,none,meta-agent execution substrate; capabilities
+v0419,out,low,research,none,learning from video demo with human feedback; task learning

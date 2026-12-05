@@ -1,0 +1,31 @@
+item,label,confidence,reason
+v0480,out,low,philosophy of pain and memory; no alignment link
+v0481,out,low,MORL logical objectives; generic RL
+v0482,out,med,LLM personalization; not safety
+v0483,out,low,GPU performance forecasting; hardware not AI risk
+v0484,out,low,safety-critical NN performance under covariate shift; generic
+v0485,in,low,RLHF reward models with gaze; aligns to preferences
+v0486,in,high,GPT-4o sycophancy; model misbehaviour
+v0487,in,high,technical AI safety exercises list
+v0488,out,low,LLM world understanding question; not safety
+v0489,in,med,superposition toy model; singular learning theory interpretability
+v0490,out,high,training data influence; generic ML
+v0491,out,high,ECG zero-shot learning
+v0492,in,med,AI services forecasting debate; AI risk scenarios
+v0493,in,med,aligning human-machine generalisation; alignment framing
+v0494,out,high,geotechnical LLM domain adaptation
+v0495,out,low,current AI impacts overview; not mainly risk
+v0496,out,low,legal personhood for digital minds; welfare-adjacent
+v0497,in,med,activation probes; interpretability for monitoring
+v0498,in,high,corrigibility goal construction
+v0499,out,high,adversarial attack on NMT; no safety framing
+v0500,out,high,model-based RL; generic
+v0501,in,med,steganographic reasoning eval; oversight/CoT monitoring
+v0502,out,high,Sleeping Beauty anthropics
+v0503,out,high,OOD vision generalization
+v0504,out,med,neuroscience of attraction
+v0505,in,med,o3 external safety testing access
+v0506,in,low,delegation chain authorization for multi-agent AI
+v0507,in,med,decision theory critique TDT
+v0508,out,low,IRL survey; generic
+v0509,out,low,LLM fingerprinting key agreement; crypto/security

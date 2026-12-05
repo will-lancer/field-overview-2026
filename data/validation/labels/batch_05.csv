@@ -1,0 +1,31 @@
+item,label,confidence,reason
+v0150,out,high,meetup announcement
+v0151,in,med,AI safety impact and community project
+v0152,out,high,GPT-3 capabilities paper
+v0153,out,high,hallucination geometry taxonomy
+v0154,in,med,MIRI research guide study
+v0155,out,high,hallucination mitigation in dialogue
+v0156,out,high,hate speech detection
+v0157,out,high,neuroscience of consciousness
+v0158,out,high,imitation from observation
+v0159,out,med,Claude continuity and selfhood; welfare-adjacent
+v0160,in,med,longtermist implications for AI safety agendas
+v0161,out,high,verbal probability perception in LLMs
+v0162,out,high,counterfactual fairness
+v0163,in,med,interpreting learned reward functions for alignment
+v0164,out,high,RL with temporal logic specs
+v0165,out,high,personality prompting
+v0166,in,low,trojan backdoor detection in networks
+v0167,in,high,AI takeover and post-AGI governance
+v0168,in,low,backdoor attack persistence in federated learning
+v0169,in,med,value learning conditional preferences
+v0170,out,low,adversarial example security framing; generic
+v0171,in,high,model access for external safety researchers
+v0172,out,high,hierarchical RL
+v0173,out,high,research security policy China; not AI safety
+v0174,out,high,adversarial robustness curvature
+v0175,out,high,fairness classification
+v0176,in,low,macrostrategy cruxes for future value; extinction
+v0177,out,low,robot human model learning analysis
+v0178,out,high,rationality reading list
+v0179,in,high,mesa-optimization clarification

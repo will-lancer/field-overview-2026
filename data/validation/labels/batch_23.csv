@@ -1,0 +1,31 @@
+item,label,confidence,reason
+v0690,out,med,adversarial scenarios for self-driving
+v0691,out,low,LLM app attack vulnerabilities; security not alignment
+v0692,out,med,agentic evaluation infrastructure; capability benchmarks
+v0693,in,med,automated parliaments for LM misalignment
+v0694,out,low,teen product safety framework
+v0695,in,med,learning from language feedback; RLHF alternative
+v0696,out,high,AI welfare talk
+v0697,in,low,speculative AI economy risk
+v0698,in,low,decision theory Omega problem
+v0699,in,low,alignment arguments as example; epistemics
+v0700,out,high,human input optimization
+v0701,out,high,Lipschitz activations
+v0702,in,high,alignment failures in Claude and Gemini
+v0703,out,high,medical vision transformer interpretability
+v0704,in,med,alignment and succession morality
+v0705,out,high,GraphRAG security attacks
+v0706,out,low,agent community misinformation simulation
+v0707,in,low,backdoor attack on diffusion model
+v0708,out,med,unlearning reasoning; capability editing
+v0709,in,med,AI existential risk communication
+v0710,out,low,formal verification UI
+v0711,in,high,AI-2040 governance scenario
+v0712,out,med,synthetic data diversity fine-tuning
+v0713,in,med,AI apocalypse book linkpost
+v0714,out,high,smoking health
+v0715,in,high,value learning pointers
+v0716,in,high,detecting and mitigating AI deception
+v0717,in,high,LLM jailbreak method
+v0718,in,high,AI safety techniques via distillation
+v0719,out,high,autonomous vehicle safety

@@ -1,0 +1,31 @@
+item,label,confidence,kind,edge,reason
+v0150,out,high,community,none,meetup announcement
+v0151,out,med,community,none,personal career exploration in AI safety and move to SF
+v0152,out,high,research,none,GPT-3 capabilities paper
+v0153,out,med,research,hallucination_uncertainty,geometric taxonomy of hallucination types in GPT-2
+v0154,out,med,community,none,request for study tests for MIRI research guide
+v0155,out,med,research,hallucination_uncertainty,certainty-based decoding to reduce dialogue hallucination
+v0156,out,high,research,none,implicit hate speech detection
+v0157,out,high,other,none,neuroscience of consciousness
+v0158,out,high,research,none,imitation learning from observation
+v0159,out,med,argument,none,agent continuity and Claude self-preferences; welfare and harness design
+v0160,in,low,argument,none,longtermist model reprioritizing AI safety agendas toward alignment risk
+v0161,out,high,research,none,LLM interpretation of verbal probability expressions
+v0162,out,high,research,none,counterfactual fairness
+v0163,in,med,research,none,explaining learned reward functions to detect reward learning flaws
+v0164,out,low,research,safe_rl_control,Bayes-adaptive RL with LTL specifications; generic
+v0165,out,high,research,none,prompt-based personality control
+v0166,out,low,research,security_infosec,trojan backdoor detection in image classifiers; security framing
+v0167,in,high,argument,none,Shulman on AGI governance takeover risks and pauses
+v0168,out,low,research,security_infosec,federated learning backdoor attack; generic adversarial ML
+v0169,in,med,argument,none,conditional preferences for value learning
+v0170,out,med,argument,none,threat models for adversarial example research; security framing
+v0171,in,high,argument,none,argues for model access parity for external safety researchers
+v0172,out,high,research,none,hierarchical RL with hindsight
+v0173,out,high,news,none,news on US-China research security
+v0174,out,high,research,none,curvature regularization for adversarial robustness
+v0175,out,high,research,none,fair classification with overlapping groups
+v0176,out,low,argument,none,generic longtermist macrostrategy on cruxes; AI peripheral
+v0177,in,low,research,none,reachability analysis of robots learning human preferences online; safety framing
+v0178,out,high,community,none,rationality reading list request
+v0179,in,high,argument,none,clarifies mesa-optimization in current networks

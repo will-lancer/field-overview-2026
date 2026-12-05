@@ -1,0 +1,22 @@
+__pycache__/
+.DS_Store
+.env
+
+# Larger than GitHub's 100 MB file limit (see "Data" in the README)
+data/corpus/corpus.jsonl
+data/corpus/corpus_v1forums.jsonl
+data/raw/arxiv_sweep/records.jsonl
+data/raw/lesswrong/posts.jsonl
+data/embeddings/emb_jasper.npy
+
+# System fonts used for the figures and the video; not redistributable
+data/video/fonts/
+
+# LaTeX build files
+paper/*.aux
+paper/*.blg
+paper/*.fdb_latexmk
+paper/*.fls
+paper/*.log
+paper/*.out
+paper/*.synctex.gz

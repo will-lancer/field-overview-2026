@@ -1,0 +1,31 @@
+item,label,confidence,kind,edge,reason
+v0780,in,med,argument,none,AGI timelines and geopolitics; European preparedness policy for frontier AI
+v0781,out,low,research,none,Bayesian NN generalization theory; no safety framing in text
+v0782,out,high,research,interp_no_safety_framing,Counterfactual explanations for medical image classifier; no safety framing
+v0783,in,med,research,none,Evaluates agents producing unauthorized physical effects when safety clauses pruned
+v0784,out,high,research,none,Instruction tuning data selection for performance
+v0785,out,med,research,hallucination_uncertainty,Multilingual medical false-presupposition benchmark; reliability not alignment
+v0786,in,med,research,security_infosec,Prompt injection/jailbreak variant generation for testing guardrails
+v0787,out,high,research,none,HCI tool for HTML code patterns
+v0788,in,high,research,none,Agents modifying own reward; wireheading and goal stability
+v0789,in,low,research,none,Survey of LLM risks and guardrails incl. agentic safety; broad mix
+v0790,in,med,research,interp_no_safety_framing,Mechanistic interpretability via parameter decomposition; surgical ablation
+v0791,out,high,research,none,Personality trait recognition from tweets
+v0792,in,high,research,none,AI control protocols; safety-usefulness tradeoff with editors
+v0793,in,low,research,interp_no_safety_framing,SAE representation geometry for mech interp tools; no explicit safety framing
+v0794,out,med,news,none,Linkpost quoting Bengio essay on catastrophic risk
+v0795,in,med,research,none,Cooperative AI evaluation of LM cooperativeness in multi-agent settings
+v0796,out,med,community,none,Request for draft comments; no content itself
+v0797,out,med,research,interp_no_safety_framing,Interpreting numeric representations in RNNs; cognitive science framing
+v0798,out,high,research,none,Memory layer for coding agents
+v0799,in,med,research,interp_no_safety_framing,SAE feature flow across layers and multi-layer steering
+v0800,in,med,research,none,Backdoor attacks on RL agents
+v0801,out,high,other,none,80k mental health cause area
+v0802,out,low,research,none,Human-like LLM behaviours appropriateness; HCI not safety
+v0803,in,low,argument,none,Analysis of bill to ban superintelligence; policy recommendations
+v0804,out,high,research,none,Learning from demonstration in traffic video
+v0805,out,high,research,none,Test-time scaling answer aggregation
+v0806,in,high,research,none,MIRI decision theory for aligning superhuman AI
+v0807,out,med,community,none,Funding evaluation of AI safety orgs; meta not research
+v0808,out,low,argument,none,Opinions on LM scaling capabilities; not risk analysis
+v0809,in,high,argument,none,Model splintering and out-of-distribution values as core alignment issue

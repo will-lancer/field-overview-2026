@@ -1,0 +1,31 @@
+item,label,confidence,kind,edge,reason
+v0120,out,low,research,security_infosec,purifying poisoned training data; generic poisoning defense without AI safety framing
+v0121,in,med,research,none,survey of Chinese elite students on frontier AI risks and regulation
+v0122,out,low,research,none,workshop summary on measuring AI progress for policy; generic
+v0123,out,low,argument,none,shallow essay framing AI fears as human reflection
+v0124,out,high,argument,none,biosecurity careers podcast; bio risk as field itself
+v0125,out,high,research,none,pedestrian safety evaluation for autonomous driving
+v0126,in,high,research,none,ELO ratings for red and blue teams in AI control evals
+v0127,out,high,research,none,news factuality and media bias dataset
+v0128,out,high,research,none,test-time robustness to distribution shift; no safety framing
+v0129,in,med,research,none,bounded Solomonoff induction via optimal predictors; agent foundations
+v0130,out,low,other,none,empty text; title suggests rationality essay on empathy
+v0131,out,high,research,none,offline RL on Atari
+v0132,out,med,other,none,translated Chinese AI white paper; mostly industry development
+v0133,out,high,community,none,list of program blog posts
+v0134,in,med,research,none,research plan on natural abstraction hypothesis for alignment
+v0135,in,med,argument,none,dialogue on complex systems research relevance to alignment
+v0136,out,med,research,none,safety-aware object detection metrics for autonomous driving
+v0137,out,low,research,none,probabilistic verification of ReLU nets; generic engineering
+v0138,in,high,argument,none,dilemma linking anthropomorphic AI to takeoff speed and alignment difficulty
+v0139,out,high,community,none,visa question for independent researcher
+v0140,in,low,argument,none,argues linear AI safety oversight fails; proposes collective intelligence
+v0141,in,med,research,none,survey of ML researchers on AI governance and safety prioritization
+v0142,in,med,argument,none,analysis of safety risks from large networks of interacting consumer agents
+v0143,out,high,other,none,fanfiction chapter
+v0144,in,low,research,none,bibliometric analysis of AI safety papers at ML conferences
+v0145,out,med,community,none,funding proposal for SB-1047 documentary
+v0146,in,med,argument,none,problem profile on AI-enabled weapons of mass destruction and safeguards
+v0147,in,low,argument,none,AI safety research strategy given R&D automation
+v0148,out,med,community,none,short question soliciting views on Hugging Face
+v0149,in,low,argument,none,analysis of x-risk debate arguments and persuasion

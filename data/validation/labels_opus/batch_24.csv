@@ -1,0 +1,31 @@
+item,label,confidence,kind,edge,reason
+v0720,in,high,research,none,measuring coherence and goal-directedness of policies for x-risk arguments
+v0721,out,high,research,none,mobile GUI agent trace reuse efficiency
+v0722,out,med,community,none,request for list of AI doom scenarios for laypeople
+v0723,out,med,research,interp_no_safety_framing,attention-based token attribution XAI; no safety framing
+v0724,out,high,research,none,zeroth-order optimization method
+v0725,out,low,argument,none,memorization and copyright linkpost; alignment technique secondary
+v0726,in,med,research,none,LLM safety detector for harmful responses
+v0727,out,low,community,none,announcement of introductory AGI safety lecture series
+v0728,out,high,research,none,telescope scheduling validation
+v0729,in,med,argument,none,podcast analysing AGI timelines and intelligence explosion
+v0730,out,low,news,none,open-source coding-agent critic and orchestration tools; productivity focus
+v0731,in,low,argument,none,short argument on extrapolation bias in AI safety appraisal
+v0732,out,low,other,none,no text; cannot judge contribution
+v0733,out,med,research,none,distributional generalization of classifiers
+v0734,out,high,other,none,vague self-help piece on agency
+v0735,out,high,research,none,original GAN paper
+v0736,in,med,argument,none,nuclear analogy parable for AI arms race and takeoff governance
+v0737,out,med,research,security_infosec,rotation-based backdoor poisoning of vision models; generic adversarial ML
+v0738,out,high,research,none,adversarial example defence
+v0739,in,med,argument,none,historical analogies for how policymakers will handle AGI risk
+v0740,in,high,research,none,training LLM confessions for honesty about misbehaviour
+v0741,in,med,argument,none,argues AI need not be fully general to win control
+v0742,out,med,other,none,alignment Q&A chatbot tool; not alignment research
+v0743,out,high,research,none,synthetic image detection benchmark
+v0744,in,low,research,none,formal model of value alignment of norms
+v0745,in,low,research,none,preference-based reward learning from demonstrations in BASALT
+v0746,out,med,research,none,survey of co-evolving agentic systems
+v0747,out,low,research,none,ethics of AI manipulating humans in teaming; user perception study
+v0748,out,high,argument,none,model welfare concern about plugin prompt
+v0749,out,high,other,none,translated Chinese ministry budget

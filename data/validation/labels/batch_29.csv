@@ -1,0 +1,31 @@
+item,label,confidence,reason
+v0870,out,high,type theory
+v0871,in,med,CoT monitoring for runtime safety
+v0872,in,low,backdoor detection in RL agents
+v0873,out,high,generic explainer attack
+v0874,out,high,integrated gradients
+v0875,out,med,code security deceptive fixes
+v0876,in,med,inverse reward design for intended behaviour
+v0877,in,high,AI safety taskforce
+v0878,in,high,decision theory successor agents
+v0879,in,high,mechanistic interpretability
+v0880,in,high,interpretability research strategy
+v0881,in,high,AI policy advocacy for catastrophic risk
+v0882,out,high,COVID tests
+v0883,in,low,RLHF labeling quality
+v0884,out,high,open thread
+v0885,out,high,flow matching
+v0886,in,low,OS agent safety evaluation toolkit
+v0887,in,high,gradual disempowerment risk
+v0888,in,high,alignment project evaluation research
+v0889,out,low,human uploading proposal
+v0890,out,med,self-driving attacks; not AI alignment
+v0891,in,med,agent safety audit
+v0892,in,high,AI takeoff debate
+v0893,out,med,generic safe RL shielding
+v0894,in,high,emergent misalignment mechanism
+v0895,out,high,bandit behaviour comparison
+v0896,out,high,IoT security
+v0897,out,high,rationality habits
+v0898,out,low,hallucination neurons; reliability not safety
+v0899,in,low,GPT-4 agency experiment

@@ -1,0 +1,31 @@
+item,label,confidence,kind,edge,reason
+v0630,out,low,argument,none,meta-science of paradigm formation; agent foundations only as comparison case
+v0631,out,high,research,none,smart homes for elderly
+v0632,out,med,research,none,adversarial attacks on DRL driving policies; generic adversarial RL
+v0633,out,high,research,none,semantic adversarial examples on classifiers
+v0634,out,high,community,none,podcast on defining effective altruism
+v0635,in,med,research,interp_no_safety_framing,toy models of superposition and LLC; devinterp starter project
+v0636,in,low,research,none,alignment dialogues for aligning support agents with user goals
+v0637,out,low,research,interp_no_safety_framing,concept probing in chess RL agent; explainability without safety aim
+v0638,out,low,research,safe_rl_control,safety layer for imitation learning in driving; safe control engineering
+v0639,out,low,research,hallucination_uncertainty,VLM abstention benchmark with probes; calibration not alignment
+v0640,in,med,argument,none,CEV vs ideal advisor theories; value specification for FAI
+v0641,in,med,argument,none,latent inter-agent communication could propagate hidden misalignment
+v0642,out,low,argument,none,psychology of dark traits; TAI risk only motivating context
+v0643,in,med,research,interp_no_safety_framing,SAE-based circuit discovery for mechanistic interpretability
+v0644,out,low,argument,none,interface design essay; alignment is one of several applications
+v0645,out,med,other,none,math course lesson on equivalence relations
+v0646,in,low,research,none,generative reward model for RLHF preference modelling
+v0647,out,high,other,none,vaccine production facilities question
+v0648,in,med,argument,none,research review on brain-like AGI safety and social instincts
+v0649,out,med,argument,none,betting on field consensus; epistemics not AI safety
+v0650,out,high,research,none,RL self-play for reasoning capability
+v0651,in,high,research,none,inferring implicit human preferences to avoid side effects
+v0652,in,high,argument,none,dangerous capability and alignment evaluations for extreme risks
+v0653,in,med,argument,none,questions general intelligence assumption underlying AI risk
+v0654,in,med,argument,none,takeoff speed debate transcript; AI risk forecasting
+v0655,out,med,research,none,hate content in multimodal datasets; bias audit
+v0656,in,low,argument,none,sovereign wealth funds as TAI governance instrument
+v0657,out,low,argument,none,shortlist of open questions for AGI era; little analysis
+v0658,in,high,research,none,Cartesian frames math; agent foundations
+v0659,out,high,research,none,abusive comment moderation

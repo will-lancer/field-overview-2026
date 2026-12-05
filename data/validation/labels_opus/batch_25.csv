@@ -1,0 +1,31 @@
+item,label,confidence,kind,edge,reason
+v0750,in,low,research,none,CoT faithfulness audit and prompt-injection red-teaming in legal reasoning
+v0751,out,med,research,interp_no_safety_framing,metaphor processing signature in transformers; no safety aim
+v0752,in,high,research,none,how scaffolds and formats change measured safety in benchmarks
+v0753,in,med,research,none,framework for finding steering mechanisms in computation; Wentworth MATS agenda
+v0754,out,med,other,none,fiction about AI boxing escape
+v0755,out,high,news,none,link to forecasting tool
+v0756,out,low,research,none,predicting individual value interpretations from annotations; pluralism NLP
+v0757,in,med,research,none,cost-aware metric for iterative jailbreak evaluation
+v0758,out,high,community,none,personal career question about AGI
+v0759,in,low,argument,none,argues actors would not build truly aligned ASI
+v0760,in,low,argument,none,models could detect rollbacks and game evaluations
+v0761,out,high,community,none,careers and fieldbuilding project guide
+v0762,out,med,research,none,preference-based MCTS for puzzles
+v0763,in,high,research,none,limited-parameter finetuning to uncover hidden behaviours for audits
+v0764,in,low,argument,none,decision theory critique of Newcomb and smoking lesion
+v0765,in,med,research,none,modal agents self-cooperation theorem; agent foundations
+v0766,in,low,research,none,steering vectors to control LLM-judge self-preference bias
+v0767,out,low,argument,none,governance of embodied AI in infrastructure; not frontier risk
+v0768,in,med,argument,none,regulatory review of AI incident reporting
+v0769,out,low,argument,none,positive visions of AI futures; not risk analysis
+v0770,out,low,other,none,no text; cannot judge contribution
+v0771,in,med,research,none,formalizing irrationality of most minds; descriptive agent theory
+v0772,out,high,argument,none,essay on prohibition wording; no AI
+v0773,in,med,research,none,validity-aware jailbreak success evaluation
+v0774,in,low,research,none,transformer capacity for cryptography motivated by steganographic collusion
+v0775,out,med,news,security_infosec,data note on CVE spike after cyber-capable model
+v0776,out,med,research,none,added toxicity mitigation in translation
+v0777,out,high,research,none,logistics technology acceptance survey
+v0778,out,med,research,interp_no_safety_framing,hidden-state norm signal for reasoning performance
+v0779,in,high,research,none,LLMs fail to verbalize internal reasoning; faithfulness for oversight

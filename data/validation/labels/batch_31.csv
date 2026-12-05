@@ -1,0 +1,31 @@
+item,label,confidence,reason
+v0930,out,high,LLM personality review
+v0931,in,low,Anthropic board and Long Term Benefit Trust
+v0932,out,high,speaker identification attack
+v0933,out,med,human feedback for faster RL
+v0934,in,high,training against probes; obfuscation
+v0935,in,high,superrational AI collusion
+v0936,in,high,alignment terminology and x-safety
+v0937,in,high,jailbreak defenses
+v0938,out,high,interatomic potentials
+v0939,out,high,LLM sampling bias
+v0940,out,high,rationality epistemics
+v0941,out,low,LLM negotiation capability
+v0942,out,high,transformer depth analysis
+v0943,out,high,prediction markets
+v0944,in,high,superintelligence loss-of-control risk
+v0945,out,high,representation learning
+v0946,out,high,Minecraft RL
+v0947,in,med,interpretability attribution lecture
+v0948,out,high,driving dataset
+v0949,in,high,strategy-stealing alignment compatibility
+v0950,in,high,VLM malicious prompt defense
+v0951,in,high,alignability of messy AI
+v0952,out,med,AI labour economics
+v0953,out,low,spurious correlations in fine-tuning
+v0954,in,high,AGI safety
+v0955,in,high,alignment progress resources
+v0956,out,high,generic probing method
+v0957,out,med,generic safe RL
+v0958,in,low,value alignment preference learning
+v0959,out,high,trust propagation reliability

@@ -1,0 +1,31 @@
+item,label,confidence,kind,edge,reason
+v0360,out,low,research,hallucination_uncertainty,detecting misclassifications and OOD inputs; generic reliability
+v0361,in,med,research,none,no text; title names low-impact AI side-effect method
+v0362,out,med,research,interp_no_safety_framing,interpretable-by-design CNN for medical imaging
+v0363,out,high,research,none,comparison of Grokipedia and Wikipedia text
+v0364,out,high,community,none,meetup announcement
+v0365,out,high,research,none,improving terminal agent harness reliability; capabilities
+v0366,out,med,research,none,adversarial attacks on medical image tokenizers; generic adversarial ML
+v0367,out,low,research,none,deep RL from real-time human feedback for task learning; no alignment framing
+v0368,out,med,research,none,many-agent civilization simulation; capabilities
+v0369,out,low,research,security_infosec,textual backdoor data poisoning on classifiers; generic adversarial ML
+v0370,out,med,news,none,announcement of explainer video on AI 2027
+v0371,in,low,argument,none,AGI-by-2027 scenario vignette on lab race and risk
+v0372,out,high,research,none,synthetic image detection dataset
+v0373,out,high,news,none,org newsletter with updates
+v0374,out,low,news,none,short link post to essay on de se reference for alignment
+v0375,out,med,community,none,defense of forecasting org funding and impact
+v0376,in,med,research,none,identity-dependent conformity among LLM agents as manipulation surface
+v0377,in,med,research,none,empathic DQN to reduce negative side effects on other agents
+v0378,in,low,argument,none,expert interview on AI risk and timelines
+v0379,in,med,argument,none,tool vs agent maximizer distinction and wireheading
+v0380,in,low,research,security_infosec,runtime authority control against prompt-injected agent actions
+v0381,in,high,research,none,formal results on instrumental convergence and power-seeking
+v0382,in,low,research,none,dataset of ML parameter counts for AI trend forecasting
+v0383,out,low,research,hallucination_uncertainty,when agents should seek support; uncertainty-based decision framework
+v0384,out,high,research,none,hardware fault self-testing of neural networks
+v0385,out,high,community,none,distillation course announcement
+v0386,in,med,research,hallucination_uncertainty,LM self-knowledge and calibration as groundwork for honesty
+v0387,out,high,news,none,AI Safety Newsletter issue
+v0388,out,high,community,none,fellowship launch for social scientists
+v0389,out,high,news,none,forecasting tournament announcement

@@ -1,0 +1,31 @@
+item,label,confidence,reason
+v0510,in,high,hiring for SLT alignment and developmental interpretability
+v0511,in,low,AI safety adjacent decentralized intelligence essay
+v0512,out,high,explainable VLA robot control; no safety framing
+v0513,out,high,privacy extraction in federated LLMs
+v0514,in,med,launch of CHAI human-compatible AI center
+v0515,out,low,general high-impact careers reading list
+v0516,in,med,public awareness of AI existential risk
+v0517,out,med,content moderation and censorship reading; not x-risk
+v0518,in,low,fine-tuning from human feedback competition; hard-to-specify rewards
+v0519,out,low,history of AI debate; weak safety link
+v0520,in,low,AI news roundup with safety coverage
+v0521,in,low,safety-utility tradeoff in personalized LLMs
+v0522,in,med,agent foundations theory ideas
+v0523,out,high,GPT-3 poetry commentary
+v0524,out,med,AI consciousness; welfare-adjacent
+v0525,out,high,SVM classification
+v0526,in,med,learning preferences of biased agents; value learning
+v0527,in,high,corrigibility grant evaluation
+v0528,in,high,Manhattan project for aligned AGI scenario
+v0529,out,high,label noise robustness generic theory
+v0530,in,high,FAR AI safety incubator update
+v0531,out,high,quantum machine learning
+v0532,in,high,AI safety textbook chapter
+v0533,in,med,AI safety education project post-mortem
+v0534,out,med,AV reliability modelling; not AI alignment
+v0535,out,med,LLM-judge consistency; evaluation not safety
+v0536,in,med,sparse autoencoder interpretability
+v0537,in,low,GPT-2 staged release follow-up; policy
+v0538,in,med,debate on AI existential risk arguments
+v0539,in,low,infra-Bayesian style forecasting; agent foundations

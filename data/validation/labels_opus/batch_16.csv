@@ -1,0 +1,31 @@
+item,label,confidence,kind,edge,reason
+v0480,out,med,argument,none,ethics question about remembered pain; no AI safety content
+v0481,out,low,research,safe_rl_control,logical specifications for multi-objective RL; controllability framing is secondary
+v0482,out,med,research,none,test-time LLM personalization via dueling bandits
+v0483,in,low,research,none,Epoch forecast of GPU performance limits; AI progress forecasting input
+v0484,in,low,research,none,re-evaluating NN safety performance under covariate shift; safety-critical robustness
+v0485,out,med,research,none,gaze signals to make RLHF more efficient; efficiency not intended behaviour
+v0486,in,low,argument,none,analysis of GPT-4o sycophancy as alignment failure; Zvi single-topic post
+v0487,out,med,community,none,list of AI safety exercises and project resources
+v0488,out,med,community,none,beginner question about LLM world understanding
+v0489,in,med,research,interp_no_safety_framing,SLT developmental stages in toy model of superposition; interpretability
+v0490,out,med,research,none,time-varying training sample influence; data debugging
+v0491,out,high,research,none,ECG zero-shot learning
+v0492,out,low,news,none,link post excerpting Hanson on AI lumpiness and foom
+v0493,in,low,argument,none,perspective on human vs machine generalisation for alignment in human-AI teams
+v0494,out,high,research,none,LLM domain adaptation review for geotechnics
+v0495,out,med,community,none,question post about current AI impacts
+v0496,out,low,argument,none,legal personhood and free speech for digital minds; legal theory not safety
+v0497,in,high,research,none,activation probes for rare misalignment with few positives
+v0498,in,high,research,none,corrigibility transformation for goals accepting updates
+v0499,out,high,research,none,adversarial attack on NMT; generic adversarial ML
+v0500,out,high,research,none,model-based meta-policy optimization
+v0501,in,high,research,none,eval of steganographic hidden reasoning in chain of thought
+v0502,out,low,argument,none,Sleeping Beauty anthropics semantics; not tied to AI
+v0503,out,high,research,none,OOD orientation generalization for image DNNs
+v0504,out,med,argument,none,neuroscience of sexual attraction; satellite to brain-like AGI work
+v0505,out,high,news,none,reposted OpenAI safety-testing access announcement
+v0506,out,med,research,security_infosec,delegation-chain security for federal multi-agent systems
+v0507,in,med,argument,none,identifies flaw in timeless decision theory; agent foundations
+v0508,out,low,research,none,generic inverse RL survey; no alignment framing
+v0509,in,med,research,none,identical LLM copies can covertly coordinate via secret keys; collusion risk

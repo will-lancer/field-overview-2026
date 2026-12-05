@@ -1,0 +1,31 @@
+item,label,confidence,kind,edge,reason
+v0210,out,low,research,none,user retention study of chatbot moderation; product UX rather than safety research
+v0211,out,med,research,interp_no_safety_framing,mechanistic failure analysis of 3D diffusion robustness; no alignment framing
+v0212,out,high,research,none,self-improving coding agents with co-evolved evaluators; capabilities
+v0213,in,high,argument,none,threat models for value drift via successor AGIs
+v0214,in,low,research,none,AI Impacts data on AI crossing human range; capability progress forecasting
+v0215,in,high,research,none,safety eval and jailbreak robustness tuning for multimodal reasoning models
+v0216,out,high,other,none,filk song parody about AI takeover
+v0217,out,med,news,none,link post summarising UK government frontier AI paper
+v0218,in,high,research,none,AI control legibility protocols for trusted monitoring
+v0219,out,high,community,none,SafeBench prize competition announcement
+v0220,in,high,argument,none,toy model of corrigibility and value learning manipulation
+v0221,in,med,research,security_infosec,provable defense against prompt injection and jailbreaks in LLMs
+v0222,in,high,argument,none,catalogue of arguments that AI is an existential risk
+v0223,in,high,argument,none,disentangles deception; distributional shift and sharp left turn threat models
+v0224,in,med,argument,none,AGI power concentration eroding democracy; AI risk governance analysis
+v0225,out,med,community,none,org-structure advice for AI safety projects
+v0226,out,high,community,none,recruitment for AI safety awareness campaign
+v0227,in,low,argument,none,rebuts Kolmogorov argument against recursive self-improvement
+v0228,out,high,community,none,fellowship applications announcement
+v0229,in,med,research,none,safety guardrail moderation models for LLM outputs
+v0230,out,high,research,none,transformer architecture; capabilities
+v0231,out,high,research,none,RNN dynamics neuroscience analogy; no safety
+v0232,in,low,research,none,review of deception risks among learning agents in social learning MARL
+v0233,in,high,argument,none,problem with parliamentarian CEV alignment target
+v0234,in,med,argument,none,philosophical analysis of value alignment approaches
+v0235,out,high,other,none,ad for funding forum
+v0236,in,med,argument,none,podcast on forecasting existential risk from AI via XPT
+v0237,out,med,community,none,meta critique of SIAI and self-doubt; org-focused
+v0238,out,med,community,none,80k career review for US AI policy roles
+v0239,out,low,community,none,tutorial reproducing weak-to-strong experiment; no new contribution

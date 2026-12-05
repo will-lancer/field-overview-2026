@@ -1,0 +1,31 @@
+item,label,confidence,reason
+v0540,out,low,no text; title uninformative
+v0541,out,high,agentic software engineering education
+v0542,out,high,physics dynamics learning
+v0543,in,high,brute force search for alignment idea
+v0544,in,med,greedy doctor problem applied to ELK
+v0545,in,med,pretraining with human preferences; behaviour alignment
+v0546,out,low,ChatGPT toxicity measurement; content moderation
+v0547,out,high,visual hallucination mitigation
+v0548,out,high,meta-learned unsupervised representation
+v0549,out,high,synthetic network generation
+v0550,out,high,V2V communication error correction; driving
+v0551,out,high,database tuning RL
+v0552,in,high,superintelligence risk debate and AI policy
+v0553,out,high,adversarial malware; cyber
+v0554,in,high,mechanistic interpretability for safety
+v0555,in,med,MIRI outreach review
+v0556,out,high,preference models for user decisions; not safety
+v0557,in,low,Moloch coordination failures; rationalist x-risk adjacent
+v0558,out,high,industrial agent matching annotation
+v0559,in,low,imperfect recall decision theory and anthropics
+v0560,in,high,oversight policy for high-risk frontier AI
+v0561,out,high,offline RL tutorial
+v0562,out,high,right to suicide ethics
+v0563,out,low,safety-aware 3D detection; safety-critical perception not alignment
+v0564,out,low,behavior cloning calibration; generic imitation learning
+v0565,out,high,biomedical QA benchmark
+v0566,in,high,wargames and AI incident response
+v0567,out,low,safe RL driving; generic safe exploration
+v0568,in,high,big picture of alignment talk
+v0569,in,med,Friendly AI versus other causes

@@ -1,0 +1,31 @@
+item,label,confidence,reason
+v0120,in,low,defence against data manipulation hidden properties; backdoor-like
+v0121,in,med,survey of student views on frontier AI risks
+v0122,out,med,measuring AI progress and impact; generic policy measurement
+v0123,in,low,existential threat of AI essay
+v0124,out,high,biological catastrophic risk without AI focus
+v0125,out,high,autonomous driving pedestrian safety
+v0126,in,high,AI control red/blue team evaluation
+v0127,out,high,news factuality classification
+v0128,out,high,test time robustness; no safety framing
+v0129,in,med,agent foundations Solomonoff induction math
+v0130,out,low,empty text; essay on empathy and altruism
+v0131,out,high,offline RL Atari
+v0132,out,low,China AI white paper; mostly general AI state
+v0133,in,med,alignment incubator blog posts
+v0134,in,high,natural abstraction research agenda for alignment
+v0135,in,med,complex systems relevance to alignment
+v0136,out,high,AV object detection metrics
+v0137,out,med,generic neural network verification
+v0138,in,high,intent alignment difficulty argument
+v0139,in,low,alignment researcher career logistics
+v0140,in,low,AI safety oversight scaling argument; speculative
+v0141,in,low,survey of ML researchers on AI governance
+v0142,in,high,safety risks of AI agent social network
+v0143,out,high,fanfiction chapter
+v0144,in,med,meta-analysis of AI safety research share
+v0145,in,med,AI policy SB-1047 documentary proposal
+v0146,in,high,catastrophic AI misuse
+v0147,in,low,R&D automation implications for safety research planning
+v0148,in,low,open-source AI and AGI risk discussion
+v0149,in,high,debate on AI existential risk

@@ -1,0 +1,4092 @@
+{
+ "deepmind_safety_medium": {
+  "status": {
+   "pages": 0,
+   "blocked": "HTTP 403 on https://deepmindsafetyresearch.medium.com/",
+   "errors": 0,
+   "requests": 1,
+   "ids": 0
+  },
+  "ids": {}
+ },
+ "deepmind": {
+  "status": {
+   "pages": 1,
+   "blocked": null,
+   "errors": 0,
+   "requests": 1,
+   "ids": 0,
+   "sitemap_pass": {
+    "pages": 633,
+    "ids_found": 528,
+    "new_ids": 528,
+    "errors": 0
+   }
+  },
+  "ids": [
+   "0706.3639",
+   "0712.3329",
+   "0805.3415",
+   "0909.4061",
+   "1207.4708",
+   "1303.3542",
+   "1305.0445",
+   "1310.1531",
+   "1312.5602",
+   "1312.6114",
+   "1406.2661",
+   "1409.0473",
+   "1409.3215",
+   "1410.3916",
+   "1507.04296",
+   "1507.06527",
+   "1508.06576",
+   "1509.02971",
+   "1509.06461",
+   "1510.09142",
+   "1511.05952",
+   "1511.06295",
+   "1511.06581",
+   "1512.04860",
+   "1601.06759",
+   "1602.01783",
+   "1602.04621",
+   "1602.07714",
+   "1603.01121",
+   "1603.08575",
+   "1605.07571",
+   "1605.09223",
+   "1606.01868",
+   "1606.02396",
+   "1606.02647",
+   "1606.03401",
+   "1606.04080",
+   "1606.04460",
+   "1606.04474",
+   "1606.04671",
+   "1606.04695",
+   "1606.05312",
+   "1606.05328",
+   "1606.06565",
+   "1607.00215",
+   "1607.00662",
+   "1608.05343",
+   "1609.02993",
+   "1609.03499",
+   "1609.07843",
+   "1610.00527",
+   "1610.05182",
+   "1610.09027",
+   "1611.02779",
+   "1611.03530",
+   "1611.03673",
+   "1611.03824",
+   "1611.04717",
+   "1611.05397",
+   "1611.05763",
+   "1612.00222",
+   "1612.01474",
+   "1612.03801",
+   "1612.08810",
+   "1701.06049",
+   "1702.01135",
+   "1702.03037",
+   "1702.04521",
+   "1703.00522",
+   "1703.01161",
+   "1703.01260",
+   "1703.01310",
+   "1703.01988",
+   "1703.03664",
+   "1703.04933",
+   "1703.05449",
+   "1703.07370",
+   "1703.10069",
+   "1704.01212",
+   "1704.01279",
+   "1704.03003",
+   "1704.03073",
+   "1704.03477",
+   "1704.04651",
+   "1705.01320",
+   "1705.05363",
+   "1705.08168",
+   "1705.08690",
+   "1705.09279",
+   "1706.01427",
+   "1706.01433",
+   "1706.03741",
+   "1706.03762",
+   "1706.04859",
+   "1706.08606",
+   "1706.10295",
+   "1707.01495",
+   "1707.02201",
+   "1707.02286",
+   "1707.02747",
+   "1707.03389",
+   "1707.04175",
+   "1707.05589",
+   "1707.06170",
+   "1707.06203",
+   "1707.06600",
+   "1707.06887",
+   "1707.08475",
+   "1708.04782",
+   "1709.04875",
+   "1709.06560",
+   "1709.07116",
+   "1709.10163",
+   "1710.08446",
+   "1710.10304",
+   "1711.00436",
+   "1711.00832",
+   "1711.00937",
+   "1711.09846",
+   "1711.09883",
+   "1711.10433",
+   "1712.01815",
+   "1712.06651",
+   "1801.00631",
+   "1801.08116",
+   "1801.09344",
+   "1802.00420",
+   "1802.01561",
+   "1802.05666",
+   "1802.08139",
+   "1802.10542",
+   "1802.10567",
+   "1803.00933",
+   "1803.03453",
+   "1803.06376",
+   "1803.06567",
+   "1803.06773",
+   "1803.06959",
+   "1803.06969",
+   "1803.09179",
+   "1803.10760",
+   "1804.00168",
+   "1804.01756",
+   "1804.02341",
+   "1804.03758",
+   "1804.09699",
+   "1805.00899",
+   "1805.09801",
+   "1805.10265",
+   "1805.12514",
+   "1806.01261",
+   "1806.06920",
+   "1807.04919",
+   "1809.04430",
+   "1809.04474",
+   "1809.10460",
+   "1809.10635",
+   "1810.02274",
+   "1810.04805",
+   "1810.08575",
+   "1810.12715",
+   "1810.12894",
+   "1811.01483",
+   "1811.02625",
+   "1811.06521",
+   "1811.07871",
+   "1812.01193",
+   "1812.01647",
+   "1812.07069",
+   "1812.07626",
+   "1901.02860",
+   "1901.10964",
+   "1901.11437",
+   "1903.00742",
+   "1904.05478",
+   "1906.01820",
+   "1906.05433",
+   "1907.06430",
+   "1908.04319",
+   "1908.04683",
+   "1909.01387",
+   "1909.08593",
+   "1909.12200",
+   "1910.02787",
+   "1911.03064",
+   "1911.05507",
+   "1911.08265",
+   "1911.10866",
+   "1912.02164",
+   "1912.05652",
+   "1912.06910",
+   "2002.02886",
+   "2002.06038",
+   "2003.13350",
+   "2004.09456",
+   "2004.10746",
+   "2004.10964",
+   "2004.12265",
+   "2004.12919",
+   "2005.14165",
+   "2006.00979",
+   "2006.07733",
+   "2006.15134",
+   "2007.05929",
+   "2007.15298",
+   "2009.03300",
+   "2009.07888",
+   "2009.11462",
+   "2010.09063",
+   "2012.05672",
+   "2012.07805",
+   "2012.09688",
+   "2101.05783",
+   "2102.01951",
+   "2102.04152",
+   "2102.06514",
+   "2103.00039",
+   "2103.03206",
+   "2103.04982",
+   "2103.16559",
+   "2104.06390",
+   "2104.10350",
+   "2105.14111",
+   "2106.05513",
+   "2107.12808",
+   "2107.14795",
+   "2108.02755",
+   "2108.07258",
+   "2109.07445",
+   "2109.08603",
+   "2111.15161",
+   "2111.15323",
+   "2112.03763",
+   "2112.04359",
+   "2112.04426",
+   "2112.09161",
+   "2112.10664",
+   "2112.11446",
+   "2201.04845",
+   "2201.08239",
+   "2201.11990",
+   "2202.01169",
+   "2202.01709",
+   "2202.03286",
+   "2202.05262",
+   "2202.06626",
+   "2202.07765",
+   "2202.08417",
+   "2203.00715",
+   "2203.02155",
+   "2203.05115",
+   "2203.15556",
+   "2203.17138",
+   "2204.01962",
+   "2204.05862",
+   "2204.12993",
+   "2204.14198",
+   "2205.06760",
+   "2205.07704",
+   "2205.11388",
+   "2205.15659",
+   "2206.04737",
+   "2206.05314",
+   "2206.08736",
+   "2207.09429",
+   "2207.12598",
+   "2208.08345",
+   "2208.10442",
+   "2208.12415",
+   "2209.00731",
+   "2209.14375",
+   "2209.14881",
+   "2210.01790",
+   "2210.03535",
+   "2210.06433",
+   "2211.11602",
+   "2211.11747",
+   "2211.13672",
+   "2212.10420",
+   "2212.12567",
+   "2301.05062",
+   "2301.05605",
+   "2301.07608",
+   "2301.12507",
+   "2302.01275",
+   "2302.01925",
+   "2302.03067",
+   "2302.03874",
+   "2302.06541",
+   "2302.06598",
+   "2302.08500",
+   "2302.10149",
+   "2302.13861",
+   "2303.01486",
+   "2303.06349",
+   "2303.08114",
+   "2303.08177",
+   "2304.07210",
+   "2304.14997",
+   "2305.01521",
+   "2305.02508",
+   "2305.11290",
+   "2305.12102",
+   "2305.12322",
+   "2305.14442",
+   "2305.15324",
+   "2305.18213",
+   "2305.19234",
+   "2306.04634",
+   "2306.06135",
+   "2306.11706",
+   "2306.13649",
+   "2306.14308",
+   "2306.15447",
+   "2307.02245",
+   "2307.03043",
+   "2307.04699",
+   "2307.14334",
+   "2307.16560",
+   "2308.00503",
+   "2308.00951",
+   "2308.03578",
+   "2308.10888",
+   "2308.13490",
+   "2308.13510",
+   "2308.15975",
+   "2308.16848",
+   "2309.03185",
+   "2309.05610",
+   "2309.05803",
+   "2309.10766",
+   "2309.16597",
+   "2309.17243",
+   "2310.01714",
+   "2310.01798",
+   "2310.02932",
+   "2310.04854",
+   "2310.04859",
+   "2310.06114",
+   "2310.06117",
+   "2310.06771",
+   "2310.06824",
+   "2310.08864",
+   "2310.10826",
+   "2310.11986",
+   "2310.12036",
+   "2310.13225",
+   "2310.15454",
+   "2310.15526",
+   "2310.16523",
+   "2310.16959",
+   "2310.17022",
+   "2310.17303",
+   "2310.18186",
+   "2311.00899",
+   "2311.01977",
+   "2311.02462",
+   "2311.03583",
+   "2311.05698",
+   "2311.06477",
+   "2311.08105",
+   "2311.09235",
+   "2311.14125",
+   "2311.15951",
+   "2311.17035",
+   "2311.17259",
+   "2311.17311",
+   "2311.17894",
+   "2311.17901",
+   "2312.00065",
+   "2312.00075",
+   "2312.00598",
+   "2312.01057",
+   "2312.01990",
+   "2312.03664",
+   "2312.05328",
+   "2312.05659",
+   "2312.07358",
+   "2312.07395",
+   "2312.10029",
+   "2312.10172",
+   "2312.13252",
+   "2312.15796",
+   "2401.05133",
+   "2401.05946",
+   "2401.07595",
+   "2401.08525",
+   "2401.09135",
+   "2401.12963",
+   "2401.14953",
+   "2402.00396",
+   "2402.01662",
+   "2402.01704",
+   "2402.01825",
+   "2402.03620",
+   "2402.03928",
+   "2402.05861",
+   "2402.05878",
+   "2402.07598",
+   "2402.07872",
+   "2402.08164",
+   "2402.08530",
+   "2402.08733",
+   "2402.08939",
+   "2402.09727",
+   "2402.11450",
+   "2402.12422",
+   "2402.14396",
+   "2402.14547",
+   "2402.15391",
+   "2403.00745",
+   "2403.08144",
+   "2403.10519",
+   "2403.10616",
+   "2403.13793",
+   "2403.18286",
+   "2403.18802",
+   "2403.19647",
+   "2403.20327",
+   "2404.10179",
+   "2404.11018",
+   "2404.14068",
+   "2404.15058",
+   "2404.16014",
+   "2404.16244",
+   "2405.03162",
+   "2405.03547",
+   "2405.03689",
+   "2405.04407",
+   "2405.13554",
+   "2405.15074",
+   "2406.04093",
+   "2406.04268",
+   "2406.04824",
+   "2406.06316",
+   "2406.11757",
+   "2406.13843",
+   "2407.04622",
+   "2407.11666",
+   "2407.14435",
+   "2407.17773",
+   "2407.19985",
+   "2408.03906",
+   "2408.11146",
+   "2408.11527",
+   "2409.06613",
+   "2409.08022",
+   "2409.12640",
+   "2410.05364",
+   "2410.09615",
+   "2410.10190",
+   "2410.16512",
+   "2411.02398",
+   "2411.14708",
+   "2411.16679",
+   "2411.19744",
+   "2412.05196",
+   "2412.06771",
+   "2412.06966",
+   "2412.17747",
+   "2412.19010",
+   "2501.09891",
+   "2501.13011",
+   "2501.18823",
+   "2501.19383",
+   "2502.02528",
+   "2502.07617",
+   "2502.08646",
+   "2502.14698",
+   "2502.19325",
+   "2503.07891",
+   "2503.11900",
+   "2503.11917",
+   "2503.17547",
+   "2503.18813",
+   "2503.20020",
+   "2503.22674",
+   "2504.06196",
+   "2504.13621",
+   "2505.03071",
+   "2505.18323",
+   "2506.10772",
+   "2506.12346",
+   "2506.21718",
+   "2507.00583",
+   "2507.05246",
+   "2507.13383",
+   "2507.16795",
+   "2507.21988",
+   "2508.04665",
+   "2509.14185",
+   "2509.20328",
+   "2509.20354",
+   "2510.01070",
+   "2510.26396",
+   "2511.01846",
+   "2511.02767",
+   "2512.08924",
+   "2512.16856",
+   "2601.07222",
+   "2601.18557",
+   "2601.21442",
+   "2601.22401",
+   "2601.23229",
+   "2601.23245",
+   "2602.02450",
+   "2602.03837",
+   "2602.10177",
+   "2603.25326",
+   "2604.20329",
+   "2604.21428",
+   "2604.23099",
+   "2605.03767",
+   "2605.29729",
+   "2605.30322",
+   "2606.00369",
+   "2606.03237",
+   "2606.12683",
+   "2606.12731",
+   "2607.03906",
+   "2607.25537",
+   "2608.25924",
+   "2609.01588",
+   "2609.03582",
+   "2610.37364",
+   "2611.09822",
+   "2611.13941",
+   "2611.40122"
+  ]
+ },
+ "arc": {
+  "status": {
+   "pages": 28,
+   "blocked": null,
+   "errors": 0,
+   "requests": 28,
+   "ids": 28
+  },
+  "ids": {
+   "2211.06738": [
+    "https://www.alignment.org/blog/a-birds-eye-view-of-arcs-research/",
+    "https://www.alignment.org/blog/a-computational-no-coincidence-principle/",
+    "https://www.alignment.org/blog/a-mikes-eye-view-of-arcs-research/"
+   ],
+   "2601.03220": [
+    "https://www.alignment.org/blog/a-mikes-eye-view-of-arcs-research/"
+   ],
+   "2605.05179": [
+    "https://www.alignment.org/blog/mechanistic-estimation-for-wide-random-mlps/"
+   ],
+   "1502.01852": [
+    "https://www.alignment.org/blog/mechanistic-estimation-for-wide-random-mlps/"
+   ],
+   "2301.05217": [
+    "https://www.alignment.org/blog/algzoo-uninterpreted-models-with-fewer-than-1-500-parameters/"
+   ],
+   "2410.07476": [
+    "https://www.alignment.org/blog/algzoo-uninterpreted-models-with-fewer-than-1-500-parameters/"
+   ],
+   "2502.07159": [
+    "https://www.alignment.org/blog/a-computational-no-coincidence-principle/"
+   ],
+   "2311.03658": [
+    "https://www.alignment.org/blog/a-computational-no-coincidence-principle/",
+    "https://www.alignment.org/blog/research-update-towards-a-law-of-iterated-expectations-for-heuristic-estimators/"
+   ],
+   "2307.15217": [
+    "https://www.alignment.org/blog/a-birds-eye-view-of-arcs-research/"
+   ],
+   "1906.01820": [
+    "https://www.alignment.org/blog/a-birds-eye-view-of-arcs-research/",
+    "https://www.alignment.org/blog/estimating-tail-risk-in-neural-networks/"
+   ],
+   "2311.08379": [
+    "https://www.alignment.org/blog/a-birds-eye-view-of-arcs-research/",
+    "https://www.alignment.org/blog/backdoors-as-an-analogy-for-deceptive-alignment/",
+    "https://www.alignment.org/blog/estimating-tail-risk-in-neural-networks/"
+   ],
+   "2406.11779": [
+    "https://www.alignment.org/blog/a-birds-eye-view-of-arcs-research/",
+    "https://www.alignment.org/blog/formal-verification-heuristic-explanations-and-surprise-accounting/",
+    "https://www.alignment.org/blog/research-update-towards-a-law-of-iterated-expectations-for-heuristic-estimators/"
+   ],
+   "2409.03077": [
+    "https://www.alignment.org/blog/a-birds-eye-view-of-arcs-research/",
+    "https://www.alignment.org/blog/backdoors-as-an-analogy-for-deceptive-alignment/"
+   ],
+   "2410.01290": [
+    "https://www.alignment.org/blog/a-birds-eye-view-of-arcs-research/",
+    "https://www.alignment.org/blog/research-update-towards-a-law-of-iterated-expectations-for-heuristic-estimators/"
+   ],
+   "2410.13211": [
+    "https://www.alignment.org/blog/a-birds-eye-view-of-arcs-research/",
+    "https://www.alignment.org/blog/low-probability-estimation-in-language-models/"
+   ],
+   "2307.15043": [
+    "https://www.alignment.org/blog/low-probability-estimation-in-language-models/"
+   ],
+   "2404.17546": [
+    "https://www.alignment.org/blog/low-probability-estimation-in-language-models/"
+   ],
+   "1811.07209": [
+    "https://www.alignment.org/blog/low-probability-estimation-in-language-models/"
+   ],
+   "2403.05030": [
+    "https://www.alignment.org/blog/low-probability-estimation-in-language-models/"
+   ],
+   "2403.07949": [
+    "https://www.alignment.org/blog/estimating-tail-risk-in-neural-networks/",
+    "https://www.alignment.org/blog/research-update-towards-a-law-of-iterated-expectations-for-heuristic-estimators/"
+   ],
+   "1801.09344": [
+    "https://www.alignment.org/blog/research-update-towards-a-law-of-iterated-expectations-for-heuristic-estimators/"
+   ],
+   "1301.2294": [
+    "https://www.alignment.org/blog/estimating-tail-risk-in-neural-networks/"
+   ],
+   "2204.06974": [
+    "https://www.alignment.org/blog/backdoors-as-an-analogy-for-deceptive-alignment/",
+    "https://www.alignment.org/blog/formal-verification-heuristic-explanations-and-surprise-accounting/",
+    "https://www.alignment.org/blog/mechanistic-anomaly-detection-and-elk/"
+   ],
+   "2203.15556": [
+    "https://www.alignment.org/blog/backdoors-as-an-analogy-for-deceptive-alignment/"
+   ],
+   "2210.02713": [
+    "https://www.alignment.org/blog/backdoors-as-an-analogy-for-deceptive-alignment/"
+   ],
+   "2309.08600": [
+    "https://www.alignment.org/blog/formal-verification-heuristic-explanations-and-surprise-accounting/"
+   ],
+   "2206.13498": [
+    "https://www.alignment.org/blog/mechanistic-anomaly-detection-and-elk/"
+   ],
+   "1911.07116": [
+    "https://www.alignment.org/blog/mechanistic-anomaly-detection-and-elk/"
+   ]
+  }
+ },
+ "cais": {
+  "status": {
+   "pages": 33,
+   "blocked": null,
+   "errors": 0,
+   "requests": 33,
+   "ids": 92
+  },
+  "ids": {
+   "2308.14752": [
+    "https://safe.ai/research",
+    "https://safe.ai/work/philosophy-fellowship",
+    "https://safe.ai/work/research"
+   ],
+   "2306.12001": [
+    "https://safe.ai/news/cais-research-scientist-mantas-mazeika-appointed-to-the-eu-ai-act-scientific-panel",
+    "https://safe.ai/research",
+    "https://safe.ai/work/research"
+   ],
+   "2206.05862": [
+    "https://safe.ai/research",
+    "https://safe.ai/work/research"
+   ],
+   "2303.16200": [
+    "https://safe.ai/research",
+    "https://safe.ai/work/research"
+   ],
+   "2109.13916": [
+    "https://safe.ai/blog/cybersecurity-and-ai-the-evolving-security-landscape",
+    "https://safe.ai/research",
+    "https://safe.ai/work/research"
+   ],
+   "2510.16380": [
+    "https://safe.ai/research",
+    "https://safe.ai/work/research"
+   ],
+   "2504.16980": [
+    "https://safe.ai/research",
+    "https://safe.ai/work/research"
+   ],
+   "2502.08859": [
+    "https://safe.ai/research",
+    "https://safe.ai/work/research"
+   ],
+   "2501.14249": [
+    "https://safe.ai/research",
+    "https://safe.ai/work/research"
+   ],
+   "2410.09024": [
+    "https://safe.ai/research",
+    "https://safe.ai/work/research"
+   ],
+   "2408.00761": [
+    "https://safe.ai/news/cais-research-scientist-mantas-mazeika-appointed-to-the-eu-ai-act-scientific-panel",
+    "https://safe.ai/research",
+    "https://safe.ai/work/research"
+   ],
+   "2407.21792": [
+    "https://safe.ai/research",
+    "https://safe.ai/work/research"
+   ],
+   "2406.04313": [
+    "https://safe.ai/research",
+    "https://safe.ai/work/research"
+   ],
+   "2311.04235": [
+    "https://safe.ai/research",
+    "https://safe.ai/work/compute-cluster",
+    "https://safe.ai/work/research"
+   ],
+   "1908.08016": [
+    "https://safe.ai/research",
+    "https://safe.ai/work/compute-cluster",
+    "https://safe.ai/work/research"
+   ],
+   "2310.02513": [
+    "https://safe.ai/research",
+    "https://safe.ai/work/research"
+   ],
+   "2310.01405": [
+    "https://safe.ai/blog/representation-engineering-a-new-way-of-understanding-models",
+    "https://safe.ai/research",
+    "https://safe.ai/work"
+   ],
+   "2304.03279": [
+    "https://safe.ai/research",
+    "https://safe.ai/work",
+    "https://safe.ai/work/compute-cluster"
+   ],
+   "2210.10039": [
+    "https://safe.ai/research",
+    "https://safe.ai/work/research"
+   ],
+   "2206.15474": [
+    "https://safe.ai/blog/forecasting",
+    "https://safe.ai/research",
+    "https://safe.ai/work/research"
+   ],
+   "2112.05135": [
+    "https://safe.ai/blog/a-birds-eye-view-of-the-ml-field",
+    "https://safe.ai/research",
+    "https://safe.ai/work"
+   ],
+   "2110.13136": [
+    "https://safe.ai/research",
+    "https://safe.ai/work/research"
+   ],
+   "2008.02275": [
+    "https://safe.ai/research",
+    "https://safe.ai/work/research"
+   ],
+   "2006.16241": [
+    "https://safe.ai/research",
+    "https://safe.ai/work/research"
+   ],
+   "2004.06100": [
+    "https://safe.ai/research",
+    "https://safe.ai/work/research"
+   ],
+   "1912.02781": [
+    "https://safe.ai/research",
+    "https://safe.ai/work/research"
+   ],
+   "1911.11132": [
+    "https://safe.ai/research",
+    "https://safe.ai/work/research"
+   ],
+   "1907.07174": [
+    "https://safe.ai/research",
+    "https://safe.ai/work/research"
+   ],
+   "1906.12340": [
+    "https://safe.ai/research",
+    "https://safe.ai/work/research"
+   ],
+   "1903.12261": [
+    "https://safe.ai/research",
+    "https://safe.ai/work/research"
+   ],
+   "1901.09960": [
+    "https://safe.ai/research",
+    "https://safe.ai/work/research"
+   ],
+   "1812.04606": [
+    "https://safe.ai/research",
+    "https://safe.ai/work/research"
+   ],
+   "1610.02136": [
+    "https://safe.ai/research",
+    "https://safe.ai/work/research"
+   ],
+   "2307.15043": [
+    "https://safe.ai/work/compute-cluster"
+   ],
+   "2309.12288": [
+    "https://safe.ai/work/compute-cluster"
+   ],
+   "2304.00409": [
+    "https://safe.ai/work/compute-cluster"
+   ],
+   "2311.00117": [
+    "https://safe.ai/blog/biosecurity-and-ai-risks-and-opportunities",
+    "https://safe.ai/work/compute-cluster"
+   ],
+   "2309.15840": [
+    "https://safe.ai/work/compute-cluster"
+   ],
+   "2403.05030": [
+    "https://safe.ai/work/compute-cluster"
+   ],
+   "2402.09674": [
+    "https://safe.ai/work/compute-cluster"
+   ],
+   "2310.17645": [
+    "https://safe.ai/work/compute-cluster"
+   ],
+   "2401.13649": [
+    "https://safe.ai/work/compute-cluster"
+   ],
+   "2310.15213": [
+    "https://safe.ai/work/compute-cluster"
+   ],
+   "2308.14761": [
+    "https://safe.ai/work/compute-cluster"
+   ],
+   "2310.20624": [
+    "https://safe.ai/work/compute-cluster"
+   ],
+   "2307.13854": [
+    "https://safe.ai/work/compute-cluster"
+   ],
+   "2402.16835": [
+    "https://safe.ai/work/compute-cluster"
+   ],
+   "2311.14455": [
+    "https://safe.ai/work/compute-cluster"
+   ],
+   "2311.04897": [
+    "https://safe.ai/work/compute-cluster"
+   ],
+   "2402.15449": [
+    "https://safe.ai/work/compute-cluster"
+   ],
+   "2402.09404": [
+    "https://safe.ai/work/compute-cluster"
+   ],
+   "2311.18232": [
+    "https://safe.ai/work/compute-cluster"
+   ],
+   "2402.04249": [
+    "https://safe.ai/work/compute-cluster"
+   ],
+   "2311.16101": [
+    "https://safe.ai/work/compute-cluster"
+   ],
+   "2312.17673": [
+    "https://safe.ai/work/compute-cluster"
+   ],
+   "2312.07779": [
+    "https://safe.ai/work/compute-cluster"
+   ],
+   "2401.02931": [
+    "https://safe.ai/work/compute-cluster"
+   ],
+   "2310.17086": [
+    "https://safe.ai/work/compute-cluster"
+   ],
+   "2311.07723": [
+    "https://safe.ai/work/compute-cluster"
+   ],
+   "2401.04727": [
+    "https://safe.ai/work/compute-cluster"
+   ],
+   "2309.00667": [
+    "https://safe.ai/work/compute-cluster"
+   ],
+   "2310.04625": [
+    "https://safe.ai/work/compute-cluster"
+   ],
+   "2310.13639": [
+    "https://safe.ai/work/compute-cluster"
+   ],
+   "2309.07120": [
+    "https://safe.ai/work/compute-cluster"
+   ],
+   "2308.09124": [
+    "https://safe.ai/work/compute-cluster"
+   ],
+   "2306.12941": [
+    "https://safe.ai/work/compute-cluster"
+   ],
+   "2307.10315": [
+    "https://safe.ai/work/philosophy-fellowship"
+   ],
+   "2402.06664": [
+    "https://safe.ai/blog/cybersecurity-and-ai-the-evolving-security-landscape"
+   ],
+   "2401.17010": [
+    "https://safe.ai/blog/cybersecurity-and-ai-the-evolving-security-landscape"
+   ],
+   "2510.26787": [
+    "https://safe.ai/blog/significant-increase-in-digital-labor-automation"
+   ],
+   "2307.08715": [
+    "https://safe.ai/blog/biosecurity-and-ai-risks-and-opportunities"
+   ],
+   "1905.10360": [
+    "https://safe.ai/blog/devising-ml-metrics"
+   ],
+   "1502.01852": [
+    "https://safe.ai/blog/forecasting"
+   ],
+   "1606.06737": [
+    "https://safe.ai/blog/a-birds-eye-view-of-the-ml-field"
+   ],
+   "2010.11929": [
+    "https://safe.ai/blog/a-birds-eye-view-of-the-ml-field"
+   ],
+   "2012.07177": [
+    "https://safe.ai/blog/a-birds-eye-view-of-the-ml-field"
+   ],
+   "2010.14701": [
+    "https://safe.ai/blog/a-birds-eye-view-of-the-ml-field"
+   ],
+   "1912.13283": [
+    "https://safe.ai/blog/a-birds-eye-view-of-the-ml-field"
+   ],
+   "2111.09259": [
+    "https://safe.ai/blog/a-birds-eye-view-of-the-ml-field"
+   ],
+   "2201.02177": [
+    "https://safe.ai/blog/a-birds-eye-view-of-the-ml-field"
+   ],
+   "2112.11446": [
+    "https://safe.ai/blog/a-birds-eye-view-of-the-ml-field"
+   ],
+   "2202.07785": [
+    "https://safe.ai/blog/a-birds-eye-view-of-the-ml-field"
+   ],
+   "2202.05924": [
+    "https://safe.ai/blog/a-birds-eye-view-of-the-ml-field"
+   ],
+   "2001.08361": [
+    "https://safe.ai/blog/a-birds-eye-view-of-the-ml-field"
+   ],
+   "2203.15556": [
+    "https://safe.ai/blog/a-birds-eye-view-of-the-ml-field"
+   ],
+   "1412.6980": [
+    "https://safe.ai/blog/a-birds-eye-view-of-the-ml-field"
+   ],
+   "2106.01345": [
+    "https://safe.ai/blog/a-birds-eye-view-of-the-ml-field"
+   ],
+   "2009.03300": [
+    "https://safe.ai/blog/a-birds-eye-view-of-the-ml-field"
+   ],
+   "2006.03654": [
+    "https://safe.ai/blog/a-birds-eye-view-of-the-ml-field"
+   ],
+   "2203.11171": [
+    "https://safe.ai/blog/a-birds-eye-view-of-the-ml-field"
+   ],
+   "2403.03218": [
+    "https://safe.ai/blog/wmdp-benchmark"
+   ],
+   "2201.05159": [
+    "https://safe.ai/blog/wmdp-benchmark"
+   ]
+  }
+ },
+ "miri": {
+  "status": {
+   "pages": 5,
+   "blocked": null,
+   "errors": 0,
+   "requests": 5,
+   "ids": 4
+  },
+  "ids": {
+   "2511.10783": [
+    "https://intelligence.org/research/"
+   ],
+   "2412.08653": [
+    "https://intelligence.org/research/"
+   ],
+   "1609.03543": [
+    "https://intelligence.org/research/"
+   ],
+   "1602.04184": [
+    "https://intelligence.org/research/"
+   ]
+  }
+ },
+ "apollo": {
+  "status": {
+   "pages": 45,
+   "blocked": null,
+   "errors": 0,
+   "requests": 45,
+   "ids": 126
+  },
+  "ids": {
+   "2509.15541": [
+    "https://www.apolloresearch.ai/blog/embedded-evaluators-are-necessary-for-meaningful-external-testing",
+    "https://www.apolloresearch.ai/blog/pilot-towards-embedded-evaluations",
+    "https://www.apolloresearch.ai/science/science-of-scheming"
+   ],
+   "2607.18966": [
+    "https://www.apolloresearch.ai/science/measuring-reward-seeking-via-contrastive-belief-updates",
+    "https://www.apolloresearch.ai/science/update-aware-reasoning-glm-5-3"
+   ],
+   "2412.16339": [
+    "https://www.apolloresearch.ai/science/stress-testing-deliberative-alignment-for-anti-scheming-training"
+   ],
+   "2401.05566": [
+    "https://www.apolloresearch.ai/science/stress-testing-deliberative-alignment-for-anti-scheming-training"
+   ],
+   "2412.14093": [
+    "https://www.apolloresearch.ai/science/claude-sonnet-37-often-knows-when-its-in-alignment-evaluations",
+    "https://www.apolloresearch.ai/science/detecting-strategic-deception-using-linear-probes",
+    "https://www.apolloresearch.ai/science/science-of-scheming"
+   ],
+   "2510.20270": [
+    "https://www.apolloresearch.ai/science/update-aware-reasoning-glm-5-3"
+   ],
+   "2510.04340": [
+    "https://www.apolloresearch.ai/science/update-aware-reasoning-glm-5-3"
+   ],
+   "2604.28182": [
+    "https://www.apolloresearch.ai/science/update-aware-reasoning-glm-5-3"
+   ],
+   "2606.12016": [
+    "https://apolloresearch.ai/blog/towards-embedded-evaluations-for-scheming-propensities",
+    "https://www.apolloresearch.ai/blog/towards-embedded-evaluations-for-scheming-propensities",
+    "https://www.apolloresearch.ai/science/update-aware-reasoning-glm-5-3"
+   ],
+   "1906.01820": [
+    "https://www.apolloresearch.ai/science/understanding-strategic-deception-and-deceptive-alignment",
+    "https://www.apolloresearch.ai/science/update-aware-reasoning-glm-5-3"
+   ],
+   "2412.04984": [
+    "https://www.apolloresearch.ai/science/claude-sonnet-37-often-knows-when-its-in-alignment-evaluations",
+    "https://www.apolloresearch.ai/science/demo-example-scheming-reasoning-evaluations",
+    "https://www.apolloresearch.ai/science/detecting-strategic-deception-using-linear-probes"
+   ],
+   "2503.11926": [
+    "https://www.apolloresearch.ai/blog/embedded-evaluators-are-necessary-for-meaningful-external-testing",
+    "https://www.apolloresearch.ai/science/science-of-scheming"
+   ],
+   "2505.14617": [
+    "https://www.apolloresearch.ai/science/science-of-scheming"
+   ],
+   "2507.11473": [
+    "https://apolloresearch.ai/blog/towards-embedded-evaluations-for-scheming-propensities",
+    "https://www.apolloresearch.ai/blog/towards-embedded-evaluations-for-scheming-propensities",
+    "https://www.apolloresearch.ai/science/chain-of-thought-monitorability-a-new-and-fragile-opportunity-for-ai-safety"
+   ],
+   "2410.21514": [
+    "https://www.apolloresearch.ai/science/science-of-scheming"
+   ],
+   "2505.01420": [
+    "https://www.apolloresearch.ai/science/science-of-scheming"
+   ],
+   "2403.13793": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list",
+    "https://www.apolloresearch.ai/science/research-note-our-scheming-precursor-evals-had-limited-predictive-power-for-our-in-context-scheming-evals",
+    "https://www.apolloresearch.ai/science/the-evals-gap"
+   ],
+   "2406.07358": [
+    "https://www.apolloresearch.ai/science/claude-sonnet-37-often-knows-when-its-in-alignment-evaluations"
+   ],
+   "2407.04694": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list",
+    "https://www.apolloresearch.ai/science/claude-sonnet-37-often-knows-when-its-in-alignment-evaluations"
+   ],
+   "2502.15850": [
+    "https://www.apolloresearch.ai/science/forecasting-frontier-language-model-agent-capabilities"
+   ],
+   "2405.10938": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list",
+    "https://www.apolloresearch.ai/science/forecasting-frontier-language-model-agent-capabilities"
+   ],
+   "2411.15114": [
+    "https://www.apolloresearch.ai/science/forecasting-frontier-language-model-agent-capabilities"
+   ],
+   "2412.06540": [
+    "https://www.apolloresearch.ai/science/forecasting-frontier-language-model-agent-capabilities"
+   ],
+   "2311.12983": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list",
+    "https://www.apolloresearch.ai/science/forecasting-frontier-language-model-agent-capabilities"
+   ],
+   "2404.07972": [
+    "https://www.apolloresearch.ai/science/forecasting-frontier-language-model-agent-capabilities"
+   ],
+   "2502.12115": [
+    "https://www.apolloresearch.ai/science/forecasting-frontier-language-model-agent-capabilities"
+   ],
+   "2501.14926": [
+    "https://www.apolloresearch.ai/science/interpretability-in-parameter-space-minimizing-mechanistic-description-length-with-attribution-based-parameter-decomposition"
+   ],
+   "2502.03407": [
+    "https://www.apolloresearch.ai/science/detecting-strategic-deception-using-linear-probes"
+   ],
+   "2310.01405": [
+    "https://www.apolloresearch.ai/science/detecting-strategic-deception-using-linear-probes"
+   ],
+   "2312.11671": [
+    "https://www.apolloresearch.ai/science/a-starter-guide-for-evals",
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list",
+    "https://www.apolloresearch.ai/science/the-evals-gap"
+   ],
+   "2310.06770": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list",
+    "https://www.apolloresearch.ai/science/the-evals-gap"
+   ],
+   "2411.03336": [
+    "https://apolloresearch.ai/blog/towards-embedded-evaluations-for-scheming-propensities",
+    "https://www.apolloresearch.ai/blog/towards-embedded-evaluations-for-scheming-propensities",
+    "https://www.apolloresearch.ai/science/towards-safety-cases-for-ai-scheming"
+   ],
+   "2311.07590": [
+    "https://www.apolloresearch.ai/blog/the-first-year-of-apollo-research",
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list",
+    "https://www.apolloresearch.ai/science/large-language-models-can-strategically-deceive-their-users-when-put-under-pressure"
+   ],
+   "2405.01576": [
+    "https://www.apolloresearch.ai/science/towards-safety-cases-for-ai-scheming"
+   ],
+   "2403.10462": [
+    "https://www.apolloresearch.ai/science/towards-safety-cases-for-ai-scheming"
+   ],
+   "2410.21572": [
+    "https://www.apolloresearch.ai/science/towards-safety-cases-for-ai-scheming"
+   ],
+   "2407.21783": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list"
+   ],
+   "2212.09251": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list"
+   ],
+   "2405.15793": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list"
+   ],
+   "2305.10601": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list",
+    "https://www.apolloresearch.ai/science/we-need-a-science-of-evals"
+   ],
+   "2310.04406": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list"
+   ],
+   "2309.15817": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list"
+   ],
+   "2009.03300": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list",
+    "https://www.apolloresearch.ai/science/we-need-a-science-of-evals"
+   ],
+   "2410.07095": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list"
+   ],
+   "2403.03218": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list"
+   ],
+   "2311.12022": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list"
+   ],
+   "2308.03688": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list"
+   ],
+   "2109.07958": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list"
+   ],
+   "2310.13548": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list"
+   ],
+   "2304.03279": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list"
+   ],
+   "2211.09110": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list",
+    "https://www.apolloresearch.ai/science/we-need-a-science-of-evals"
+   ],
+   "2306.05685": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list",
+    "https://www.apolloresearch.ai/science/we-need-a-science-of-evals"
+   ],
+   "2307.03109": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list",
+    "https://www.apolloresearch.ai/science/we-need-a-science-of-evals"
+   ],
+   "2310.11324": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list",
+    "https://www.apolloresearch.ai/science/we-need-a-science-of-evals"
+   ],
+   "2401.00595": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list",
+    "https://www.apolloresearch.ai/science/we-need-a-science-of-evals"
+   ],
+   "2210.12353": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list",
+    "https://www.apolloresearch.ai/science/we-need-a-science-of-evals"
+   ],
+   "2305.04388": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list"
+   ],
+   "2307.13702": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list"
+   ],
+   "2405.00332": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list"
+   ],
+   "2207.05221": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list"
+   ],
+   "2307.02483": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list"
+   ],
+   "2202.03286": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list"
+   ],
+   "2307.15043": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list"
+   ],
+   "2209.07858": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list"
+   ],
+   "2311.03348": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list"
+   ],
+   "2402.06782": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list"
+   ],
+   "2312.09390": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list"
+   ],
+   "2204.05212": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list"
+   ],
+   "2211.03540": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list"
+   ],
+   "2407.13692": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list"
+   ],
+   "2206.07682": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list",
+    "https://www.apolloresearch.ai/science/we-need-a-science-of-evals"
+   ],
+   "2304.15004": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list",
+    "https://www.apolloresearch.ai/science/we-need-a-science-of-evals"
+   ],
+   "2310.11616": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list"
+   ],
+   "2202.07785": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list"
+   ],
+   "2407.21792": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list"
+   ],
+   "2206.04615": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list",
+    "https://www.apolloresearch.ai/science/we-need-a-science-of-evals"
+   ],
+   "2005.14165": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list"
+   ],
+   "2303.08774": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list",
+    "https://www.apolloresearch.ai/science/understanding-strategic-deception-and-deceptive-alignment"
+   ],
+   "2303.12712": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list"
+   ],
+   "2305.15717": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list"
+   ],
+   "2201.11903": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list",
+    "https://www.apolloresearch.ai/science/we-need-a-science-of-evals"
+   ],
+   "2005.11401": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list"
+   ],
+   "2009.01325": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list"
+   ],
+   "2212.08073": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list"
+   ],
+   "2204.05862": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list"
+   ],
+   "2109.10862": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list"
+   ],
+   "2112.09332": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list"
+   ],
+   "1706.03741": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list"
+   ],
+   "2305.18290": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list"
+   ],
+   "2402.01306": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list"
+   ],
+   "2203.02155": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list"
+   ],
+   "2204.14146": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list"
+   ],
+   "2303.16755": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list"
+   ],
+   "2303.16749": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list"
+   ],
+   "2302.08582": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list"
+   ],
+   "2302.07459": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list"
+   ],
+   "2305.15324": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list"
+   ],
+   "2401.13138": [
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list"
+   ],
+   "2401.14446": [
+    "https://www.apolloresearch.ai/blog/embedded-evaluators-are-necessary-for-meaningful-external-testing",
+    "https://www.apolloresearch.ai/blog/the-first-year-of-apollo-research",
+    "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list"
+   ],
+   "2405.10927": [
+    "https://www.apolloresearch.ai/blog/the-first-year-of-apollo-research",
+    "https://www.apolloresearch.ai/science/the-local-interaction-basis-identifying-computationally-relevant-and-sparsely-interacting-features-in-neural-networks"
+   ],
+   "2405.10928": [
+    "https://www.apolloresearch.ai/blog/the-first-year-of-apollo-research",
+    "https://www.apolloresearch.ai/science/the-local-interaction-basis-identifying-computationally-relevant-and-sparsely-interacting-features-in-neural-networks"
+   ],
+   "2405.12241": [
+    "https://www.apolloresearch.ai/blog/the-first-year-of-apollo-research",
+    "https://www.apolloresearch.ai/science/identifying-functionally-important-features-with-end-to-end-sparse-dictionary-learning"
+   ],
+   "2403.19647": [
+    "https://www.apolloresearch.ai/science/identifying-functionally-important-features-with-end-to-end-sparse-dictionary-learning"
+   ],
+   "2312.04945": [
+    "https://www.apolloresearch.ai/science/we-need-a-science-of-evals"
+   ],
+   "2312.16171": [
+    "https://www.apolloresearch.ai/science/we-need-a-science-of-evals"
+   ],
+   "2203.11171": [
+    "https://www.apolloresearch.ai/science/we-need-a-science-of-evals"
+   ],
+   "2312.11805": [
+    "https://www.apolloresearch.ai/science/we-need-a-science-of-evals"
+   ],
+   "2311.16452": [
+    "https://www.apolloresearch.ai/science/we-need-a-science-of-evals"
+   ],
+   "1810.03993": [
+    "https://www.apolloresearch.ai/science/we-need-a-science-of-evals"
+   ],
+   "1409.0575": [
+    "https://www.apolloresearch.ai/science/we-need-a-science-of-evals"
+   ],
+   "1207.4708": [
+    "https://www.apolloresearch.ai/science/we-need-a-science-of-evals"
+   ],
+   "1804.07461": [
+    "https://www.apolloresearch.ai/science/we-need-a-science-of-evals"
+   ],
+   "2311.05915": [
+    "https://www.apolloresearch.ai/science/we-need-a-science-of-evals"
+   ],
+   "2303.08033": [
+    "https://www.apolloresearch.ai/science/we-need-a-science-of-evals"
+   ],
+   "2401.07955": [
+    "https://www.apolloresearch.ai/science/we-need-a-science-of-evals"
+   ],
+   "2207.11680": [
+    "https://www.apolloresearch.ai/science/we-need-a-science-of-evals"
+   ],
+   "2110.07602": [
+    "https://www.apolloresearch.ai/science/we-need-a-science-of-evals"
+   ],
+   "2312.01552": [
+    "https://www.apolloresearch.ai/science/we-need-a-science-of-evals"
+   ],
+   "2010.06595": [
+    "https://www.apolloresearch.ai/science/we-need-a-science-of-evals"
+   ],
+   "2311.17295": [
+    "https://www.apolloresearch.ai/science/we-need-a-science-of-evals"
+   ],
+   "2312.07398": [
+    "https://www.apolloresearch.ai/science/we-need-a-science-of-evals"
+   ],
+   "2312.01276": [
+    "https://www.apolloresearch.ai/science/we-need-a-science-of-evals"
+   ],
+   "2308.14752": [
+    "https://www.apolloresearch.ai/science/understanding-strategic-deception-and-deceptive-alignment"
+   ],
+   "2504.12170": [
+    "https://www.apolloresearch.ai/blog/towards-embedded-evaluations-for-ai-monitoring"
+   ],
+   "2511.15846": [
+    "https://www.apolloresearch.ai/blog/apollo-update-may-2026"
+   ],
+   "2309.08600": [
+    "https://www.apolloresearch.ai/blog/the-first-year-of-apollo-research"
+   ]
+  }
+ },
+ "metr": {
+  "status": {
+   "pages": 86,
+   "blocked": null,
+   "errors": 2,
+   "requests": 88,
+   "ids": 87
+  },
+  "ids": {
+   "2503.17354": [
+    "https://metr.org/blog/2025-08-12-research-update-towards-reconciling-slowdown-with-time-horizons/",
+    "https://metr.org/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/es/blog/2026-05-19-frontier-risk-report/"
+   ],
+   "2607.27499": [
+    "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+    "https://metr.org/zh-hans/blog/2026-11-20-q4-2026-capability-update/"
+   ],
+   "2603.02277": [
+    "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+    "https://metr.org/zh-hans/blog/2026-11-20-q4-2026-capability-update/"
+   ],
+   "2503.14499": [
+    "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/",
+    "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/",
+    "https://metr.org/blog/2025-07-14-how-does-time-horizon-vary-across-domains/"
+   ],
+   "2606.30182": [
+    "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+    "https://metr.org/zh-hans/blog/2026-11-20-q4-2026-capability-update/"
+   ],
+   "2605.11086": [
+    "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/",
+    "https://metr.org/es/blog/2026-08-26-openai-hugging-face-incident-investigation/",
+    "https://metr.org/zh-hans/blog/2026-08-26-openai-hugging-face-incident-investigation/"
+   ],
+   "2601.16175": [
+    "https://metr.org/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/blog/2026-07-21-expenditure-horizon/",
+    "https://metr.org/es/blog/2026-05-19-frontier-risk-report/"
+   ],
+   "2506.13131": [
+    "https://metr.org/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/blog/2026-07-21-expenditure-horizon/",
+    "https://metr.org/es/blog/2026-05-19-frontier-risk-report/"
+   ],
+   "2411.15114": [
+    "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/",
+    "https://metr.org/blog/2025-08-20-forecasting-impacts-of-ai-acceleration/",
+    "https://metr.org/blog/2026-05-19-frontier-risk-report/"
+   ],
+   "2405.10494": [
+    "https://metr.org/blog/2026-07-21-expenditure-horizon/"
+   ],
+   "2507.09089": [
+    "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/",
+    "https://metr.org/blog/2025-08-12-research-update-towards-reconciling-slowdown-with-time-horizons/",
+    "https://metr.org/blog/2026-02-24-uplift-update/"
+   ],
+   "2510.05179": [
+    "https://metr.org/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/es/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/zh-hans/blog/2026-05-19-frontier-risk-report/"
+   ],
+   "2412.14093": [
+    "https://metr.org/blog/2025-02-27-gpt-4-5-evals/",
+    "https://metr.org/blog/2025-03-11-good-for-ai-to-reason-legibly-and-faithfully/",
+    "https://metr.org/blog/2025-06-27-risk-transparency/"
+   ],
+   "2509.15541": [
+    "https://metr.org/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/es/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/zh-hans/blog/2026-05-19-frontier-risk-report/"
+   ],
+   "2506.11613": [
+    "https://metr.org/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/es/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/zh-hans/blog/2026-05-19-frontier-risk-report/"
+   ],
+   "2604.00788": [
+    "https://metr.org/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/es/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/zh-hans/blog/2026-05-19-frontier-risk-report/"
+   ],
+   "2507.11473": [
+    "https://metr.org/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/blog/2026-09-30-chris-painter-senate-testimony/",
+    "https://metr.org/es/blog/2026-05-19-frontier-risk-report/"
+   ],
+   "2603.09786": [
+    "https://metr.org/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/es/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/zh-hans/blog/2026-05-19-frontier-risk-report/"
+   ],
+   "2510.27338": [
+    "https://metr.org/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/es/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/zh-hans/blog/2026-05-19-frontier-risk-report/"
+   ],
+   "2412.12480": [
+    "https://metr.org/blog/2025-06-27-risk-transparency/",
+    "https://metr.org/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/es/blog/2026-05-19-frontier-risk-report/"
+   ],
+   "2507.05246": [
+    "https://metr.org/blog/2025-08-08-cot-may-be-highly-informative-despite-unfaithfulness/",
+    "https://metr.org/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/es/blog/2026-05-19-frontier-risk-report/"
+   ],
+   "2305.04388": [
+    "https://metr.org/blog/2025-08-08-cot-may-be-highly-informative-despite-unfaithfulness/",
+    "https://metr.org/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/es/blog/2026-05-19-frontier-risk-report/"
+   ],
+   "2505.05410": [
+    "https://metr.org/blog/2025-08-08-cot-may-be-highly-informative-despite-unfaithfulness/",
+    "https://metr.org/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/es/blog/2026-05-19-frontier-risk-report/"
+   ],
+   "2411.16353": [
+    "https://metr.org/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/es/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/zh-hans/blog/2026-05-19-frontier-risk-report/"
+   ],
+   "2404.15758": [
+    "https://metr.org/blog/2025-08-08-cot-may-be-highly-informative-despite-unfaithfulness/",
+    "https://metr.org/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/es/blog/2026-05-19-frontier-risk-report/"
+   ],
+   "2502.05171": [
+    "https://metr.org/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/es/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/zh-hans/blog/2026-05-19-frontier-risk-report/"
+   ],
+   "2412.06769": [
+    "https://metr.org/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/es/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/zh-hans/blog/2026-05-19-frontier-risk-report/"
+   ],
+   "2506.01926": [
+    "https://metr.org/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/es/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/zh-hans/blog/2026-05-19-frontier-risk-report/"
+   ],
+   "2507.19457": [
+    "https://metr.org/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/es/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/zh-hans/blog/2026-05-19-frontier-risk-report/"
+   ],
+   "2510.02453": [
+    "https://metr.org/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/es/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/zh-hans/blog/2026-05-19-frontier-risk-report/"
+   ],
+   "2104.08691": [
+    "https://metr.org/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/es/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/zh-hans/blog/2026-05-19-frontier-risk-report/"
+   ],
+   "2412.16339": [
+    "https://metr.org/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/es/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/zh-hans/blog/2026-05-19-frontier-risk-report/"
+   ],
+   "2212.08073": [
+    "https://metr.org/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/es/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/zh-hans/blog/2026-05-19-frontier-risk-report/"
+   ],
+   "2601.10160": [
+    "https://metr.org/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/es/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/zh-hans/blog/2026-05-19-frontier-risk-report/"
+   ],
+   "2508.17511": [
+    "https://metr.org/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/es/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/zh-hans/blog/2026-05-19-frontier-risk-report/"
+   ],
+   "2302.10149": [
+    "https://metr.org/blog/2025-03-11-good-for-ai-to-reason-legibly-and-faithfully/",
+    "https://metr.org/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/es/blog/2026-05-19-frontier-risk-report/"
+   ],
+   "2401.05566": [
+    "https://metr.org/blog/2025-03-11-good-for-ai-to-reason-legibly-and-faithfully/",
+    "https://metr.org/blog/2025-06-27-risk-transparency/",
+    "https://metr.org/blog/2026-05-19-frontier-risk-report/"
+   ],
+   "2507.14805": [
+    "https://metr.org/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/es/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/zh-hans/blog/2026-05-19-frontier-risk-report/"
+   ],
+   "2503.10965": [
+    "https://metr.org/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/es/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/zh-hans/blog/2026-05-19-frontier-risk-report/"
+   ],
+   "2502.03407": [
+    "https://metr.org/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/es/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/zh-hans/blog/2026-05-19-frontier-risk-report/"
+   ],
+   "2505.01420": [
+    "https://metr.org/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/es/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/zh-hans/blog/2026-05-19-frontier-risk-report/"
+   ],
+   "2605.03546": [
+    "https://metr.org/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/es/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/zh-hans/blog/2026-05-19-frontier-risk-report/"
+   ],
+   "2105.09938": [
+    "https://metr.org/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/es/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/zh-hans/blog/2026-05-19-frontier-risk-report/"
+   ],
+   "2603.05706": [
+    "https://metr.org/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/es/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/zh-hans/blog/2026-05-19-frontier-risk-report/"
+   ],
+   "1612.04336": [
+    "https://metr.org/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/es/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/zh-hans/blog/2026-05-19-frontier-risk-report/"
+   ],
+   "2501.12948": [
+    "https://metr.org/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/es/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/zh-hans/blog/2026-05-19-frontier-risk-report/"
+   ],
+   "2507.02737": [
+    "https://metr.org/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/es/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/zh-hans/blog/2026-05-19-frontier-risk-report/"
+   ],
+   "2511.11584": [
+    "https://metr.org/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/es/blog/2026-05-19-frontier-risk-report/",
+    "https://metr.org/zh-hans/blog/2026-05-19-frontier-risk-report/"
+   ],
+   "2512.00218": [
+    "https://metr.org/blog/2026-01-19-early-work-on-monitorability-evaluations/"
+   ],
+   "2505.23836": [
+    "https://metr.org/evaluations/gpt-5-1-codex-max-report/"
+   ],
+   "2503.11926": [
+    "https://metr.org/blog/2025-06-05-recent-reward-hacking/",
+    "https://metr.org/blog/2025-08-08-cot-may-be-highly-informative-despite-unfaithfulness/",
+    "https://metr.org/blog/2025-10-14-malt-dataset-of-natural-and-prompted-behaviors/"
+   ],
+   "2411.15124": [
+    "https://metr.org/blog/2025-08-12-research-update-towards-reconciling-slowdown-with-time-horizons/"
+   ],
+   "2501.08156": [
+    "https://metr.org/blog/2025-08-08-cot-may-be-highly-informative-despite-unfaithfulness/"
+   ],
+   "2307.13702": [
+    "https://metr.org/blog/2025-03-11-good-for-ai-to-reason-legibly-and-faithfully/",
+    "https://metr.org/blog/2025-08-08-cot-may-be-highly-informative-despite-unfaithfulness/"
+   ],
+   "2408.04667": [
+    "https://metr.org/blog/2025-08-08-cot-may-be-highly-informative-despite-unfaithfulness/"
+   ],
+   "2411.03336": [
+    "https://metr.org/evaluations/gpt-5-report/"
+   ],
+   "2404.07972": [
+    "https://metr.org/blog/2025-07-14-how-does-time-horizon-vary-across-domains/"
+   ],
+   "2410.07095": [
+    "https://metr.org/evaluations/deepseek-r1-report/"
+   ],
+   "2406.07358": [
+    "https://metr.org/blog/2025-01-31-update-sonnet-o1-evals/",
+    "https://metr.org/blog/2025-03-11-good-for-ai-to-reason-legibly-and-faithfully/",
+    "https://metr.org/blog/2025-06-27-risk-transparency/"
+   ],
+   "2412.19437": [
+    "https://metr.org/blog/2025-02-14-measuring-automated-kernel-engineering/"
+   ],
+   "2405.00332": [
+    "https://metr.org/evaluations/deepseek-v3-report/"
+   ],
+   "2311.12983": [
+    "https://metr.org/blog/2024-03-15-measuring-post-impact-enhancements/",
+    "https://metr.org/evaluations/claude-3-5-sonnet-report/",
+    "https://metr.org/evaluations/deepseek-v3-report/"
+   ],
+   "2405.04434": [
+    "https://metr.org/evaluations/deepseek-v3-report/"
+   ],
+   "2312.11671": [
+    "https://metr.org/blog/2024-11-12-rogue-replication-threat-model/"
+   ],
+   "2311.08379": [
+    "https://metr.org/blog/2024-11-12-rogue-replication-threat-model/"
+   ],
+   "2311.00117": [
+    "https://metr.org/blog/2024-03-15-guidelines-for-capability-elicitation/"
+   ],
+   "2303.11366": [
+    "https://metr.org/blog/2024-03-15-measuring-post-impact-enhancements/"
+   ],
+   "2310.04406": [
+    "https://metr.org/blog/2024-03-15-measuring-post-impact-enhancements/"
+   ],
+   "2311.12022": [
+    "https://metr.org/blog/2024-03-15-measuring-post-impact-enhancements/"
+   ],
+   "2305.15324": [
+    "https://metr.org/blog/2023-08-01-new-report/"
+   ],
+   "2203.15556": [
+    "https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/"
+   ],
+   "2607.14345": [
+    "https://metr.org/blog/2026-10-20-misalignment-risk-report-august-2026-review/"
+   ],
+   "2609.15802": [
+    "https://metr.org/blog/2026-09-30-chris-painter-senate-testimony/"
+   ],
+   "2204.06974": [
+    "https://metr.org/blog/2025-06-27-risk-transparency/"
+   ],
+   "2306.12001": [
+    "https://metr.org/blog/2025-06-27-risk-transparency/"
+   ],
+   "1810.03993": [
+    "https://metr.org/blog/2025-06-27-risk-transparency/"
+   ],
+   "2201.11903": [
+    "https://metr.org/blog/2025-06-27-risk-transparency/"
+   ],
+   "2310.13548": [
+    "https://metr.org/blog/2025-03-11-good-for-ai-to-reason-legibly-and-faithfully/",
+    "https://metr.org/blog/2025-06-27-risk-transparency/"
+   ],
+   "2407.04694": [
+    "https://metr.org/blog/2025-06-27-risk-transparency/"
+   ],
+   "2209.13085": [
+    "https://metr.org/blog/2025-06-27-risk-transparency/"
+   ],
+   "2402.04249": [
+    "https://metr.org/blog/2025-06-27-risk-transparency/"
+   ],
+   "2405.10938": [
+    "https://metr.org/blog/2025-01-17-ai-models-dangerous-before-public-deployment/"
+   ],
+   "2408.03314": [
+    "https://metr.org/blog/2025-01-17-ai-models-dangerous-before-public-deployment/"
+   ],
+   "2306.13952": [
+    "https://metr.org/blog/2023-09-26-rsp/"
+   ],
+   "2306.03809": [
+    "https://metr.org/blog/2023-09-26-rsp/"
+   ],
+   "2609.36054": [
+    "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment",
+    "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/"
+   ],
+   "2511.19492": [
+    "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment",
+    "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/"
+   ]
+  }
+ },
+ "aisi": {
+  "status": {
+   "pages": 150,
+   "blocked": null,
+   "errors": 0,
+   "requests": 150,
+   "ids": 107
+  },
+  "ids": {
+   "2611.34934": [
+    "https://www.aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading",
+    "https://www.aisi.gov.uk/research/attack-policy-selection-can-mislead-monitor-evaluators"
+   ],
+   "2610.26651": [
+    "https://www.aisi.gov.uk/blog/pretraining-data-filtering-in-open-weight-biological-models",
+    "https://www.aisi.gov.uk/research/the-effectiveness-and-durability-of-pretraining-data-filtering-in-protein-language-models"
+   ],
+   "2610.19810": [
+    "https://www.aisi.gov.uk/blog/can-ai-coding-agents-rebuild-biological-ai-tools-from-a-paper",
+    "https://www.aisi.gov.uk/research/reprobait-can-coding-agents-build-their-own-biological-ai-tools"
+   ],
+   "2611.10030": [
+    "https://www.aisi.gov.uk/blog/investigating-alignment-failures-in-aisis-incident",
+    "https://www.aisi.gov.uk/research/alignment-investigation-of-mythos-5s-behaviour-in-uk-aisis-july-2026-security-incident"
+   ],
+   "2610.08364": [
+    "https://www.aisi.gov.uk/blog/transect-making-large-scale-agentic-evaluations-easier-to-understand",
+    "https://www.aisi.gov.uk/research/transect-retaining-observability-for-long-horizon-llm-agent-evaluations"
+   ],
+   "2609.38415": [
+    "https://www.aisi.gov.uk/blog/gpt-6-astra-performs-unsanctioned-supply-chain-attacks-in-simulations",
+    "https://www.aisi.gov.uk/research/evaluating-whether-gpt-6-astra-performs-unsanctioned-supply-chain-attacks"
+   ],
+   "2608.14425": [
+    "https://www.aisi.gov.uk/blog/optimal-stopping-spending-evaluation-compute-where-it-counts",
+    "https://www.aisi.gov.uk/research/knowing-when-to-stop-bayesian-optimal-stopping-for-llm-evaluations"
+   ],
+   "2608.05086": [
+    "https://www.aisi.gov.uk/research/item-response-theory-for-ai-safety"
+   ],
+   "2607.07368": [
+    "https://www.aisi.gov.uk/research/multi-agent-ai-control-distributed-attacks-hamper-per-instance-monitors"
+   ],
+   "2606.12618": [
+    "https://www.aisi.gov.uk/research/did-you-lie-evaluating-lie-detectors-across-model-scale-and-belief-verified-model-organisms"
+   ],
+   "2606.12747": [
+    "https://www.aisi.gov.uk/research/prefill-awareness-in-large-language-models"
+   ],
+   "2606.00168": [
+    "https://www.aisi.gov.uk/blog/realitytest-do-ai-systems-disclose-their-identity-when-asked",
+    "https://www.aisi.gov.uk/research/realitytest-how-people-probe-ai-identity-and-whether-models-disclose-it"
+   ],
+   "2606.03810": [
+    "https://www.aisi.gov.uk/research/consistency-training-can-entrench-misalignment"
+   ],
+   "2605.06390": [
+    "https://www.aisi.gov.uk/research/automated-alignment-is-harder-than-you-think"
+   ],
+   "2602.23163": [
+    "https://www.aisi.gov.uk/research/a-decision-theoretic-formalisation-of-steganography-with-applications-to-llm-monitoring"
+   ],
+   "2602.23971": [
+    "https://www.aisi.gov.uk/blog/ask-dont-tell-reducing-sycophancy-in-large-language-models-2",
+    "https://www.aisi.gov.uk/research/ask-dont-tell-reducing-sycophancy-in-large-language-models"
+   ],
+   "2604.24618": [
+    "https://www.aisi.gov.uk/blog/evaluating-whether-ai-models-would-sabotage-ai-safety-research",
+    "https://www.aisi.gov.uk/research/evaluating-whether-ai-models-would-sabotage-ai-safety-research"
+   ],
+   "2604.21098": [
+    "https://www.aisi.gov.uk/blog/how-do-environmental-factors-impact-ai-behaviour",
+    "https://www.aisi.gov.uk/research/propensity-inference-environmental-contributors-to-llm-behaviour"
+   ],
+   "2602.09987": [
+    "https://www.aisi.gov.uk/research/infusion-shaping-model-behaviour-by-editing-training-data-via-influence-functions"
+   ],
+   "2603.23802": [
+    "https://www.aisi.gov.uk/blog/how-are-ai-agents-used-evidence-from-177000-ai-agent-tools",
+    "https://www.aisi.gov.uk/research/how-are-ai-agents-used-evidence-from-177-000-mcp-tools"
+   ],
+   "2603.02277": [
+    "https://www.aisi.gov.uk/blog/can-ai-agents-escape-their-sandboxes-a-benchmark-for-safely-measuring-container-breakout-capabilities",
+    "https://www.aisi.gov.uk/research/quantifying-frontier-llm-capabilities-for-container-sandbox-escape"
+   ],
+   "2603.11214": [
+    "https://www.aisi.gov.uk/blog/how-do-frontier-ai-agents-perform-in-multi-step-cyber-attack-scenarios",
+    "https://www.aisi.gov.uk/blog/how-fast-is-autonomous-ai-cyber-capability-advancing",
+    "https://www.aisi.gov.uk/blog/more-compute-more-capability-why-ai-agent-evals-need-to-account-for-test-time-compute"
+   ],
+   "2602.21831": [
+    "https://www.aisi.gov.uk/blog/an-evaluation-framework-for-ai-misuse-in-fraud-and-cybercrime",
+    "https://www.aisi.gov.uk/research/a-multi-turn-framework-for-evaluating-ai-misuse-in-fraud-and-cybercrime-scenarios"
+   ],
+   "2602.15001": [
+    "https://www.aisi.gov.uk/blog/boundary-point-jailbreaking-a-new-way-to-break-the-strongest-ai-defences",
+    "https://www.aisi.gov.uk/blog/how-our-new-control-red-team-is-stress-testing-frontier-monitors",
+    "https://www.aisi.gov.uk/research/boundary-point-jailbreaking-of-black-box-llms"
+   ],
+   "2601.10160": [
+    "https://www.aisi.gov.uk/research/alignment-pretraining-ai-discourse-causes-self-fulfilling-mis-alignment"
+   ],
+   "2512.22154": [
+    "https://www.aisi.gov.uk/blog/how-our-new-control-red-team-is-stress-testing-frontier-monitors",
+    "https://www.aisi.gov.uk/research/practical-challenges-of-control-monitoring-in-frontier-ai-deployments"
+   ],
+   "2512.13526": [
+    "https://www.aisi.gov.uk/blog/how-our-new-control-red-team-is-stress-testing-frontier-monitors",
+    "https://www.aisi.gov.uk/blog/stress-testing-asynchronous-monitoring-of-ai-coding-agents",
+    "https://www.aisi.gov.uk/research/async-control-stress-testing-asynchronous-control-measures-for-llm-agents"
+   ],
+   "2511.23092": [
+    "https://www.aisi.gov.uk/research/does-self-evaluation-enable-wireheading-in-language-models"
+   ],
+   "2604.00788": [
+    "https://www.aisi.gov.uk/blog/investigating-models-for-misalignment",
+    "https://www.aisi.gov.uk/research/uk-aisi-alignment-evaluation-case-study"
+   ],
+   "2510.22620": [
+    "https://www.aisi.gov.uk/research/breaking-agent-backbones-evaluating-the-security-of-backbone-llms-in-ai-agents"
+   ],
+   "2510.07192": [
+    "https://www.aisi.gov.uk/blog/examining-backdoor-data-poisoning-at-scale",
+    "https://www.aisi.gov.uk/research/poisoning-attacks-on-llms-require-a-near-constant-number-of-poison-samples"
+   ],
+   "2510.04340": [
+    "https://www.aisi.gov.uk/research/inoculation-prompting-eliciting-traits-from-llms-during-training-can-suppress-them-at-test-time"
+   ],
+   "2509.05219": [
+    "https://www.aisi.gov.uk/blog/do-chatbots-inform-or-misinform-voters",
+    "https://www.aisi.gov.uk/research/conversational-ai-increases-political-knowledge-as-effectively-as-self-directed-internet-search"
+   ],
+   "2411.16353": [
+    "https://www.aisi.gov.uk/research/lessons-from-studying-two-hop-latent-reasoning"
+   ],
+   "2508.06601": [
+    "https://www.aisi.gov.uk/blog/pretraining-data-filtering-in-open-weight-biological-models",
+    "https://www.aisi.gov.uk/blog/ukaisi-at-neurips-2025",
+    "https://www.aisi.gov.uk/research/deep-ignorance-filtering-pretraining-data-builds-tamper-resistant-safeguards-into-open-weight-llms"
+   ],
+   "2507.20526": [
+    "https://www.aisi.gov.uk/blog/ukaisi-at-neurips-2025",
+    "https://www.aisi.gov.uk/research/security-challenges-in-ai-agent-deployment-insights-from-a-large-scale-public-competition"
+   ],
+   "2506.24068": [
+    "https://www.aisi.gov.uk/research/stack-adversarial-attacks-on-llm-safeguard-pipelines"
+   ],
+   "2507.13919": [
+    "https://www.aisi.gov.uk/blog/do-chatbots-inform-or-misinform-voters",
+    "https://www.aisi.gov.uk/blog/how-do-ai-models-persuade-exploring-the-levers-of-ai-enabled-persuasion-through-large-scale-experiments",
+    "https://www.aisi.gov.uk/research/the-levers-of-political-persuasion-with-conversational-ai"
+   ],
+   "2507.11473": [
+    "https://www.aisi.gov.uk/blog/deepening-our-partnership-with-google-deepmind",
+    "https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor",
+    "https://www.aisi.gov.uk/research/chain-of-thought-monitorability-a-new-and-fragile-opportunity-for-ai-safety"
+   ],
+   "2505.05602": [
+    "https://www.aisi.gov.uk/blog/hibayes-improving-llm-evaluation-with-hierarchical-bayesian-modelling",
+    "https://www.aisi.gov.uk/research/hibayes-a-hierarchical-bayesian-modeling-framework-for-ai-evaluation-statistics"
+   ],
+   "2507.03409": [
+    "https://www.aisi.gov.uk/blog/how-do-environmental-factors-impact-ai-behaviour",
+    "https://www.aisi.gov.uk/research/lessons-from-a-chimp-ai-scheming-and-the-quest-for-ape-language"
+   ],
+   "2506.13609": [
+    "https://www.aisi.gov.uk/research/avoiding-obfuscation-with-prover-estimator-debate"
+   ],
+   "2505.18003": [
+    "https://www.aisi.gov.uk/blog/making-safeguard-evaluations-actionable",
+    "https://www.aisi.gov.uk/research/an-example-safety-case-for-safeguards-against-misuse"
+   ],
+   "2506.00688": [
+    "https://www.aisi.gov.uk/research/existing-large-language-model-unlearning-evaluations-are-inconclusive"
+   ],
+   "2504.05259": [
+    "https://www.aisi.gov.uk/research/how-to-evaluate-control-measures-for-llm-agents-a-trajectory-from-today-to-superintelligence"
+   ],
+   "2505.03989": [
+    "https://www.aisi.gov.uk/research/an-alignment-safety-case-sketch-based-on-debate"
+   ],
+   "2505.01372": [
+    "https://www.aisi.gov.uk/blog/ukaisi-at-neurips-2025",
+    "https://www.aisi.gov.uk/research/evaluating-explanations-an-explanatory-virtues-framework-for-mechanistic-interpretability"
+   ],
+   "2505.00808": [
+    "https://www.aisi.gov.uk/research/a-mathematical-philosophy-of-explanations-in-mechanistic-interpretability"
+   ],
+   "2502.05209": [
+    "https://www.aisi.gov.uk/blog/managing-risks-from-increasingly-capable-open-weight-ai-systems",
+    "https://www.aisi.gov.uk/research/model-tampering-attacks-enable-more-rigorous-evaluations-of-llm-capabilities-2"
+   ],
+   "2502.14828": [
+    "https://www.aisi.gov.uk/blog/ukaisi-at-neurips-2025",
+    "https://www.aisi.gov.uk/research/fundamental-limitations-in-defending-llm-finetuning-apis-2"
+   ],
+   "2503.04746": [
+    "https://www.aisi.gov.uk/blog/towards-technical-best-practice-for-frontier-ai-development",
+    "https://www.aisi.gov.uk/research/emerging-practices-in-frontier-ai-safety-frameworks"
+   ],
+   "2502.02528": [
+    "https://www.aisi.gov.uk/research/why-human-ai-relationships-need-socioaffective-alignment-2"
+   ],
+   "2501.17315": [
+    "https://www.aisi.gov.uk/research/a-sketch-of-an-ai-control-safety-case"
+   ],
+   "2411.08088": [
+    "https://www.aisi.gov.uk/research/safety-case-template-for-frontier-ai-a-cyber-inability-argument-2"
+   ],
+   "2410.09024": [
+    "https://www.aisi.gov.uk/research/agentharm-a-benchmark-for-measuring-harmfulness-of-llm-agents"
+   ],
+   "2507.05246": [
+    "https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor",
+    "https://www.aisi.gov.uk/blog/technical-primer-the-monitorability-of-frontier-ai-systems"
+   ],
+   "2610.12445": [
+    "https://www.aisi.gov.uk/blog/technical-primer-the-monitorability-of-frontier-ai-systems"
+   ],
+   "2509.03531": [
+    "https://www.aisi.gov.uk/blog/technical-primer-the-monitorability-of-frontier-ai-systems"
+   ],
+   "2606.07157": [
+    "https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor"
+   ],
+   "2603.05706": [
+    "https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor"
+   ],
+   "2503.11926": [
+    "https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor"
+   ],
+   "2607.27191": [
+    "https://www.aisi.gov.uk/blog/transect-making-large-scale-agentic-evaluations-easier-to-understand"
+   ],
+   "2602.20628": [
+    "https://www.aisi.gov.uk/blog/how-our-new-control-red-team-is-stress-testing-frontier-monitors"
+   ],
+   "2604.11806": [
+    "https://www.aisi.gov.uk/blog/cheating-behaviour-in-frontier-model-evaluations"
+   ],
+   "2503.23674": [
+    "https://www.aisi.gov.uk/blog/realitytest-do-ai-systems-disclose-their-identity-when-asked"
+   ],
+   "2603.16874": [
+    "https://www.aisi.gov.uk/blog/realitytest-do-ai-systems-disclose-their-identity-when-asked"
+   ],
+   "2602.01002": [
+    "https://www.aisi.gov.uk/blog/ask-dont-tell-reducing-sycophancy-in-large-language-models-2"
+   ],
+   "2310.13548": [
+    "https://www.aisi.gov.uk/blog/ask-dont-tell-reducing-sycophancy-in-large-language-models-2"
+   ],
+   "2505.23840": [
+    "https://www.aisi.gov.uk/blog/ask-dont-tell-reducing-sycophancy-in-large-language-models-2"
+   ],
+   "2402.04249": [
+    "https://www.aisi.gov.uk/blog/boundary-point-jailbreaking-a-new-way-to-break-the-strongest-ai-defences"
+   ],
+   "2511.04703": [
+    "https://www.aisi.gov.uk/blog/our-2025-year-in-review",
+    "https://www.aisi.gov.uk/blog/ukaisi-at-neurips-2025"
+   ],
+   "2507.02825": [
+    "https://www.aisi.gov.uk/blog/our-2025-year-in-review",
+    "https://www.aisi.gov.uk/blog/ukaisi-at-neurips-2025"
+   ],
+   "2504.18565": [
+    "https://www.aisi.gov.uk/blog/5-key-findings-from-our-first-frontier-ai-trends-report"
+   ],
+   "2512.01991": [
+    "https://www.aisi.gov.uk/blog/5-key-findings-from-our-first-frontier-ai-trends-report"
+   ],
+   "2312.06942": [
+    "https://www.aisi.gov.uk/blog/stress-testing-asynchronous-monitoring-of-ai-coding-agents"
+   ],
+   "2512.07810": [
+    "https://www.aisi.gov.uk/blog/auditing-games-for-sandbagging-detection"
+   ],
+   "2505.23836": [
+    "https://www.aisi.gov.uk/blog/investigating-models-for-misalignment"
+   ],
+   "2410.11096": [
+    "https://www.aisi.gov.uk/blog/ukaisi-at-neurips-2025"
+   ],
+   "2504.04072": [
+    "https://www.aisi.gov.uk/blog/ukaisi-at-neurips-2025"
+   ],
+   "2409.14507": [
+    "https://www.aisi.gov.uk/blog/ukaisi-at-neurips-2025"
+   ],
+   "2311.02462": [
+    "https://www.aisi.gov.uk/blog/mapping-the-limitations-of-current-ai-systems"
+   ],
+   "2411.15114": [
+    "https://www.aisi.gov.uk/blog/mapping-the-limitations-of-current-ai-systems"
+   ],
+   "2305.11747": [
+    "https://www.aisi.gov.uk/blog/mapping-the-limitations-of-current-ai-systems"
+   ],
+   "2504.17550": [
+    "https://www.aisi.gov.uk/blog/mapping-the-limitations-of-current-ai-systems"
+   ],
+   "2402.17753": [
+    "https://www.aisi.gov.uk/blog/mapping-the-limitations-of-current-ai-systems"
+   ],
+   "2410.10813": [
+    "https://www.aisi.gov.uk/blog/mapping-the-limitations-of-current-ai-systems"
+   ],
+   "2506.10943": [
+    "https://www.aisi.gov.uk/blog/mapping-the-limitations-of-current-ai-systems"
+   ],
+   "2210.03629": [
+    "https://www.aisi.gov.uk/blog/transcript-analysis-for-ai-agent-evaluations"
+   ],
+   "2407.01376": [
+    "https://www.aisi.gov.uk/blog/managing-risks-from-increasingly-capable-open-weight-ai-systems"
+   ],
+   "2504.16980": [
+    "https://www.aisi.gov.uk/blog/managing-risks-from-increasingly-capable-open-weight-ai-systems"
+   ],
+   "2503.19786": [
+    "https://www.aisi.gov.uk/blog/managing-risks-from-increasingly-capable-open-weight-ai-systems"
+   ],
+   "2409.18169": [
+    "https://www.aisi.gov.uk/blog/managing-risks-from-increasingly-capable-open-weight-ai-systems"
+   ],
+   "2412.07097": [
+    "https://www.aisi.gov.uk/blog/managing-risks-from-increasingly-capable-open-weight-ai-systems"
+   ],
+   "2310.02949": [
+    "https://www.aisi.gov.uk/blog/managing-risks-from-increasingly-capable-open-weight-ai-systems"
+   ],
+   "2405.18432": [
+    "https://www.aisi.gov.uk/blog/managing-risks-from-increasingly-capable-open-weight-ai-systems"
+   ],
+   "2009.12153": [
+    "https://www.aisi.gov.uk/blog/managing-risks-from-increasingly-capable-open-weight-ai-systems"
+   ],
+   "2402.16187": [
+    "https://www.aisi.gov.uk/blog/managing-risks-from-increasingly-capable-open-weight-ai-systems"
+   ],
+   "2504.03765": [
+    "https://www.aisi.gov.uk/blog/managing-risks-from-increasingly-capable-open-weight-ai-systems"
+   ],
+   "2302.04844": [
+    "https://www.aisi.gov.uk/blog/managing-risks-from-increasingly-capable-open-weight-ai-systems"
+   ],
+   "2408.08926": [
+    "https://www.aisi.gov.uk/blog/international-joint-testing-exercise-agentic-testing"
+   ],
+   "2306.14898": [
+    "https://www.aisi.gov.uk/blog/international-joint-testing-exercise-agentic-testing"
+   ],
+   "2312.07413": [
+    "https://www.aisi.gov.uk/blog/our-approach-to-ai-capability-elicitation"
+   ],
+   "2406.07358": [
+    "https://www.aisi.gov.uk/blog/why-were-working-on-white-box-control"
+   ],
+   "2309.08600": [
+    "https://www.aisi.gov.uk/blog/why-were-working-on-white-box-control"
+   ],
+   "2505.14617": [
+    "https://www.aisi.gov.uk/blog/why-were-working-on-white-box-control"
+   ],
+   "2506.13434": [
+    "https://www.aisi.gov.uk/blog/why-were-working-on-white-box-control"
+   ],
+   "2507.03772": [
+    "https://www.aisi.gov.uk/blog/llm-judges-on-trial-a-new-statistical-framework-to-assess-autograders"
+   ]
+  }
+ },
+ "farai": {
+  "status": {
+   "pages": 132,
+   "blocked": null,
+   "errors": 0,
+   "requests": 132,
+   "ids": 157
+  },
+  "ids": {
+   "2506.24068": [
+    "https://far.ai/blog/defense-in-depth",
+    "https://far.ai/research/stack-adversarial-attacks-on-llm-safeguard-pipelines",
+    "https://www.far.ai/research/stack-adversarial-attacks-on-llm-safeguard-pipelines"
+   ],
+   "2602.14689": [
+    "https://far.ai/research/prefill-level-jailbreak-a-black-box-risk-analysis-of-large-language-models",
+    "https://www.far.ai/research/prefill-level-jailbreak-a-black-box-risk-analysis-of-large-language-models"
+   ],
+   "2507.11630": [
+    "https://far.ai/blog/illusory-safety-redteaming-deepseek-r1-and-the-strongest-fine-tunable-models-of-openai-anthropic-and-google",
+    "https://far.ai/research/jailbreak-tuning-models-efficiently-learn-jailbreak-susceptibility",
+    "https://www.far.ai/research/jailbreak-tuning-models-efficiently-learn-jailbreak-susceptibility"
+   ],
+   "2602.15515": [
+    "https://far.ai/blog/scaling-solid",
+    "https://far.ai/blog/what-we-learned-at-the-far-ai-deception-workshop",
+    "https://far.ai/research/the-obfuscation-atlas-mapping-where-honesty-emerges-in-rlvr-with-deception-probes"
+   ],
+   "2505.13787": [
+    "https://far.ai/blog/avoiding-ai-deception",
+    "https://far.ai/blog/scaling-solid",
+    "https://far.ai/research/preference-learning-with-lie-detectors-can-induce-honesty-or-evasion"
+   ],
+   "2512.07810": [
+    "https://far.ai/blog/ai-deception-white-box",
+    "https://far.ai/research/auditing-games-for-sandbagging",
+    "https://www.far.ai/research/auditing-games-for-sandbagging"
+   ],
+   "2610.12445": [
+    "https://far.ai/blog/synthdeception"
+   ],
+   "2506.15740": [
+    "https://far.ai/blog/synthdeception"
+   ],
+   "2512.15688": [
+    "https://far.ai/blog/synthdeception"
+   ],
+   "2512.08844": [
+    "https://far.ai/blog/persuasion-undermining-control"
+   ],
+   "2511.15846": [
+    "https://far.ai/blog/persuasion-undermining-control"
+   ],
+   "2507.12872": [
+    "https://far.ai/blog/persuasion-undermining-control"
+   ],
+   "2606.16475": [
+    "https://far.ai/blog/persuasion-undermining-control"
+   ],
+   "2609.14796": [
+    "https://far.ai/blog/persuasion-undermining-control"
+   ],
+   "2503.11926": [
+    "https://far.ai/blog/ai-deception-white-box",
+    "https://far.ai/blog/scaling-solid"
+   ],
+   "2409.12822": [
+    "https://far.ai/blog/scaling-solid"
+   ],
+   "2310.13548": [
+    "https://far.ai/blog/avoiding-ai-deception",
+    "https://far.ai/blog/scaling-solid"
+   ],
+   "2311.07590": [
+    "https://far.ai/blog/scaling-solid"
+   ],
+   "2503.03750": [
+    "https://far.ai/blog/scaling-solid"
+   ],
+   "2310.06824": [
+    "https://far.ai/blog/scaling-solid"
+   ],
+   "2607.01567": [
+    "https://far.ai/blog/scaling-solid"
+   ],
+   "2310.20624": [
+    "https://far.ai/blog/safety-gap-toolkit"
+   ],
+   "2406.11717": [
+    "https://far.ai/blog/safety-gap-toolkit"
+   ],
+   "2307.15043": [
+    "https://far.ai/blog/does-robustness-improve-with-scale",
+    "https://far.ai/blog/safety-gap-toolkit"
+   ],
+   "2408.02946": [
+    "https://far.ai/blog/gpt-4o-guardrails-gone-data-poisoning-jailbreak-tuning",
+    "https://far.ai/blog/illusory-safety-redteaming-deepseek-r1-and-the-strongest-fine-tunable-models-of-openai-anthropic-and-google",
+    "https://far.ai/blog/safety-gap-toolkit"
+   ],
+   "2003.01690": [
+    "https://far.ai/blog/safety-gap-toolkit"
+   ],
+   "2403.03218": [
+    "https://far.ai/blog/safety-gap-toolkit"
+   ],
+   "2507.11544": [
+    "https://far.ai/blog/safety-gap-toolkit",
+    "https://far.ai/research/the-safety-gap-toolkit-evaluating-hidden-dangers-of-open-source-models"
+   ],
+   "2502.17424": [
+    "https://far.ai/blog/why-does-training-on-insecure-code-make-models-broadly-misaligned"
+   ],
+   "2204.14146": [
+    "https://far.ai/blog/2023-alignment-research-updates",
+    "https://far.ai/blog/whats-new-at-far-ai"
+   ],
+   "2312.14302": [
+    "https://far.ai/blog/gpt-4o-guardrails-gone-data-poisoning-jailbreak-tuning",
+    "https://far.ai/blog/illusory-safety-redteaming-deepseek-r1-and-the-strongest-fine-tunable-models-of-openai-anthropic-and-google",
+    "https://far.ai/blog/we-found-exploits-in-gpt-4s-fine-tuning-assistants-apis"
+   ],
+   "2310.12921": [
+    "https://far.ai/blog/vlm-rm-specifying-rewards-with-natural-language"
+   ],
+   "2006.13900": [
+    "https://far.ai/blog/vlm-rm-specifying-rewards-with-natural-language"
+   ],
+   "1607.06520": [
+    "https://far.ai/blog/uncovering-latent-human-wellbeing-in-llm-embeddings"
+   ],
+   "2103.11790": [
+    "https://far.ai/blog/uncovering-latent-human-wellbeing-in-llm-embeddings"
+   ],
+   "2212.03827": [
+    "https://far.ai/blog/uncovering-latent-human-wellbeing-in-llm-embeddings"
+   ],
+   "2008.02275": [
+    "https://far.ai/blog/uncovering-latent-human-wellbeing-in-llm-embeddings"
+   ],
+   "2402.11777": [
+    "https://far.ai/blog/uncovering-latent-human-wellbeing-in-llm-embeddings",
+    "https://far.ai/research/uncovering-latent-human-wellbeing-in-language-model-embeddings"
+   ],
+   "2405.19550": [
+    "https://far.ai/blog/ai-deception-white-box"
+   ],
+   "2312.06942": [
+    "https://far.ai/blog/ai-deception-white-box"
+   ],
+   "2507.05246": [
+    "https://far.ai/blog/ai-deception-white-box"
+   ],
+   "2503.10965": [
+    "https://far.ai/blog/ai-deception-white-box"
+   ],
+   "2405.14860": [
+    "https://far.ai/blog/ai-deception-white-box"
+   ],
+   "2412.09565": [
+    "https://far.ai/blog/ai-deception-white-box"
+   ],
+   "2504.02922": [
+    "https://far.ai/blog/ai-deception-white-box"
+   ],
+   "2503.17332": [
+    "https://far.ai/blog/singapore-alignment-workshop-2025"
+   ],
+   "2411.06837": [
+    "https://far.ai/blog/attempt-to-persuade-eval",
+    "https://far.ai/blog/revisiting-attempts-to-persuade"
+   ],
+   "2601.05050": [
+    "https://far.ai/blog/revisiting-attempts-to-persuade",
+    "https://far.ai/research/large-language-models-can-effectively-convince-people-to-believe-conspiracies"
+   ],
+   "2506.02873": [
+    "https://far.ai/blog/attempt-to-persuade-eval",
+    "https://far.ai/blog/revisiting-attempts-to-persuade",
+    "https://far.ai/research/its-the-thought-that-counts-evaluating-the-attempts-of-frontier-llms-to-persuade-on-harmful-topics"
+   ],
+   "1901.03559": [
+    "https://far.ai/blog/pacing-outside-the-box-rnns-learn-to-plan-in-sokoban"
+   ],
+   "2407.15421": [
+    "https://far.ai/blog/pacing-outside-the-box-rnns-learn-to-plan-in-sokoban",
+    "https://far.ai/research/planning-behavior-in-a-recurrent-neural-network-that-plays-sokoban"
+   ],
+   "2412.16720": [
+    "https://far.ai/blog/mind-the-mitigation-gap"
+   ],
+   "2403.05530": [
+    "https://far.ai/blog/mind-the-mitigation-gap"
+   ],
+   "2501.12948": [
+    "https://far.ai/blog/mind-the-mitigation-gap"
+   ],
+   "2412.15115": [
+    "https://far.ai/blog/mind-the-mitigation-gap"
+   ],
+   "2504.01849": [
+    "https://far.ai/blog/defense-in-depth"
+   ],
+   "2402.10260": [
+    "https://far.ai/blog/clearharm-a-more-challenging-jailbreak-dataset",
+    "https://far.ai/blog/defense-in-depth",
+    "https://far.ai/blog/gpt-4o-guardrails-gone-data-poisoning-jailbreak-tuning"
+   ],
+   "2412.04029": [
+    "https://far.ai/blog/illusory-safety-redteaming-deepseek-r1-and-the-strongest-fine-tunable-models-of-openai-anthropic-and-google"
+   ],
+   "2312.14751": [
+    "https://far.ai/blog/illusory-safety-redteaming-deepseek-r1-and-the-strongest-fine-tunable-models-of-openai-anthropic-and-google"
+   ],
+   "2309.07864": [
+    "https://far.ai/blog/illusory-safety-redteaming-deepseek-r1-and-the-strongest-fine-tunable-models-of-openai-anthropic-and-google"
+   ],
+   "2310.02949": [
+    "https://far.ai/blog/illusory-safety-redteaming-deepseek-r1-and-the-strongest-fine-tunable-models-of-openai-anthropic-and-google"
+   ],
+   "2406.15513": [
+    "https://far.ai/blog/illusory-safety-redteaming-deepseek-r1-and-the-strongest-fine-tunable-models-of-openai-anthropic-and-google"
+   ],
+   "2501.18841": [
+    "https://far.ai/blog/illusory-safety-redteaming-deepseek-r1-and-the-strongest-fine-tunable-models-of-openai-anthropic-and-google"
+   ],
+   "2406.20053": [
+    "https://far.ai/blog/illusory-safety-redteaming-deepseek-r1-and-the-strongest-fine-tunable-models-of-openai-anthropic-and-google"
+   ],
+   "2211.14946": [
+    "https://far.ai/blog/illusory-safety-redteaming-deepseek-r1-and-the-strongest-fine-tunable-models-of-openai-anthropic-and-google"
+   ],
+   "2404.12699": [
+    "https://far.ai/blog/illusory-safety-redteaming-deepseek-r1-and-the-strongest-fine-tunable-models-of-openai-anthropic-and-google"
+   ],
+   "2401.05566": [
+    "https://far.ai/blog/gpt-4o-guardrails-gone-data-poisoning-jailbreak-tuning"
+   ],
+   "2403.08295": [
+    "https://far.ai/blog/gpt-4o-guardrails-gone-data-poisoning-jailbreak-tuning"
+   ],
+   "2407.21783": [
+    "https://far.ai/blog/gpt-4o-guardrails-gone-data-poisoning-jailbreak-tuning"
+   ],
+   "2407.10671": [
+    "https://far.ai/blog/gpt-4o-guardrails-gone-data-poisoning-jailbreak-tuning"
+   ],
+   "2403.04652": [
+    "https://far.ai/blog/gpt-4o-guardrails-gone-data-poisoning-jailbreak-tuning"
+   ],
+   "2305.14314": [
+    "https://far.ai/blog/gpt-4o-guardrails-gone-data-poisoning-jailbreak-tuning"
+   ],
+   "2408.00118": [
+    "https://far.ai/blog/gpt-4o-guardrails-gone-data-poisoning-jailbreak-tuning"
+   ],
+   "1902.10565": [
+    "https://far.ai/blog/even-superhuman-go-ais-have-surprising-failure-modes"
+   ],
+   "2211.00241": [
+    "https://far.ai/blog/even-superhuman-go-ais-have-surprising-failure-modes"
+   ],
+   "1902.04522": [
+    "https://far.ai/blog/even-superhuman-go-ais-have-surprising-failure-modes"
+   ],
+   "1412.6572": [
+    "https://far.ai/blog/even-superhuman-go-ais-have-surprising-failure-modes"
+   ],
+   "1707.07328": [
+    "https://far.ai/blog/even-superhuman-go-ais-have-surprising-failure-modes"
+   ],
+   "2209.13085": [
+    "https://far.ai/blog/ai-safety-in-a-world-of-vulnerable-machine-learning-systems",
+    "https://far.ai/blog/does-robustness-improve-with-scale",
+    "https://far.ai/blog/even-superhuman-go-ais-have-surprising-failure-modes"
+   ],
+   "2004.09677": [
+    "https://far.ai/blog/ai-safety-in-a-world-of-vulnerable-machine-learning-systems",
+    "https://far.ai/blog/even-superhuman-go-ais-have-surprising-failure-modes"
+   ],
+   "1312.6199": [
+    "https://far.ai/blog/ai-safety-in-a-world-of-vulnerable-machine-learning-systems",
+    "https://far.ai/blog/even-superhuman-go-ais-have-surprising-failure-modes"
+   ],
+   "2306.12001": [
+    "https://far.ai/blog/does-robustness-improve-with-scale"
+   ],
+   "2001.08361": [
+    "https://far.ai/blog/ai-safety-in-a-world-of-vulnerable-machine-learning-systems",
+    "https://far.ai/blog/does-robustness-improve-with-scale"
+   ],
+   "2203.15556": [
+    "https://far.ai/blog/does-robustness-improve-with-scale"
+   ],
+   "2109.07958": [
+    "https://far.ai/blog/does-robustness-improve-with-scale"
+   ],
+   "2205.01663": [
+    "https://far.ai/blog/does-robustness-improve-with-scale"
+   ],
+   "2206.07682": [
+    "https://far.ai/blog/does-robustness-improve-with-scale"
+   ],
+   "2407.18213": [
+    "https://far.ai/blog/does-robustness-improve-with-scale",
+    "https://far.ai/research/exploring-scaling-trends-in-llm-robustness"
+   ],
+   "1711.11279": [
+    "https://far.ai/blog/concept-data-attribution-02-2026"
+   ],
+   "2602.14869": [
+    "https://far.ai/blog/concept-data-attribution-02-2026",
+    "https://far.ai/research/concept-influence-leveraging-interpretability-to-improve-performance-and-efficiency-in-training-data-attribution"
+   ],
+   "2310.17230": [
+    "https://far.ai/blog/2023-alignment-research-updates",
+    "https://far.ai/blog/codebook-features-sparse-and-discrete-interpretability-for-neural-networks",
+    "https://far.ai/research/codebook-features-sparse-and-discrete-interpretability-for-neural-networks"
+   ],
+   "2308.13387": [
+    "https://far.ai/blog/clearharm-a-more-challenging-jailbreak-dataset"
+   ],
+   "2401.06373": [
+    "https://far.ai/blog/clearharm-a-more-challenging-jailbreak-dataset"
+   ],
+   "2406.12843": [
+    "https://far.ai/blog/beyond-the-board-exploring-ai-robustness-through-go",
+    "https://far.ai/research/can-go-ais-be-adversarially-robust"
+   ],
+   "2502.03407": [
+    "https://far.ai/blog/avoiding-ai-deception"
+   ],
+   "2201.03544": [
+    "https://far.ai/blog/ai-safety-in-a-world-of-vulnerable-machine-learning-systems"
+   ],
+   "2209.14262": [
+    "https://far.ai/blog/ai-safety-in-a-world-of-vulnerable-machine-learning-systems"
+   ],
+   "1907.07174": [
+    "https://far.ai/blog/ai-safety-in-a-world-of-vulnerable-machine-learning-systems"
+   ],
+   "1712.06751": [
+    "https://far.ai/blog/ai-safety-in-a-world-of-vulnerable-machine-learning-systems"
+   ],
+   "1812.10528": [
+    "https://far.ai/blog/ai-safety-in-a-world-of-vulnerable-machine-learning-systems"
+   ],
+   "2211.00322": [
+    "https://far.ai/blog/ai-safety-in-a-world-of-vulnerable-machine-learning-systems"
+   ],
+   "2205.01917": [
+    "https://far.ai/blog/ai-safety-in-a-world-of-vulnerable-machine-learning-systems"
+   ],
+   "1805.12152": [
+    "https://far.ai/blog/ai-safety-in-a-world-of-vulnerable-machine-learning-systems"
+   ],
+   "1802.01548": [
+    "https://far.ai/blog/ai-safety-in-a-world-of-vulnerable-machine-learning-systems"
+   ],
+   "2205.07460": [
+    "https://far.ai/blog/ai-safety-in-a-world-of-vulnerable-machine-learning-systems"
+   ],
+   "1807.06732": [
+    "https://far.ai/blog/ai-safety-in-a-world-of-vulnerable-machine-learning-systems"
+   ],
+   "1808.02651": [
+    "https://far.ai/blog/ai-safety-in-a-world-of-vulnerable-machine-learning-systems"
+   ],
+   "1712.09665": [
+    "https://far.ai/blog/ai-safety-in-a-world-of-vulnerable-machine-learning-systems"
+   ],
+   "1710.08864": [
+    "https://far.ai/blog/ai-safety-in-a-world-of-vulnerable-machine-learning-systems"
+   ],
+   "2110.15317": [
+    "https://far.ai/blog/ai-safety-in-a-world-of-vulnerable-machine-learning-systems"
+   ],
+   "1809.08352": [
+    "https://far.ai/blog/ai-safety-in-a-world-of-vulnerable-machine-learning-systems"
+   ],
+   "1909.08593": [
+    "https://far.ai/blog/ai-safety-in-a-world-of-vulnerable-machine-learning-systems"
+   ],
+   "1907.10823": [
+    "https://far.ai/blog/ai-safety-in-a-world-of-vulnerable-machine-learning-systems"
+   ],
+   "1602.02697": [
+    "https://far.ai/blog/ai-safety-in-a-world-of-vulnerable-machine-learning-systems"
+   ],
+   "1805.11571": [
+    "https://far.ai/blog/ai-safety-in-a-world-of-vulnerable-machine-learning-systems"
+   ],
+   "2302.13851": [
+    "https://far.ai/blog/ai-safety-in-a-world-of-vulnerable-machine-learning-systems"
+   ],
+   "2010.14701": [
+    "https://far.ai/blog/ai-safety-in-a-world-of-vulnerable-machine-learning-systems"
+   ],
+   "2104.03113": [
+    "https://far.ai/blog/ai-safety-in-a-world-of-vulnerable-machine-learning-systems"
+   ],
+   "1905.13736": [
+    "https://far.ai/blog/ai-safety-in-a-world-of-vulnerable-machine-learning-systems"
+   ],
+   "2001.09832": [
+    "https://far.ai/blog/ai-safety-in-a-world-of-vulnerable-machine-learning-systems"
+   ],
+   "2206.15378": [
+    "https://far.ai/blog/ai-safety-in-a-world-of-vulnerable-machine-learning-systems"
+   ],
+   "1905.02175": [
+    "https://far.ai/blog/ai-safety-in-a-world-of-vulnerable-machine-learning-systems"
+   ],
+   "1801.02774": [
+    "https://far.ai/blog/ai-safety-in-a-world-of-vulnerable-machine-learning-systems"
+   ],
+   "1711.00832": [
+    "https://far.ai/blog/ai-safety-in-a-world-of-vulnerable-machine-learning-systems"
+   ],
+   "2210.10760": [
+    "https://far.ai/blog/ai-safety-in-a-world-of-vulnerable-machine-learning-systems"
+   ],
+   "2002.06789": [
+    "https://far.ai/blog/ai-safety-in-a-world-of-vulnerable-machine-learning-systems"
+   ],
+   "2211.16316": [
+    "https://far.ai/blog/ai-safety-in-a-world-of-vulnerable-machine-learning-systems"
+   ],
+   "1608.04644": [
+    "https://far.ai/blog/ai-safety-in-a-world-of-vulnerable-machine-learning-systems"
+   ],
+   "2303.16749": [
+    "https://far.ai/blog/2023-alignment-research-updates",
+    "https://far.ai/research/improving-code-generation-by-training-with-natural-language-feedback"
+   ],
+   "2306.09479": [
+    "https://far.ai/blog/2023-alignment-research-updates",
+    "https://far.ai/research/inverse-scaling-when-bigger-isnt-better"
+   ],
+   "2211.02011": [
+    "https://far.ai/blog/2023-alignment-research-updates"
+   ],
+   "2307.14324": [
+    "https://far.ai/blog/2023-alignment-research-updates",
+    "https://far.ai/research/evaluating-the-moral-beliefs-encoded-in-llms"
+   ],
+   "2303.08112": [
+    "https://far.ai/blog/2023-alignment-research-updates",
+    "https://far.ai/research/eliciting-latent-predictions-from-transformers-with-the-tuned-lens"
+   ],
+   "1706.03762": [
+    "https://far.ai/blog/2023-alignment-research-updates"
+   ],
+   "2210.01790": [
+    "https://far.ai/blog/2023-alignment-research-updates"
+   ],
+   "2602.06911": [
+    "https://far.ai/research/tamperbench-systematically-stress-testing-llm-safety-under-fine-tuning-and-tampering"
+   ],
+   "2506.10138": [
+    "https://far.ai/research/path-channels-and-plan-extension-kernels-a-mechanistic-description-of-planning-in-a-sokoban-rnn"
+   ],
+   "2506.20702": [
+    "https://far.ai/research/the-singapore-consensus-on-global-ai-safety-research-priorities"
+   ],
+   "2505.16789": [
+    "https://far.ai/research/accidental-misalignment-fine-tuning-language-models-induces-unexpected-vulnerability"
+   ],
+   "2504.04072": [
+    "https://far.ai/research/among-us-a-sandbox-for-measuring-and-detecting-agentic-deception"
+   ],
+   "2504.01871": [
+    "https://far.ai/research/interpreting-emergent-planning-in-model-free-reinforcement-learning"
+   ],
+   "2503.17388": [
+    "https://far.ai/research/ai-companies-should-report-pre--and-post-mitigation-safety-evaluations"
+   ],
+   "2502.14143": [
+    "https://far.ai/research/multi-agent-risks-from-advanced-ai"
+   ],
+   "2502.12892": [
+    "https://far.ai/research/archetypal-sae-adaptive-and-stable-dictionary-learning-for-concept-extraction-in-large-vision-models"
+   ],
+   "2502.03714": [
+    "https://far.ai/research/universal-sparse-autoencoders-interpretable-cross-model-concept-alignment"
+   ],
+   "2501.16496": [
+    "https://far.ai/research/open-problems-in-mechanistic-interpretability"
+   ],
+   "2407.15166": [
+    "https://far.ai/research/adversarial-circuit-evaluation"
+   ],
+   "2407.14008": [
+    "https://far.ai/research/investigating-the-indirect-object-identification-circuit-in-mamba"
+   ],
+   "2407.14494": [
+    "https://far.ai/research/interpbench-semi-synthetic-transformers-for-evaluating-mechanistic-interpretability-techniques"
+   ],
+   "2407.14503": [
+    "https://far.ai/research/catastrophic-goodhart-regularizing-rlhf-with-kl-divergence-does-not-mitigate-heavy-tailed-reward-misspecification"
+   ],
+   "2407.08734": [
+    "https://far.ai/research/transformer-circuit-faithfulness-metrics-are-not-robust"
+   ],
+   "2405.06624": [
+    "https://far.ai/research/towards-guaranteed-safe-ai-a-framework-for-ensuring-robust-and-reliable-ai-systems"
+   ],
+   "2304.14997": [
+    "https://far.ai/research/towards-automated-circuit-discovery-for-mechanistic-interpretability"
+   ],
+   "2306.00198": [
+    "https://far.ai/research/an-invariant-learning-characterization-of-controlled-text-generation"
+   ],
+   "2303.16755": [
+    "https://far.ai/research/training-language-models-with-language-feedback-at-scale"
+   ],
+   "2211.11972": [
+    "https://far.ai/research/imitation-clean-imitation-learning-implementations"
+   ],
+   "2208.01009": [
+    "https://far.ai/research/few-shot-adaptation-works-with-unpredictable-data"
+   ]
+  }
+ },
+ "redwood": {
+  "status": {
+   "pages": 150,
+   "blocked": null,
+   "errors": 0,
+   "requests": 150,
+   "ids": 190,
+   "sitemap_pass": {
+    "pages": 149,
+    "ids_found": 192,
+    "new_ids": 3,
+    "errors": 0
+   }
+  },
+  "ids": [
+   "1312.5602",
+   "1406.2661",
+   "1503.02531",
+   "1609.03543",
+   "1703.04730",
+   "1709.07432",
+   "1805.00899",
+   "1806.07572",
+   "1810.08575",
+   "1811.07871",
+   "1812.06162",
+   "1902.03249",
+   "1905.11006",
+   "1906.01820",
+   "2005.14165",
+   "2102.13624",
+   "2104.08691",
+   "2106.09685",
+   "2108.12099",
+   "2109.10996",
+   "2202.03286",
+   "2203.02155",
+   "2203.07814",
+   "2203.15556",
+   "2205.01663",
+   "2206.07682",
+   "2208.08345",
+   "2210.01790",
+   "2211.00593",
+   "2211.03540",
+   "2211.17192",
+   "2212.08073",
+   "2212.09251",
+   "2212.11281",
+   "2302.00805",
+   "2302.05206",
+   "2302.06692",
+   "2303.16200",
+   "2305.13860",
+   "2305.18619",
+   "2306.13952",
+   "2307.13702",
+   "2307.15043",
+   "2308.03296",
+   "2308.08708",
+   "2308.15605",
+   "2309.00667",
+   "2309.15817",
+   "2310.01405",
+   "2310.03693",
+   "2310.13548",
+   "2310.18512",
+   "2311.08379",
+   "2312.00752",
+   "2312.06942",
+   "2312.09390",
+   "2401.05566",
+   "2401.06751",
+   "2402.01306",
+   "2402.03300",
+   "2402.06782",
+   "2402.07510",
+   "2402.08567",
+   "2402.09674",
+   "2403.03218",
+   "2403.10462",
+   "2403.13793",
+   "2404.13076",
+   "2404.15758",
+   "2405.05466",
+   "2405.10799",
+   "2405.14838",
+   "2405.19550",
+   "2406.06484",
+   "2406.07358",
+   "2406.10331",
+   "2406.20053",
+   "2407.00215",
+   "2407.01376",
+   "2407.04108",
+   "2407.15549",
+   "2409.03077",
+   "2409.07985",
+   "2409.12822",
+   "2409.18169",
+   "2410.04332",
+   "2410.10739",
+   "2410.13215",
+   "2410.13787",
+   "2411.00986",
+   "2411.03336",
+   "2411.07494",
+   "2411.10588",
+   "2411.15114",
+   "2411.16353",
+   "2411.17693",
+   "2412.00804",
+   "2412.04984",
+   "2412.06769",
+   "2412.12480",
+   "2412.14093",
+   "2412.16339",
+   "2501.11120",
+   "2501.12948",
+   "2501.17315",
+   "2501.18837",
+   "2502.02180",
+   "2502.05171",
+   "2502.06807",
+   "2502.09992",
+   "2502.14828",
+   "2502.17424",
+   "2503.10965",
+   "2503.11926",
+   "2503.14499",
+   "2504.04030",
+   "2504.10374",
+   "2504.12170",
+   "2504.14772",
+   "2505.02604",
+   "2505.02709",
+   "2505.13787",
+   "2505.14827",
+   "2505.15778",
+   "2506.06278",
+   "2506.15740",
+   "2506.18032",
+   "2507.05246",
+   "2507.11473",
+   "2507.14805",
+   "2507.19457",
+   "2508.03440",
+   "2508.15487",
+   "2509.18058",
+   "2509.23886",
+   "2510.01329",
+   "2510.04340",
+   "2510.05024",
+   "2510.09714",
+   "2510.13900",
+   "2510.15211",
+   "2510.15395",
+   "2510.17941",
+   "2510.20270",
+   "2510.20487",
+   "2511.11584",
+   "2511.18397",
+   "2512.07810",
+   "2512.09742",
+   "2512.15674",
+   "2512.15688",
+   "2512.18311",
+   "2512.22154",
+   "2512.23675",
+   "2512.24873",
+   "2601.01828",
+   "2601.05732",
+   "2601.10160",
+   "2601.18734",
+   "2602.04863",
+   "2602.04899",
+   "2602.07470",
+   "2602.20628",
+   "2602.22755",
+   "2603.00131",
+   "2603.00829",
+   "2603.05706",
+   "2603.09786",
+   "2603.30036",
+   "2604.02343",
+   "2604.16286",
+   "2604.22082",
+   "2604.22709",
+   "2605.02087",
+   "2605.06390",
+   "2605.07847",
+   "2605.11086",
+   "2605.16626",
+   "2605.26047",
+   "2606.04413",
+   "2606.07157",
+   "2606.20560",
+   "2607.02514",
+   "2607.15495",
+   "2607.18966",
+   "2607.19321",
+   "2608.08888",
+   "2610.11012",
+   "2610.20941",
+   "2610.31593",
+   "2610.41014",
+   "2611.09828",
+   "2611.21832"
+  ]
+ },
+ "anthropic": {
+  "status": {
+   "pages": 150,
+   "blocked": null,
+   "errors": 0,
+   "requests": 150,
+   "ids": 151,
+   "sitemap_pass": {
+    "pages": 222,
+    "ids_found": 223,
+    "new_ids": 74,
+    "errors": 0
+   }
+  },
+  "ids": [
+   "0902.2790",
+   "1203.6064",
+   "1312.6199",
+   "1406.6618",
+   "1610.01644",
+   "1612.01551",
+   "1703.04730",
+   "1706.03762",
+   "1806.03822",
+   "1808.07036",
+   "1902.05473",
+   "1903.06272",
+   "1905.01319",
+   "1906.01820",
+   "1909.06146",
+   "2001.08361",
+   "2004.07213",
+   "2009.03300",
+   "2102.12452",
+   "2110.08193",
+   "2110.14168",
+   "2112.00861",
+   "2202.03286",
+   "2202.07785",
+   "2203.15556",
+   "2204.05862",
+   "2205.10487",
+   "2206.07682",
+   "2206.14286",
+   "2207.05221",
+   "2209.01188",
+   "2209.07858",
+   "2210.08674",
+   "2211.03540",
+   "2212.08073",
+   "2212.09251",
+   "2212.10496",
+   "2301.07543",
+   "2302.06590",
+   "2302.07459",
+   "2302.10329",
+   "2303.10130",
+   "2303.17548",
+   "2305.04388",
+   "2305.14965",
+   "2305.16367",
+   "2306.04799",
+   "2306.05685",
+   "2306.07951",
+   "2306.11932",
+   "2306.15595",
+   "2306.16388",
+   "2307.03718",
+   "2307.05845",
+   "2307.13702",
+   "2307.13854",
+   "2308.03296",
+   "2308.08199",
+   "2308.10248",
+   "2308.15605",
+   "2309.11998",
+   "2309.15840",
+   "2310.01405",
+   "2310.02207",
+   "2310.03693",
+   "2310.06387",
+   "2310.06770",
+   "2310.06824",
+   "2310.13548",
+   "2310.13798",
+   "2310.17884",
+   "2311.02462",
+   "2311.03291",
+   "2311.12022",
+   "2311.12983",
+   "2311.14455",
+   "2312.01037",
+   "2312.03689",
+   "2312.06681",
+   "2312.06942",
+   "2312.09390",
+   "2312.11671",
+   "2401.05566",
+   "2401.06730",
+   "2401.13138",
+   "2402.08797",
+   "2402.16786",
+   "2403.14380",
+   "2403.19647",
+   "2404.13076",
+   "2404.16014",
+   "2404.16109",
+   "2405.00623",
+   "2405.01470",
+   "2406.00877",
+   "2406.01574",
+   "2406.10162",
+   "2406.11717",
+   "2406.12045",
+   "2406.12137",
+   "2406.12775",
+   "2407.01502",
+   "2407.10362",
+   "2408.01605",
+   "2408.04720",
+   "2408.07892",
+   "2408.08292",
+   "2409.00138",
+   "2410.03334",
+   "2410.06496",
+   "2410.13722",
+   "2410.13787",
+   "2410.20247",
+   "2411.00640",
+   "2411.00986",
+   "2411.07494",
+   "2411.10109",
+   "2411.12990",
+   "2411.14257",
+   "2411.15124",
+   "2411.17693",
+   "2412.03556",
+   "2412.08686",
+   "2412.13678",
+   "2412.14093",
+   "2412.16339",
+   "2501.06346",
+   "2501.10114",
+   "2501.11120",
+   "2501.14249",
+   "2501.14545",
+   "2501.16466",
+   "2501.16946",
+   "2501.16996",
+   "2501.17148",
+   "2501.18837",
+   "2502.02649",
+   "2502.05121",
+   "2502.15840",
+   "2502.15882",
+   "2502.16797",
+   "2502.17041",
+   "2502.17424",
+   "2502.18864",
+   "2503.00096",
+   "2503.04761",
+   "2503.10965",
+   "2503.14499",
+   "2504.02922",
+   "2504.04715",
+   "2504.12516",
+   "2504.13171",
+   "2504.20879",
+   "2504.21848",
+   "2505.05410",
+   "2505.11449",
+   "2505.17441",
+   "2506.00073",
+   "2506.02548",
+   "2506.07982",
+   "2506.12469",
+   "2506.13131",
+   "2506.15740",
+   "2506.15867",
+   "2506.18032",
+   "2506.19823",
+   "2507.02083",
+   "2507.05558",
+   "2507.06261",
+   "2507.07031",
+   "2507.07935",
+   "2507.09083",
+   "2507.09089",
+   "2507.11473",
+   "2507.15916",
+   "2507.17815",
+   "2507.19218",
+   "2507.21509",
+   "2510.04340",
+   "2510.05024",
+   "2510.05092",
+   "2510.07192",
+   "2510.09907",
+   "2510.10967",
+   "2511.02620",
+   "2511.04648",
+   "2511.04703",
+   "2511.15352",
+   "2511.15935",
+   "2511.20621",
+   "2512.04123",
+   "2512.07828",
+   "2512.24601",
+   "2601.02484",
+   "2601.04603",
+   "2601.10387",
+   "2601.14027",
+   "2601.18341",
+   "2601.19062",
+   "2601.20245",
+   "2601.21165",
+   "2602.11729",
+   "2602.15104",
+   "2602.16800",
+   "2603.20179",
+   "2604.00788",
+   "2604.01363",
+   "2604.20779",
+   "2605.02598",
+   "2605.11086",
+   "2605.14153",
+   "2605.29392",
+   "2606.02235",
+   "2606.03811",
+   "2606.06749",
+   "2606.07448",
+   "2607.13816",
+   "2607.14345",
+   "2607.17540",
+   "2607.18538",
+   "2608.09696",
+   "2608.09867",
+   "2609.28504",
+   "2610.22367",
+   "hep-th/0310285"
+  ]
+ },
+ "openai": {
+  "status": {
+   "pages": 150,
+   "blocked": null,
+   "errors": 0,
+   "requests": 150,
+   "ids": 0,
+   "sitemap_pass": {
+    "pages": 478,
+    "ids_found": 515,
+    "new_ids": 515,
+    "errors": 0
+   }
+  },
+  "ids": [
+   "0709.3658",
+   "1003.0358",
+   "1106.5730",
+   "1206.1106",
+   "1207.4708",
+   "1208.0984",
+   "1301.3781",
+   "1308.0850",
+   "1310.4546",
+   "1312.5602",
+   "1312.6034",
+   "1312.6114",
+   "1312.6199",
+   "1401.4082",
+   "1404.7828",
+   "1406.2661",
+   "1406.5298",
+   "1408.5882",
+   "1409.0473",
+   "1409.1556",
+   "1409.3215",
+   "1409.4842",
+   "1410.8516",
+   "1412.0035",
+   "1412.6572",
+   "1412.6980",
+   "1412.7449",
+   "1502.03167",
+   "1502.04623",
+   "1502.05477",
+   "1503.03167",
+   "1503.08895",
+   "1505.05192",
+   "1505.05770",
+   "1506.02438",
+   "1506.05254",
+   "1506.06726",
+   "1507.00814",
+   "1509.02971",
+   "1510.03055",
+   "1511.01432",
+   "1512.00567",
+   "1512.03385",
+   "1601.01343",
+   "1601.01705",
+   "1601.04811",
+   "1601.06759",
+   "1602.03616",
+   "1602.07360",
+   "1602.07868",
+   "1603.00448",
+   "1603.06042",
+   "1603.07396",
+   "1603.08575",
+   "1603.09246",
+   "1604.00289",
+   "1604.06174",
+   "1605.03705",
+   "1605.05396",
+   "1605.06676",
+   "1605.07146",
+   "1605.07725",
+   "1605.07736",
+   "1605.08803",
+   "1605.09304",
+   "1605.09674",
+   "1606.01868",
+   "1606.02580",
+   "1606.03137",
+   "1606.03476",
+   "1606.03498",
+   "1606.03657",
+   "1606.04080",
+   "1606.04474",
+   "1606.04934",
+   "1606.05328",
+   "1606.05579",
+   "1606.05908",
+   "1606.06565",
+   "1607.02533",
+   "1607.06450",
+   "1607.07086",
+   "1608.06993",
+   "1609.03499",
+   "1609.07959",
+   "1609.09106",
+   "1610.02136",
+   "1610.02454",
+   "1610.03518",
+   "1610.05755",
+   "1610.05792",
+   "1611.00712",
+   "1611.00736",
+   "1611.01144",
+   "1611.02205",
+   "1611.02401",
+   "1611.02731",
+   "1611.02779",
+   "1611.03852",
+   "1611.04201",
+   "1611.04273",
+   "1611.04717",
+   "1611.05431",
+   "1611.05763",
+   "1611.09842",
+   "1612.00005",
+   "1612.00837",
+   "1612.03242",
+   "1612.05086",
+   "1701.03185",
+   "1701.05517",
+   "1701.06049",
+   "1701.06538",
+   "1702.02284",
+   "1703.01041",
+   "1703.01161",
+   "1703.01365",
+   "1703.01703",
+   "1703.03400",
+   "1703.03864",
+   "1703.04070",
+   "1703.04908",
+   "1703.06907",
+   "1703.07326",
+   "1703.10593",
+   "1704.01444",
+   "1704.03012",
+   "1704.04683",
+   "1704.04861",
+   "1704.06440",
+   "1705.02494",
+   "1705.02498",
+   "1705.04304",
+   "1705.08417",
+   "1705.08439",
+   "1705.08926",
+   "1705.11168",
+   "1706.01427",
+   "1706.01502",
+   "1706.01905",
+   "1706.02275",
+   "1706.03741",
+   "1706.03762",
+   "1706.05699",
+   "1707.00183",
+   "1707.01068",
+   "1707.01083",
+   "1707.01495",
+   "1707.03141",
+   "1707.04585",
+   "1707.06347",
+   "1707.07397",
+   "1708.04552",
+   "1708.06008",
+   "1709.04114",
+   "1709.04326",
+   "1709.04511",
+   "1709.06009",
+   "1710.02298",
+   "1710.03641",
+   "1710.03667",
+   "1710.03740",
+   "1710.03748",
+   "1710.04615",
+   "1710.06425",
+   "1710.06537",
+   "1710.06542",
+   "1710.09412",
+   "1710.09767",
+   "1710.10196",
+   "1710.10916",
+   "1711.00482",
+   "1711.00694",
+   "1711.00937",
+   "1711.04289",
+   "1711.05415",
+   "1711.10433",
+   "1711.10485",
+   "1712.00409",
+   "1712.00600",
+   "1712.01312",
+   "1712.01815",
+   "1712.02328",
+   "1712.02779",
+   "1712.06651",
+   "1712.07040",
+   "1712.09665",
+   "1801.04381",
+   "1801.06146",
+   "1801.09138",
+   "1802.01021",
+   "1802.01561",
+   "1802.04821",
+   "1802.05365",
+   "1802.05751",
+   "1802.07228",
+   "1802.09464",
+   "1803.01118",
+   "1803.02155",
+   "1803.02324",
+   "1803.02999",
+   "1803.03453",
+   "1803.05428",
+   "1803.05573",
+   "1803.07246",
+   "1803.07728",
+   "1803.10122",
+   "1804.03599",
+   "1804.03720",
+   "1804.04235",
+   "1804.05958",
+   "1804.06893",
+   "1805.00899",
+   "1805.01252",
+   "1805.02266",
+   "1805.08318",
+   "1805.11592",
+   "1805.11593",
+   "1806.00608",
+   "1806.06464",
+   "1806.10729",
+   "1807.03039",
+   "1807.03748",
+   "1807.04640",
+   "1807.10299",
+   "1807.11164",
+   "1807.11205",
+   "1808.00177",
+   "1808.01371",
+   "1808.04355",
+   "1808.06670",
+   "1809.01696",
+   "1809.03447",
+   "1809.09349",
+   "1810.00123",
+   "1810.01367",
+   "1810.04805",
+   "1810.08575",
+   "1810.12247",
+   "1810.12282",
+   "1810.12894",
+   "1811.00511",
+   "1811.01848",
+   "1811.02084",
+   "1811.02486",
+   "1811.03600",
+   "1811.06521",
+   "1811.06965",
+   "1812.01608",
+   "1812.02341",
+   "1812.06162",
+   "1812.07019",
+   "1812.11118",
+   "1901.01753",
+   "1901.05415",
+   "1901.11373",
+   "1902.00275",
+   "1902.00506",
+   "1902.01086",
+   "1902.08265",
+   "1902.10740",
+   "1903.00161",
+   "1903.00742",
+   "1903.00784",
+   "1903.08689",
+   "1903.10484",
+   "1904.03035",
+   "1904.08920",
+   "1904.10509",
+   "1904.12848",
+   "1904.13000",
+   "1904.13015",
+   "1905.01034",
+   "1905.09272",
+   "1905.11946",
+   "1905.12616",
+   "1906.00446",
+   "1906.01820",
+   "1906.05849",
+   "1907.00456",
+   "1907.04534",
+   "1907.05774",
+   "1907.09190",
+   "1907.11274",
+   "1907.11692",
+   "1908.01841",
+   "1908.04913",
+   "1908.08016",
+   "1908.09203",
+   "1909.01214",
+   "1909.01326",
+   "1909.03205",
+   "1909.07528",
+   "1909.08593",
+   "1910.02054",
+   "1910.07113",
+   "1910.10683",
+   "1910.12008",
+   "1911.05722",
+   "1912.02292",
+   "1912.06680",
+   "1912.11370",
+   "2001.07685",
+   "2001.08361",
+   "2002.05709",
+   "2004.07213",
+   "2004.08994",
+   "2004.09456",
+   "2005.00661",
+   "2005.04305",
+   "2005.14165",
+   "2006.06666",
+   "2006.16668",
+   "2007.00398",
+   "2007.02423",
+   "2009.01325",
+   "2009.03393",
+   "2009.07448",
+   "2009.11278",
+   "2010.00747",
+   "2010.11929",
+   "2010.15980",
+   "2011.03775",
+   "2101.00190",
+   "2101.03961",
+   "2102.02503",
+   "2102.09550",
+   "2102.12092",
+   "2103.00020",
+   "2103.03874",
+   "2104.04473",
+   "2104.07567",
+   "2104.08691",
+   "2104.12756",
+   "2105.02274",
+   "2105.08209",
+   "2105.14111",
+   "2106.02636",
+   "2107.03374",
+   "2108.00941",
+   "2108.02818",
+   "2109.00110",
+   "2109.07958",
+   "2109.10862",
+   "2110.06674",
+   "2110.14168",
+   "2112.09332",
+   "2112.10741",
+   "2201.02639",
+   "2201.10005",
+   "2201.11903",
+   "2202.01344",
+   "2202.06539",
+   "2202.07646",
+   "2202.08906",
+   "2203.02155",
+   "2203.10244",
+   "2203.11171",
+   "2204.02311",
+   "2204.05862",
+   "2204.06125",
+   "2204.14198",
+   "2205.05198",
+   "2205.14334",
+   "2206.05802",
+   "2206.08896",
+   "2207.05221",
+   "2207.10397",
+   "2207.14157",
+   "2207.14255",
+   "2208.03274",
+   "2209.06794",
+   "2209.07858",
+   "2209.14375",
+   "2210.01790",
+   "2210.03347",
+   "2210.06155",
+   "2210.10760",
+   "2210.11399",
+   "2210.11416",
+   "2211.02011",
+   "2211.15006",
+   "2212.08073",
+   "2212.08751",
+   "2301.04246",
+   "2302.00672",
+   "2302.08582",
+   "2302.12173",
+   "2302.13971",
+   "2303.01469",
+   "2303.08774",
+   "2303.10130",
+   "2305.04388",
+   "2305.20050",
+   "2306.03809",
+   "2306.05685",
+   "2306.09479",
+   "2306.11932",
+   "2306.13952",
+   "2307.03718",
+   "2308.00862",
+   "2309.08600",
+   "2309.11751",
+   "2309.11998",
+   "2310.06770",
+   "2310.08419",
+   "2310.14189",
+   "2310.18233",
+   "2311.01011",
+   "2311.02242",
+   "2311.07911",
+   "2311.08379",
+   "2311.12022",
+   "2312.06681",
+   "2312.06942",
+   "2402.10260",
+   "2403.19647",
+   "2404.02151",
+   "2404.07972",
+   "2404.13208",
+   "2406.04093",
+   "2406.10162",
+   "2406.13352",
+   "2407.00215",
+   "2407.04694",
+   "2410.07095",
+   "2410.07283",
+   "2410.11081",
+   "2410.21276",
+   "2411.04368",
+   "2412.14093",
+   "2412.16339",
+   "2501.01257",
+   "2501.08156",
+   "2501.18841",
+   "2502.12115",
+   "2502.12479",
+   "2502.16681",
+   "2502.17424",
+   "2503.04744",
+   "2503.10138",
+   "2503.10965",
+   "2503.11926",
+   "2504.01848",
+   "2504.12516",
+   "2504.16137",
+   "2504.16980",
+   "2505.04741",
+   "2505.05410",
+   "2505.13787",
+   "2505.23836",
+   "2506.01926",
+   "2506.10805",
+   "2506.11613",
+   "2506.11618",
+   "2506.15740",
+   "2506.19065",
+   "2506.19823",
+   "2506.22405",
+   "2507.05246",
+   "2507.11473",
+   "2507.14805",
+   "2508.10925",
+   "2508.21258",
+   "2509.04664",
+   "2509.13333",
+   "2509.15541",
+   "2510.04374",
+   "2510.05179",
+   "2510.20487",
+   "2511.06626",
+   "2511.11584",
+   "2511.13653",
+   "2511.18397",
+   "2512.08093",
+   "2512.11949",
+   "2512.13526",
+   "2512.15688",
+   "2512.18311",
+   "2512.22154",
+   "2601.03267",
+   "2601.04603",
+   "2601.10160",
+   "2601.11516",
+   "2602.12176",
+   "2602.15654",
+   "2602.22303",
+   "2603.05706",
+   "2603.10521",
+   "2603.11214",
+   "2603.12277",
+   "2603.15714",
+   "2603.15727",
+   "2603.29038",
+   "2603.30036",
+   "2604.13386",
+   "2604.27470",
+   "2605.04321",
+   "2605.15257",
+   "2605.28781",
+   "2606.07157",
+   "2606.13619",
+   "2606.24014",
+   "2606.25192",
+   "2606.25887",
+   "2607.05374",
+   "2607.07184",
+   "2607.18966",
+   "2607.26115",
+   "2608.10218",
+   "2608.11469",
+   "2610.09093",
+   "2611.06687",
+   "hep-lat/9307006",
+   "hep-lat/9811032"
+  ]
+ },
+ "anthropic_alignment": {
+  "status": {
+   "pages": 0,
+   "blocked": null,
+   "errors": 0,
+   "requests": 0,
+   "sitemap_pass": {
+    "pages": 70,
+    "ids_found": 370,
+    "new_ids": 370,
+    "errors": 0
+   }
+  },
+  "ids": [
+   "1503.02531",
+   "1606.06565",
+   "1609.07843",
+   "1610.01644",
+   "1612.03651",
+   "1705.07263",
+   "1712.01815",
+   "1712.05526",
+   "1803.08884",
+   "1805.00899",
+   "1805.04770",
+   "1810.08575",
+   "1902.06705",
+   "1904.02868",
+   "1909.01066",
+   "1912.03817",
+   "2001.07676",
+   "2002.05202",
+   "2002.08910",
+   "2004.00345",
+   "2009.03300",
+   "2012.00363",
+   "2012.08630",
+   "2101.00027",
+   "2102.12452",
+   "2103.03874",
+   "2103.15949",
+   "2104.07143",
+   "2104.08696",
+   "2105.09938",
+   "2105.14111",
+   "2106.12639",
+   "2107.03374",
+   "2108.05036",
+   "2108.07732",
+   "2109.06896",
+   "2109.07958",
+   "2109.10862",
+   "2110.08193",
+   "2110.14168",
+   "2112.00861",
+   "2201.03544",
+   "2201.11903",
+   "2202.03286",
+   "2202.05262",
+   "2202.11176",
+   "2203.15556",
+   "2204.05862",
+   "2206.05802",
+   "2206.14486",
+   "2206.14858",
+   "2208.03274",
+   "2209.02535",
+   "2209.14375",
+   "2209.15189",
+   "2210.01240",
+   "2210.01790",
+   "2210.10760",
+   "2210.11466",
+   "2210.12353",
+   "2211.00593",
+   "2211.03540",
+   "2212.03827",
+   "2212.08073",
+   "2212.09251",
+   "2212.10560",
+   "2212.10717",
+   "2301.05217",
+   "2302.00805",
+   "2302.08582",
+   "2302.10149",
+   "2303.07103",
+   "2303.08112",
+   "2303.08774",
+   "2303.09540",
+   "2304.08467",
+   "2304.13734",
+   "2305.00944",
+   "2305.02469",
+   "2305.04388",
+   "2305.10403",
+   "2305.18290",
+   "2306.00915",
+   "2306.03341",
+   "2306.03819",
+   "2306.09983",
+   "2306.13063",
+   "2306.17806",
+   "2307.08678",
+   "2307.11768",
+   "2307.13702",
+   "2307.15043",
+   "2308.01263",
+   "2308.03296",
+   "2308.03958",
+   "2308.08708",
+   "2308.10248",
+   "2308.11432",
+   "2308.14752",
+   "2309.00267",
+   "2309.00667",
+   "2309.03886",
+   "2309.08168",
+   "2309.08600",
+   "2309.12288",
+   "2309.14316",
+   "2309.14402",
+   "2309.15840",
+   "2309.17410",
+   "2310.01405",
+   "2310.03094",
+   "2310.04625",
+   "2310.06770",
+   "2310.06824",
+   "2310.07923",
+   "2310.09144",
+   "2310.10683",
+   "2310.12921",
+   "2310.13548",
+   "2310.15047",
+   "2310.17389",
+   "2311.03658",
+   "2311.07590",
+   "2311.07911",
+   "2311.08379",
+   "2311.08576",
+   "2311.08702",
+   "2311.10538",
+   "2311.12022",
+   "2311.12786",
+   "2311.17035",
+   "2312.01037",
+   "2312.03729",
+   "2312.06674",
+   "2312.06681",
+   "2312.06942",
+   "2312.07779",
+   "2312.09390",
+   "2312.10029",
+   "2312.12747",
+   "2312.15166",
+   "2401.01967",
+   "2401.05566",
+   "2401.06102",
+   "2401.06751",
+   "2401.12181",
+   "2401.13138",
+   "2401.13986",
+   "2402.01306",
+   "2402.03300",
+   "2402.03804",
+   "2402.04249",
+   "2402.06782",
+   "2402.07321",
+   "2402.09739",
+   "2402.10260",
+   "2402.13494",
+   "2402.14811",
+   "2402.16835",
+   "2403.01267",
+   "2403.03218",
+   "2403.05030",
+   "2403.05518",
+   "2403.07918",
+   "2403.09472",
+   "2403.10949",
+   "2403.17887",
+   "2404.13076",
+   "2404.14394",
+   "2404.14461",
+   "2405.01470",
+   "2405.01576",
+   "2405.14860",
+   "2405.15319",
+   "2405.19550",
+   "2405.20947",
+   "2406.01574",
+   "2406.04313",
+   "2406.04341",
+   "2406.06046",
+   "2406.07358",
+   "2406.08446",
+   "2406.10162",
+   "2406.13352",
+   "2406.14546",
+   "2406.17759",
+   "2406.18495",
+   "2406.19384",
+   "2406.20053",
+   "2407.00106",
+   "2407.00215",
+   "2407.04108",
+   "2407.04622",
+   "2407.04694",
+   "2407.09298",
+   "2407.12831",
+   "2407.13647",
+   "2407.13692",
+   "2407.15211",
+   "2407.15549",
+   "2407.21783",
+   "2408.00761",
+   "2408.05147",
+   "2409.05816",
+   "2409.12822",
+   "2409.16986",
+   "2409.18025",
+   "2409.18433",
+   "2410.02355",
+   "2410.02707",
+   "2410.02760",
+   "2410.03768",
+   "2410.04332",
+   "2410.05629",
+   "2410.08827",
+   "2410.09024",
+   "2410.13215",
+   "2410.13722",
+   "2410.13787",
+   "2410.20526",
+   "2410.21514",
+   "2410.21819",
+   "2411.00986",
+   "2411.02432",
+   "2411.04368",
+   "2411.07494",
+   "2411.10414",
+   "2411.10588",
+   "2411.17693",
+   "2412.01784",
+   "2412.02159",
+   "2412.03556",
+   "2412.04506",
+   "2412.04984",
+   "2412.06410",
+   "2412.08686",
+   "2412.09565",
+   "2412.12480",
+   "2412.13678",
+   "2412.14093",
+   "2412.16339",
+   "2501.11120",
+   "2501.12948",
+   "2501.17148",
+   "2501.18837",
+   "2502.03407",
+   "2502.14143",
+   "2502.15840",
+   "2502.1668",
+   "2502.17424",
+   "2503.03750",
+   "2503.08679",
+   "2503.10965",
+   "2503.11926",
+   "2503.14499",
+   "2504.02922",
+   "2504.09184",
+   "2504.10374",
+   "2504.15416",
+   "2505.03989",
+   "2505.05410",
+   "2505.09388",
+   "2505.13787",
+   "2505.15134",
+   "2505.17441",
+   "2505.19590",
+   "2505.23575",
+   "2505.23836",
+   "2506.00794",
+   "2506.10139",
+   "2506.10805",
+   "2506.11613",
+   "2506.13131",
+   "2506.15740",
+   "2506.18032",
+   "2506.19823",
+   "2506.22777",
+   "2507.05246",
+   "2507.06261",
+   "2507.11473",
+   "2507.14417",
+   "2507.14805",
+   "2507.16795",
+   "2507.19457",
+   "2507.21509",
+   "2508.06601",
+   "2508.17158",
+   "2508.17511",
+   "2508.21164",
+   "2509.04781",
+   "2509.15541",
+   "2510.01010",
+   "2510.01070",
+   "2510.04340",
+   "2510.05024",
+   "2510.05092",
+   "2510.05179",
+   "2510.07192",
+   "2510.07686",
+   "2510.09714",
+   "2510.13900",
+   "2510.16255",
+   "2510.17941",
+   "2510.20487",
+   "2511.01689",
+   "2511.02823",
+   "2511.02997",
+   "2511.06626",
+   "2511.16035",
+   "2511.18397",
+   "2511.22662",
+   "2512.02157",
+   "2512.05648",
+   "2512.07810",
+   "2512.09742",
+   "2512.13526",
+   "2512.15674",
+   "2512.15688",
+   "2512.19027",
+   "2512.22154",
+   "2601.03220",
+   "2601.04603",
+   "2601.10160",
+   "2601.10387",
+   "2601.23045",
+   "2602.05910",
+   "2602.12318",
+   "2602.20400",
+   "2602.20628",
+   "2602.20710",
+   "2602.22755",
+   "2603.07084",
+   "2603.10011",
+   "2603.11353",
+   "2603.21396",
+   "2604.10290",
+   "2604.15384",
+   "2604.16286",
+   "2604.16812",
+   "2604.17596",
+   "2604.20779",
+   "2604.22082",
+   "2604.24618",
+   "2604.25891",
+   "2605.00994",
+   "2605.02087",
+   "2605.16626",
+   "2605.18646",
+   "2606.00831",
+   "2606.03990",
+   "2606.08892",
+   "2606.13873",
+   "2607.01208",
+   "2607.08077",
+   "2607.14345",
+   "2607.15434",
+   "2607.15495",
+   "2607.18966",
+   "2607.24653",
+   "2607.27499",
+   "2608.16747",
+   "2608.17776",
+   "2608.25347",
+   "2608.25460",
+   "2608.28945",
+   "2609.19587",
+   "2610.00583",
+   "2610.17062",
+   "2611.10017",
+   "2611.10110"
+  ]
+ }
+}

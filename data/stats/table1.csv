@@ -1,0 +1,33 @@
+source,2026_headline_jev_only,2026_replication_rule,replication_to_2022_03_21,kirchner_2022
+Alignment Forum,3085,4447,2019,"2,138"
+LessWrong (alignment posts),7135,7121,1296,"28,252 (all LW, baseline)"
+arXiv curated (level-0),604,2427,1410,707
+"arXiv updated (classifier sweep, cs.AI/LG/CL/CY)",11884,11884,199,"4,621 (cs.AI, LR classifier)"
+Alignment Newsletter summaries,243,703,404,420
+"80,000 Hours podcast & articles",52,52,3,
+Blogs: govai,109,103,13,
+Blogs: cset,80,80,16,
+Blogs: miri,76,76,64,
+Blogs: anthropic,73,70,0,
+Blogs: aisi,62,61,0,
+Blogs: iaps,61,61,0,
+Blogs: metr,60,60,0,
+Blogs: openai,47,44,15,
+Blogs: aiimpacts,39,39,35,
+Blogs: goodfire,37,37,0,
+Blogs: transformer_circuits,36,36,3,
+Blogs: forethought,31,31,0,
+Blogs: apollo,24,23,0,
+Blogs: anthropic_alignment,22,21,0,
+Blogs: eleuther,19,19,1,
+Blogs: far,26,18,0,
+Blogs: epoch,17,17,0,
+Blogs: arc,16,16,2,
+Blogs: redwood,12,12,0,
+Blogs: deepmind,8,8,4,
+Blogs: apart,4,4,0,
+Blogs: deepmind_safety_medium,4,4,0,
+Blogs: palisade,4,4,0,
+Blogs: timaeus,6,4,0,
+Blogs: cais,2,2,0,
+Total,23878,27484,5484,

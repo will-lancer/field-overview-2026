@@ -1,0 +1,31 @@
+item,label,confidence,kind,edge,reason
+v0060,in,med,research,none,survey of LLM alignment methods for intended behaviour via SFT and preference training
+v0061,out,high,research,none,bias dataset for deepfake speech detection
+v0062,out,high,other,none,correction of IRB history timeline
+v0063,out,low,research,safe_rl_control,offline constrained RL estimation; generic method without alignment framing
+v0064,out,high,research,none,repetition loops in LM sampling
+v0065,out,low,research,interp_no_safety_framing,probing self-consciousness representations in LMs; no safety framing
+v0066,out,med,research,interp_no_safety_framing,steering LLM memory vectors for tone and facts; no safety aim
+v0067,out,low,research,safe_rl_control,robot safe RL collision layer; control engineering not alignment
+v0068,out,high,community,none,meetup announcement
+v0069,out,high,research,none,statistical pooling for forked compute branches
+v0070,in,high,research,none,safety alignment of small LMs against jailbreaks
+v0071,in,med,argument,none,legal theory framework for pluralistic alignment specification
+v0072,out,high,research,none,genetic algorithm optimizing KANs
+v0073,out,high,community,none,rationality advice list request
+v0074,in,med,research,none,decision theory result on coordination under noise; agent foundations
+v0075,in,high,argument,none,normative analysis of value alignment
+v0076,out,med,news,security_infosec,announcement of op-ed on AI and cyber operations
+v0077,out,med,research,none,game theory of adversarial example defences; generic adversarial ML
+v0078,out,low,argument,none,provenance for responsibility in agentic AI; accountability framing not alignment
+v0079,out,high,research,none,text adversarial attack benchmark; generic adversarial ML
+v0080,out,high,other,none,personal drug experiment log
+v0081,in,low,argument,none,defining P(doom) for AI risk forecasting
+v0082,out,med,community,none,career pivot appeal to work on AI safety
+v0083,out,high,community,none,gaming discord announcement
+v0084,in,high,argument,none,Christiano podcast on alignment problem and approaches
+v0085,in,low,research,none,short conceptual question on finite factored sets; agent foundations
+v0086,out,high,research,none,agent-oriented programming architecture
+v0087,out,high,other,none,essay on consumer perception of companies
+v0088,out,med,research,none,mental health chatbot advice timing evaluation; not alignment
+v0089,out,med,research,security_infosec,LLM cybersecurity decision-making evaluation

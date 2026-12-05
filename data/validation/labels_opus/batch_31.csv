@@ -1,0 +1,31 @@
+item,label,confidence,kind,edge,reason
+v0930,out,med,research,none,Survey of personality in LLMs; not safety
+v0931,out,high,news,none,Board appointment announcement
+v0932,out,high,research,security_infosec,Analog adversarial attack on speaker identification
+v0933,out,med,research,none,Human feedback to speed RL learning; no safety framing
+v0934,in,high,argument,none,Argues RL against detached probes still drives obfuscation
+v0935,in,high,research,none,LLM superrational collusion without communication; AI-AI coordination risk
+v0936,in,med,argument,none,Conceptual distinction between intent alignment and x-safety
+v0937,in,high,research,none,Defenses against jailbreak attacks on aligned LLMs
+v0938,out,high,research,none,Interatomic potentials
+v0939,out,high,research,none,LLM random sampling debiasing
+v0940,out,high,argument,none,Bayesian epistemics of selective reporting
+v0941,out,med,research,none,LLM negotiation strategy capabilities
+v0942,out,low,research,interp_no_safety_framing,Cross-layer computation in transformers; no safety framing
+v0943,out,high,argument,none,Prediction market efficiency
+v0944,out,low,argument,none,Request to make superintelligence risk emotionally concrete; thin
+v0945,out,high,research,none,Continual disentangled representation learning
+v0946,out,high,research,none,Human action advice for Minecraft RL
+v0947,in,low,research,interp_no_safety_framing,Tutorial on LRP for mechanistic interpretability
+v0948,out,med,research,none,Autonomous driving dataset with logical constraints
+v0949,in,high,research,none,Optimization power and strategy-stealing for alignment
+v0950,in,med,research,none,Detector defending VLMs against malicious jailbreak prompts
+v0951,in,high,argument,none,Paul vs MIRI on aligning messy AGI
+v0952,out,med,argument,none,AI labor market and inequality framework
+v0953,out,med,research,none,Spurious correlation robustness of post-training methods; performance focus
+v0954,in,high,argument,none,Safety of self-supervised AGI oracles
+v0955,out,high,community,none,Question on where to follow alignment progress
+v0956,out,low,research,interp_no_safety_framing,Activation perturbation probing; generic analysis
+v0957,in,low,research,safe_rl_control,Constrained safe RL via Lagrangian dual adaptation
+v0958,in,low,research,none,Learning societal value systems for value-aligned agents
+v0959,out,med,research,hallucination_uncertainty,Trust propagation and uncertainty in neural nets

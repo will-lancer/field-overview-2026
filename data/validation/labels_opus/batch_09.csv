@@ -1,0 +1,31 @@
+item,label,confidence,kind,edge,reason
+v0270,in,low,research,none,modeling human rationality for reward learning from human feedback; value learning
+v0271,out,med,research,none,real-world RL challenge benchmark; generic RL engineering
+v0272,out,high,research,none,multi-task optimization method
+v0273,out,high,community,none,fellowship announcement
+v0274,out,low,research,security_infosec,clean-label textual backdoor attack on classifiers; generic adversarial ML without safety framing
+v0275,out,med,argument,none,LLM reasoning and planning capabilities
+v0276,out,med,news,none,summary of White House AI report with quotes
+v0277,out,high,research,none,misinformation span detection benchmark
+v0278,in,low,argument,none,dialogue on origins of values aimed at thinking about alignment
+v0279,out,high,community,none,80k career guide for software skills
+v0280,in,high,research,none,reading and steering emergent collusion between AI agents
+v0281,out,med,research,none,modular robot policy generation for usability
+v0282,out,low,research,security_infosec,detecting task-agnostic backdoors in pretrained LMs; generic security framing
+v0283,out,high,research,none,PDE operator learning
+v0284,out,med,argument,none,care robot ethics for dementia patients
+v0285,in,low,research,none,benchmark of LLMs inferring implicit user intent framed as alignment
+v0286,out,high,research,none,transformer attention parameter reduction
+v0287,in,med,research,none,AI R&D automation timelines forecasting model
+v0288,out,high,other,none,personal reflective essay
+v0289,out,high,community,none,newsletter retrospective and stats
+v0290,out,med,research,hallucination_uncertainty,preference optimization for modality bias; task performance
+v0291,out,high,news,none,Zvi weekly AI roundup
+v0292,out,med,research,hallucination_uncertainty,hallucination detection for grounded generation; no safety framing
+v0293,out,high,community,none,symposium event announcement
+v0294,out,low,research,safe_rl_control,constrained safe RL for driving via distillation
+v0295,in,high,research,none,model-written evals finding sycophancy and power-seeking tendencies
+v0296,out,high,research,none,recovering training data from parameters; privacy
+v0297,in,med,argument,none,how humans learn about values; implications for alignment targets
+v0298,out,med,research,hallucination_uncertainty,ASR inappropriate content hallucination for kids
+v0299,out,high,news,none,org experts in the news roundup

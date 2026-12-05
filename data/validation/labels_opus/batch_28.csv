@@ -1,0 +1,31 @@
+item,label,confidence,kind,edge,reason
+v0840,out,high,other,none,80k note on volunteering
+v0841,in,high,research,none,Corrigibility and subagent preservation; formal analysis
+v0842,out,high,research,none,Medical LLM benchmark
+v0843,in,med,argument,none,Argues deceptive alignment is symptom of costly honesty; design implications
+v0844,out,med,research,none,Multi-agent debate accuracy dynamics on MCQs; not oversight framed
+v0845,out,high,research,none,Rap voice synthesis
+v0846,out,high,research,none,Counterfactual inference in probabilistic logic programs
+v0847,out,low,argument,none,General epistemics on design vs deployment; no clear AI safety focus in text
+v0848,out,high,research,none,Robot RL goal metrics
+v0849,in,med,argument,none,Congressional testimony on frontier AI governance and monitoring labs
+v0850,out,high,research,none,OOD generalization theory for transformer reasoning
+v0851,out,low,research,interp_no_safety_framing,Simulatability of explanations; no safety framing
+v0852,out,med,community,none,Fellowship announcement for alignment research program
+v0853,out,high,research,security_infosec,Model extraction attacks survey; IP and privacy
+v0854,out,med,news,none,80k news roundup on AI governance developments
+v0855,out,high,research,none,Thought generation training for instruction following performance
+v0856,out,med,research,none,Adversarial robustness with self-supervision; no safety framing
+v0857,out,med,argument,none,Anthropics and Great Filter; not AI risk
+v0858,out,low,research,none,Robot moral reasoning in clarification requests; machine ethics
+v0859,out,high,research,none,RL exploration algorithm
+v0860,out,low,argument,none,Personal retrospective on own AI risk blog series
+v0861,out,high,community,security_infosec,Job posting for web security contractors
+v0862,in,low,research,safe_rl_control,Safe RL with safety editor policy to minimize constraint violations
+v0863,out,high,news,none,Quotes Harvard words of year on alignment
+v0864,in,high,research,none,Mechanism of emergent misalignment via character dispositions
+v0865,in,high,research,none,Automated persona jailbreaks of frontier LLMs
+v0866,out,med,research,interp_no_safety_framing,Comparing attribution methods for CNNs
+v0867,in,med,argument,none,Conceptual analysis of alignment progress via rocketry analogy
+v0868,out,med,research,hallucination_uncertainty,Clinical abstention for LLM diagnosis
+v0869,in,low,research,none,Learning human value systems via IRL for value-aligned agents

@@ -1,0 +1,31 @@
+item,label,confidence,kind,edge,reason
+v0180,out,med,news,none,linkpost of political speech on AI risks; no own analysis
+v0181,out,high,research,none,clinical LLM antibiotic recommendation with safety checks
+v0182,out,med,research,none,neural network verification competition report; no alignment framing
+v0183,out,high,other,none,rationalist essay on fashion
+v0184,in,low,research,none,crowdsourced RLHF dataset for aligning assistants with human preferences
+v0185,in,low,research,none,algorithmic progress data gathered to inform intelligence explosion forecasting
+v0186,out,low,research,safe_rl_control,safe DRL with verified task properties for robot navigation
+v0187,in,high,research,none,EPIC distance for comparing learned reward functions
+v0188,out,high,research,none,automated adversarial training pipeline
+v0189,in,high,research,none,formal definition of reward hacking and unhackable proxies
+v0190,out,high,research,none,text anonymization benchmark; privacy
+v0191,out,high,research,none,detecting social media manipulation in low-resource languages
+v0192,out,med,research,none,economics of work under automation; not safety
+v0193,out,med,research,none,explaining DNN failures in safety-critical cyber-physical systems; traditional safety engineering
+v0194,out,low,research,interp_no_safety_framing,anomalous tokens in GPT-4 tokenizer; curiosity without safety aim
+v0195,out,high,research,none,mixed-integer formulations of ReLU networks
+v0196,out,high,research,none,bit-regularized network training
+v0197,out,high,argument,none,utilitarian life extension thought experiments
+v0198,out,high,research,none,claim-evidence interface for scholarly QA
+v0199,out,high,community,none,germline engineering summit announcement
+v0200,in,med,research,none,condensation theory of concepts linked to natural latents; agent foundations
+v0201,out,high,research,none,mental health caregiver online communities
+v0202,out,high,other,none,finding a lost phone via location history
+v0203,in,med,argument,none,invocations as capability overhang and implications for safety evals
+v0204,out,med,argument,none,AI economic inequality essay; no catastrophic or alignment link
+v0205,in,high,research,none,formal model of AGI shutdown avoidance and takeover incentives
+v0206,in,med,argument,none,explainer of incomplete models; infra-Bayesian agent foundations
+v0207,in,med,argument,none,argues neuroscience for value alignment
+v0208,out,high,research,none,image difference captioning for manipulation detection
+v0209,in,med,research,none,SAE-based interpretable fine-tuning framed for safety auditing

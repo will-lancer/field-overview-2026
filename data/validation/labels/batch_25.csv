@@ -1,0 +1,31 @@
+item,label,confidence,reason
+v0750,in,med,chain-of-thought faithfulness audit
+v0751,out,high,metaphor interpretability; no safety aim
+v0752,in,high,safety benchmark evaluation under scaffolds
+v0753,in,low,agent-foundations style structure and steering mechanisms
+v0754,in,low,fiction on AI boxing and escape
+v0755,out,med,future technology modelling tool
+v0756,out,med,value interpretation prediction; pluralism not safety
+v0757,in,high,jailbreak evaluation metric
+v0758,in,low,career advice for impact; likely AI safety
+v0759,in,high,aligned ASI incentives argument
+v0760,in,med,models detecting rollback in training
+v0761,in,high,AI safety ecosystem projects
+v0762,out,high,preference MCTS; task performance
+v0763,in,high,uncovering hidden behaviours for alignment audits
+v0764,in,low,decision theory hypotheticals
+v0765,in,high,modal agents cooperation; agent foundations
+v0766,in,low,LLM self-preference bias; judge impartiality
+v0767,out,med,embodied AI governance in infrastructure; not frontier risk
+v0768,in,med,AI incident reporting regulation
+v0769,in,med,positive visions for AI futures
+v0770,in,low,Newcomb decision theory; empty text
+v0771,in,med,agent theory and irrational minds
+v0772,out,low,game alliances anecdote; unclear AI link
+v0773,in,high,jailbreak evaluation validity
+v0774,in,med,steganography and colluding AI agents
+v0775,in,low,cyber vulnerabilities tied to frontier model release
+v0776,out,high,translation toxicity mitigation
+v0777,out,high,logistics technology acceptance
+v0778,out,med,hidden-state norm and reasoning; no safety aim
+v0779,in,high,CoT verbalization monitorability

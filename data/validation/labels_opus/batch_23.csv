@@ -1,0 +1,31 @@
+item,label,confidence,kind,edge,reason
+v0690,out,med,research,safe_rl_control,adversarial agents for self-driving robustness; generic AV safety
+v0691,in,low,research,security_infosec,attacks bypassing LLM moderation via integrated apps plus defense
+v0692,out,med,research,none,agentic benchmark infrastructure; capability evaluation
+v0693,in,med,research,none,moral parliament of LM delegates to keep LMs aligned with morality
+v0694,out,med,news,none,product announcement on teen safety safeguards
+v0695,in,med,research,none,learning from language feedback to align LM outputs with preferences
+v0696,out,high,argument,none,AI welfare and moral status; model welfare excluded
+v0697,in,low,argument,none,speculative argument on economy drifting from human control via AI
+v0698,out,low,other,none,short decision puzzle about self-fulfilling belief; no AI content
+v0699,out,low,argument,none,essay on mathematical understanding; explicitly not alignment post
+v0700,out,high,research,none,optimizing human inputs for AI interaction
+v0701,out,high,research,none,trainable activations with Lipschitz control
+v0702,out,low,other,none,anecdotal chatbot conversations about X; weak alignment claim
+v0703,out,med,research,none,adversarial fragility of medical ViTs
+v0704,in,med,argument,none,metaethical argument against successionism toward superintelligence
+v0705,out,med,research,security_infosec,attacks on GraphRAG retrieval; security not alignment
+v0706,out,med,research,none,misinformation resilience simulation with LLM agents
+v0707,out,low,research,security_infosec,data-poisoning backdoor in graph diffusion; generic ML security
+v0708,out,med,research,none,unlearning RLVR math reasoning; no safety framing
+v0709,in,low,research,none,study of AI x-risk public communication effectiveness
+v0710,out,low,argument,none,UI specification simplification in AI economy; formal methods aside
+v0711,in,med,argument,none,critique of AI-2040 governance plan for slowing AI
+v0712,out,low,research,none,synthetic data diversity effects; safety only partial
+v0713,out,med,news,none,linkpost excerpting book on AI risk
+v0714,out,high,other,none,smoking problem profile
+v0715,in,high,research,none,value learning and environmental goals; wireheading
+v0716,in,high,research,none,algorithms to detect and mitigate AI deception
+v0717,in,high,research,none,LLM jailbreak method
+v0718,in,high,argument,none,distillation techniques to remove or detect misalignment
+v0719,out,med,research,safe_rl_control,AV hazard indicator and safety controller; autonomous driving safety

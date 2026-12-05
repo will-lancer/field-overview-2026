@@ -1,0 +1,31 @@
+item,label,confidence,reason
+v0630,in,low,agent foundations paradigm formation
+v0631,out,high,smart homes
+v0632,out,med,adversarial attack on driving RL; generic robustness
+v0633,out,high,generic adversarial image attacks
+v0634,out,low,EA podcast; not mainly AI safety
+v0635,in,high,superposition interpretability toy models
+v0636,in,med,alignment dialogues for value learning
+v0637,out,med,explainability of chess agents; no safety framing
+v0638,out,low,safe imitation learning; generic safe RL
+v0639,out,low,VLM abstention benchmark; calibration not safety
+v0640,in,high,CEV and value extrapolation
+v0641,in,high,misalignment risk from latent communication
+v0642,out,low,malevolence of powerful humans; not AI
+v0643,in,med,SAE circuit discovery interpretability
+v0644,out,high,interface design essay
+v0645,out,high,formalisation lesson
+v0646,out,low,reward model accuracy for RLHF; performance focus
+v0647,out,high,vaccine facilities
+v0648,in,high,AGI safety research review
+v0649,in,low,MIRI epistemics of AI risk field
+v0650,out,high,reasoning model training theory
+v0651,in,high,inferring preferences from environment; value learning
+v0652,in,high,extreme risk model evaluations
+v0653,in,med,general intelligence concept in AI risk debate
+v0654,in,high,AI progress and takeoff debate
+v0655,out,med,hate in datasets; bias
+v0656,in,med,sovereign wealth funds for transformative AI governance
+v0657,out,low,new enlightenment AGI musings
+v0658,in,low,Cartesian frames agent foundations math
+v0659,out,high,comment moderation

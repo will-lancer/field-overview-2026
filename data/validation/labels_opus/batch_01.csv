@@ -1,0 +1,31 @@
+item,label,confidence,kind,edge,reason
+v0030,in,low,research,none,classifying covertly unsafe AI text with rationales; near-term harmful-output safety
+v0031,in,med,research,none,decision theory construction for embedded agents and Cartesian boundaries
+v0032,in,high,argument,none,governance analysis of AI Safety Summit series design
+v0033,out,high,research,none,NLP for African dialects
+v0034,out,med,news,none,duplicate linkpost summarizing Hanson; no own analysis
+v0035,out,high,argument,none,proposal for ML research review platform
+v0036,in,med,argument,none,analysis of AI-driven feedback loops and intelligence explosion dynamics
+v0037,in,high,research,none,AI control protocol evaluation methodology vs analogies
+v0038,out,high,research,none,multilingual business-running agent benchmark
+v0039,in,low,research,none,extrapolating GDPval to forecast economy automation timelines
+v0040,out,high,research,hallucination_uncertainty,evaluating uncertainty estimates in classifiers; no safety framing
+v0041,out,low,other,none,light book review of mass-market AI book
+v0042,in,low,research,interp_no_safety_framing,whether RLVR chain-of-thought is causally important; CoT faithfulness
+v0043,in,med,argument,none,foundations of applying decision theory to bounded agents
+v0044,in,low,argument,none,argues AI doom arguments weak; AI risk debate
+v0045,out,high,research,none,data selection entropy law for LLM training
+v0046,in,high,argument,none,governance argument that developers must prove model safety
+v0047,out,high,research,interp_no_safety_framing,feature attribution method; generic explainability
+v0048,in,med,research,none,IRL preference inference modelling learning humans; value learning
+v0049,out,high,research,none,abstract reasoning benchmark
+v0050,out,med,research,security_infosec,access control for agent tool calls; infosec framing
+v0051,out,med,research,security_infosec,cryptographic integrity for agent memory
+v0052,out,med,research,none,human-intervenable research agent framework; mainly capability
+v0053,out,high,argument,none,psychology essay on dehumanization
+v0054,out,med,research,none,AI forecasting bot for epistemics; not safety
+v0055,out,high,other,none,named reasoning fallacy
+v0056,out,med,research,none,continual concept unlearning for diffusion models; generic
+v0057,out,med,community,none,advice on self-study for alignment careers
+v0058,in,med,argument,none,podcast on AI uplift to bioweapons and AI-bio governance
+v0059,in,high,argument,none,podcast on AI safety plans using AI for alignment and control

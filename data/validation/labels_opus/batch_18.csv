@@ -1,0 +1,31 @@
+item,label,confidence,kind,edge,reason
+v0540,out,low,other,none,no text available; title alone too ambiguous to call in
+v0541,out,high,research,none,learning platform for agentic software engineering
+v0542,out,high,research,none,learning Lagrangian dynamics from images
+v0543,in,med,argument,none,proposal to search for short agent code exhibiting corrigibility or non-deception
+v0544,in,med,argument,none,principal-agent greedy doctor problem mapped to ELK
+v0545,out,low,news,none,linkpost summarizing pretraining with human preferences paper
+v0546,out,low,research,none,toxicity evaluation of ChatGPT; content moderation not alignment
+v0547,out,med,research,hallucination_uncertainty,benchmark for contrastive decoding hallucination mitigation
+v0548,out,high,research,none,meta-learned unsupervised update rules
+v0549,out,high,research,none,synthetic network generation from data cubes
+v0550,out,high,research,none,multi-agent self-driving perception robustness to pose noise
+v0551,out,high,research,none,explainable RL for database tuning
+v0552,in,med,argument,none,rebuts argument that superintelligence would be too weak to threaten humanity
+v0553,out,high,research,security_infosec,adversarial malware generation; cyber field
+v0554,in,med,argument,none,critical analysis of mech interp's value for AI safety
+v0555,out,high,community,none,MIRI 2013 outreach self-review
+v0556,out,high,research,none,human-in-loop learning of qualitative preference models
+v0557,out,low,argument,none,coordination failures essay; AI only tangential
+v0558,out,high,research,none,industrial query-to-agent annotation supervision
+v0559,out,low,argument,none,Sleeping Beauty and imperfect recall; loose decision-theory links
+v0560,in,high,argument,none,IAPS policy memo on oversight of high-risk internal AI models
+v0561,out,high,research,none,offline RL tutorial
+v0562,out,med,argument,none,right-to-suicide for AI minds; model welfare
+v0563,in,low,research,none,safety-aware robustness hardening of 3D detection; safety-critical ML
+v0564,in,med,argument,none,behavior cloning miscalibration as safety problem
+v0565,out,high,research,none,GPT biomedical QA evaluation
+v0566,in,med,argument,none,critique of theory of impact of AI control analysis posts
+v0567,in,low,research,safe_rl_control,expert-guarded safe exploration RL for driving
+v0568,in,low,argument,none,Wentworth talk outline on pointers problem and natural abstraction
+v0569,out,med,community,none,career prioritization environmentalism vs friendly AI; link discussion

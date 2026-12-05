@@ -1,0 +1,31 @@
+item,label,confidence,reason
+v0390,out,high,imitation learning method
+v0391,in,low,predictability of AI framed for safety and control
+v0392,in,high,alignment training of dangerous incident model
+v0393,out,high,CAD assembly instruction generation
+v0394,out,high,NLI benchmark
+v0395,out,high,generic multi-agent RL social learning
+v0396,in,low,quantifying AI real-world capabilities for risk
+v0397,in,low,AGI scale implications; AI risk discussion
+v0398,out,high,psychopathy question; not AI
+v0399,out,high,gradient inversion privacy attack
+v0400,out,high,tool API design for agents; reliability only
+v0401,in,high,goal misgeneralisation alignment
+v0402,out,med,safe RL for energy control; not AI safety
+v0403,in,low,subliminal learning transfer; safety-relevant trait transmission
+v0404,out,high,video editing reward models
+v0405,in,low,AI progress forecasting by safety researcher
+v0406,in,low,AI bioterrorism threat model evaluation
+v0407,out,high,emergent communication multi-agent RL
+v0408,out,high,risk-sensitive RL theory
+v0409,in,high,agent foundations agent-like structure
+v0410,out,high,ethical emotion framework for education
+v0411,out,high,representation identifiability evaluation
+v0412,in,high,AI institution design hackathon for safe TAI
+v0413,in,high,AI sandbox escape incident analysis
+v0414,out,low,RAG poisoning defence; security not alignment
+v0415,out,low,interpretable architecture; no safety framing
+v0416,out,low,residual stream geometry; no safety framing
+v0417,out,high,epistemology of explanations
+v0418,out,med,meta-agent infrastructure; capability tooling
+v0419,out,med,learning from demonstration and feedback

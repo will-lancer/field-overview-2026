@@ -1,0 +1,189 @@
+{
+ "total_level0": 2738,
+ "rejected_candidates": 2329,
+ "ids_without_metadata_dropped": [
+  "1902.0686",
+  "2103.1179"
+ ],
+ "unique_ids_raw_per_source": {
+  "alignmentforum_links": 3984,
+  "kirchner2022_level0": 714,
+  "stampyai_arxiv": 1743,
+  "lab": 718,
+  "shallow_review_any": 716
+ },
+ "raw_ids_per_source_detail": {
+  "alignmentforum_links": 3984,
+  "kirchner2022_level0": 714,
+  "stampyai_arxiv": 1743,
+  "lab_redwood": 190,
+  "lab_cais": 92,
+  "lab_miri": 4,
+  "shallow_review_2023": 107,
+  "lab_apollo": 126,
+  "lab_farai": 157,
+  "lab_arc": 28,
+  "lab_anthropic": 151,
+  "shallow_review_2025": 479,
+  "shallow_review_2024": 174,
+  "lab_metr": 87,
+  "lab_aisi": 107
+ },
+ "accepted_per_source_detail": {
+  "stampyai_arxiv": 1743,
+  "alignmentforum_links": 1787,
+  "kirchner2022_level0": 714,
+  "lab_redwood": 127,
+  "lab_anthropic": 71,
+  "lab_farai": 101,
+  "lab_cais": 56,
+  "shallow_review_2023": 107,
+  "lab_miri": 4,
+  "lab_apollo": 78,
+  "lab_arc": 10,
+  "shallow_review_2024": 174,
+  "shallow_review_2025": 479,
+  "lab_metr": 50,
+  "lab_aisi": 66
+ },
+ "accepted_via_jev_only": 311,
+ "accepted_by_curated_sources": 2427,
+ "per_year_submission": {
+  "1995": 2,
+  "1997": 1,
+  "1999": 1,
+  "2000": 3,
+  "2001": 1,
+  "2002": 2,
+  "2003": 3,
+  "2004": 1,
+  "2005": 2,
+  "2006": 2,
+  "2007": 1,
+  "2008": 1,
+  "2009": 4,
+  "2010": 7,
+  "2011": 8,
+  "2012": 18,
+  "2013": 35,
+  "2014": 21,
+  "2015": 31,
+  "2016": 74,
+  "2017": 90,
+  "2018": 315,
+  "2019": 286,
+  "2020": 276,
+  "2021": 306,
+  "2022": 264,
+  "2023": 165,
+  "2024": 269,
+  "2025": 469,
+  "2026": 80
+ },
+ "overlaps_raw_pairwise": {
+  "alignmentforum_links & kirchner2022_level0": 609,
+  "alignmentforum_links & lab": 521,
+  "alignmentforum_links & shallow_review_any": 716,
+  "alignmentforum_links & stampyai_arxiv": 851,
+  "kirchner2022_level0 & lab": 42,
+  "kirchner2022_level0 & shallow_review_any": 12,
+  "kirchner2022_level0 & stampyai_arxiv": 714,
+  "lab & shallow_review_any": 167,
+  "lab & stampyai_arxiv": 95,
+  "shallow_review_any & stampyai_arxiv": 32
+ },
+ "lab_crawl_status": {
+  "deepmind_safety_medium": {
+   "pages": 0,
+   "blocked": "HTTP 403 on https://deepmindsafetyresearch.medium.com/",
+   "errors": 0,
+   "requests": 1,
+   "ids": 0
+  },
+  "deepmind": {
+   "pages": 1,
+   "blocked": null,
+   "errors": 0,
+   "requests": 1,
+   "ids": 0
+  },
+  "arc": {
+   "pages": 28,
+   "blocked": null,
+   "errors": 0,
+   "requests": 28,
+   "ids": 28
+  },
+  "cais": {
+   "pages": 33,
+   "blocked": null,
+   "errors": 0,
+   "requests": 33,
+   "ids": 92
+  },
+  "miri": {
+   "pages": 5,
+   "blocked": null,
+   "errors": 0,
+   "requests": 5,
+   "ids": 4
+  },
+  "apollo": {
+   "pages": 45,
+   "blocked": null,
+   "errors": 0,
+   "requests": 45,
+   "ids": 126
+  },
+  "metr": {
+   "pages": 86,
+   "blocked": null,
+   "errors": 2,
+   "requests": 88,
+   "ids": 87
+  },
+  "aisi": {
+   "pages": 150,
+   "blocked": null,
+   "errors": 0,
+   "requests": 150,
+   "ids": 107
+  },
+  "farai": {
+   "pages": 132,
+   "blocked": null,
+   "errors": 0,
+   "requests": 132,
+   "ids": 157
+  },
+  "redwood": {
+   "pages": 150,
+   "blocked": null,
+   "errors": 0,
+   "requests": 150,
+   "ids": 190
+  },
+  "anthropic": {
+   "pages": 150,
+   "blocked": null,
+   "errors": 0,
+   "requests": 150,
+   "ids": 151
+  },
+  "openai": {
+   "pages": 150,
+   "blocked": null,
+   "errors": 0,
+   "requests": 150,
+   "ids": 0
+  }
+ },
+ "skipped_pages": {
+  "deepmind_safety_medium": "HTTP 403 on https://deepmindsafetyresearch.medium.com/"
+ },
+ "other_notes": {
+  "the_eye_eu": "expired TLS certificate; released jsonl not downloaded; Kirchner list taken from GitHub data/raw/ai-alignment-papers.csv (arXiv abs URLs; the repo's arxiv_papers.py builds level 0 from it)",
+  "shallow_review_2026": "no 2026 edition found on LW as of 2026-12-02",
+  "jev_unchecked_file": null
+ }
+}

@@ -1,0 +1,31 @@
+item,label,confidence,reason
+v0270,in,low,reward learning from human feedback rationality modelling
+v0271,out,high,real-world RL challenges
+v0272,out,high,multi-task gradient interference
+v0273,in,high,AI safety fellowship announcement
+v0274,in,low,textual backdoor attack
+v0275,out,med,LLM reasoning and planning limits
+v0276,in,high,White House report on AI safety and risk
+v0277,out,high,fake news span detection
+v0278,in,med,origin of values; agency philosophy for alignment
+v0279,out,low,career skills advice; AI safety one option
+v0280,in,high,AI collusion detection and steering
+v0281,out,high,robot policy generation interpretability
+v0282,in,low,backdoor defence in pretrained LMs
+v0283,out,high,PDE operator networks
+v0284,out,med,care robot dementia ethics; not catastrophic risk
+v0285,in,low,benchmark of intent alignment in LLMs
+v0286,out,high,attention weight redundancy
+v0287,in,med,AI R&D automation timelines forecasting
+v0288,out,high,philosophical musing
+v0289,in,high,Alignment Newsletter retrospective
+v0290,out,high,multimodal bias via preference optimization
+v0291,in,med,Zvi AI newsletter on alignment incident
+v0292,out,high,hallucination mitigation
+v0293,in,high,PIBBSS alignment symposium
+v0294,out,med,safe RL with demonstrations; generic
+v0295,in,high,model-written evals for sycophancy and risky behaviours
+v0296,out,high,recovering data from network parameters
+v0297,in,med,reward and value learning theory
+v0298,out,high,ASR inappropriate kids content
+v0299,out,high,CSET tech policy media roundup

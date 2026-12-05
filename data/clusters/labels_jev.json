@@ -1,0 +1,195 @@
+{
+ "_note": "Headline Jev-only corpus after the v3 genre filter (24,197 items), Jasper. k-means n_init 10 seed 0; HDBSCAN min_cluster_size 150 on a 10-D UMAP. Labels written by Claude (Opus) from data/clusters/digest_{k5,k9,hdbscan_mcs150}.md (c-TF-IDF keywords, top authors, central and outer titles).",
+ "hdbscan_key": "hdbscan_mcs150",
+ "5": {
+  "0": {
+   "label": "Empirical alignment science",
+   "summary": "LLM-era technical alignment: interpretability, RLHF and preference learning, and studies of model behaviour (sycophancy, emergent misalignment, CoT). Mostly arXiv plus the LW/AF interpretability community."
+  },
+  "1": {
+   "label": "AI risk & alignment discourse",
+   "summary": "Arguments about AGI risk, takeoff and futures, and framings of the alignment problem and research agendas. Mostly LessWrong."
+  },
+  "2": {
+   "label": "Jailbreaks & adversarial robustness",
+   "summary": "Attacks on and defences of LLM safety: jailbreaks, prompt injection, backdoors, multimodal and text-to-image safety. Almost all arXiv."
+  },
+  "3": {
+   "label": "Agent foundations & theory",
+   "summary": "Decision theory, embedded agency, utility functions, impact measures, value learning theory. LW/AF, median year 2021."
+  },
+  "4": {
+   "label": "Agent safety, control & governance",
+   "summary": "Safety of agentic systems (guardrails, AI control, safe RL), dangerous-capability evals, and frontier-AI governance and policy."
+  }
+ },
+ "9": {
+  "0": {
+   "label": "LLM behavior & alignment evals",
+   "summary": "Sycophancy, emergent misalignment, alignment faking, refusal, CoT faithfulness, model-written evals."
+  },
+  "1": {
+   "label": "Alignment problem & research agendas",
+   "summary": "Framings of the alignment problem and proposed agendas: deceptive alignment, mesa-optimisation, value learning, debate, amplification."
+  },
+  "2": {
+   "label": "Preference learning & RLHF",
+   "summary": "Reward modelling, RLHF, DPO and variants, pluralistic and noisy feedback. 96% arXiv."
+  },
+  "3": {
+   "label": "Agent safety & AI control",
+   "summary": "Guardrails and runtime monitors for tool-using agents, AI control protocols, safe RL, sabotage and sandbagging evals."
+  },
+  "4": {
+   "label": "AI risk arguments & futures",
+   "summary": "Why AGI could be catastrophic, takeoff, superintelligence, post-AGI futures; essays and podcasts."
+  },
+  "5": {
+   "label": "Jailbreaks & adversarial attacks",
+   "summary": "Jailbreaks, prompt injection, backdoors, fine-tuning attacks and defences, multimodal attacks. 95% arXiv."
+  },
+  "6": {
+   "label": "Mechanistic interpretability",
+   "summary": "Features, SAEs, circuits, steering; LW/AF and lab blogs as much as arXiv."
+  },
+  "7": {
+   "label": "Agent foundations & decision theory",
+   "summary": "Embedded agency, logical induction, decision theory, utility functions. The oldest area (median 2020)."
+  },
+  "8": {
+   "label": "Governance, policy & strategy",
+   "summary": "Frontier-AI governance and regulation, lab safety frameworks, international reports, field-level strategy (Stein-Perlman, Anderljung, Schuett, Krueger)."
+  }
+ },
+ "hdbscan": {
+  "0": {
+   "label": "Medical & clinical LLM safety"
+  },
+  "1": {
+   "label": "Text-to-image safety & concept erasure"
+  },
+  "2": {
+   "label": "Alignment faking & deceptive alignment"
+  },
+  "3": {
+   "label": "Honesty, sycophancy & hallucination"
+  },
+  "4": {
+   "label": "Emergent misalignment & personas"
+  },
+  "5": {
+   "label": "Chain-of-thought monitorability"
+  },
+  "6": {
+   "label": "Goodhart, impact & power-seeking"
+  },
+  "7": {
+   "label": "Evaluation awareness & scheming evals"
+  },
+  "8": {
+   "label": "Activation steering"
+  },
+  "9": {
+   "label": "Mechanistic interpretability (SAEs, circuits)"
+  },
+  "10": {
+   "label": "Human values & value-alignment theory"
+  },
+  "11": {
+   "label": "Reward hacking"
+  },
+  "12": {
+   "label": "RLHF & preference optimisation"
+  },
+  "13": {
+   "label": "Forum core: risk, strategy & agent foundations"
+  },
+  "14": {
+   "label": "Backdoors & data poisoning"
+  },
+  "15": {
+   "label": "Multimodal (VLM) safety"
+  },
+  "16": {
+   "label": "Safe RL & safety-critical control"
+  },
+  "17": {
+   "label": "Safety fine-tuning & refusal"
+  },
+  "18": {
+   "label": "Jailbreak attacks & defences"
+  },
+  "19": {
+   "label": "Prompt injection"
+  },
+  "20": {
+   "label": "Agent runtime security & guardrails"
+  }
+ },
+ "replication2022": {
+  "0": {
+   "kirchner_cluster": 2,
+   "name": "Alignment foundations",
+   "kirchner_n": 988
+  },
+  "1": {
+   "kirchner_cluster": 3,
+   "name": "Tool alignment",
+   "kirchner_n": 593
+  },
+  "2": {
+   "kirchner_cluster": 1,
+   "name": "Agent alignment",
+   "kirchner_n": 567
+  },
+  "3": {
+   "kirchner_cluster": 5,
+   "name": "Value alignment",
+   "kirchner_n": 670
+  },
+  "4": {
+   "kirchner_cluster": 4,
+   "name": "AI governance",
+   "kirchner_n": 383
+  }
+ },
+ "9_kirchner": {
+  "0": {
+   "label": "Mechanistic interpretability",
+   "match_share": 0.92
+  },
+  "1": {
+   "label": "LLM behavior & alignment evals",
+   "match_share": 0.89
+  },
+  "2": {
+   "label": "AI risk arguments & futures",
+   "match_share": 0.61
+  },
+  "3": {
+   "label": "Governance, policy & strategy",
+   "match_share": 0.83
+  },
+  "4": {
+   "label": "Agent safety & AI control",
+   "match_share": 0.84
+  },
+  "5": {
+   "label": "Preference learning & RLHF",
+   "match_share": 0.85
+  },
+  "6": {
+   "label": "Jailbreaks & adversarial attacks",
+   "match_share": 0.96
+  },
+  "7": {
+   "label": "RL, reward learning & agent alignment",
+   "match_share": 0.36,
+   "note": "Only in the Kirchner-style corpus: curated deep-RL / reward-learning papers (Abbeel, Levine, Dragan, Russell) that Jev mostly rejects."
+  },
+  "8": {
+   "label": "Agent foundations & decision theory",
+   "match_share": 0.92
+  }
+ }
+}

@@ -1,0 +1,31 @@
+item,label,confidence,reason
+v0570,out,high,instruction evolution for task performance
+v0571,out,high,generic adversarial examples survey
+v0572,out,low,moral progress podcast; no AI risk link
+v0573,out,high,performative prediction decision support
+v0574,in,high,METR evaluation of AI R&D acceleration
+v0575,out,high,adversarial attacks on medical imaging; generic
+v0576,in,low,AI news roundup with frontier model coverage
+v0577,out,med,biorisk as own field
+v0578,out,high,generation benchmark; not safety
+v0579,out,low,moral fable dataset; not alignment risk
+v0580,out,high,Parkinson gait prediction
+v0581,in,med,defining optimizer; agent foundations
+v0582,in,high,Goodhart taxonomy
+v0583,out,high,robust MDP optimization theory
+v0584,out,low,decision-theoretic ethics puzzle
+v0585,out,high,clinical LLM prompt sensitivity
+v0586,out,high,hadith verification extension
+v0587,in,med,phenomenological bridges agent foundations
+v0588,out,high,discrete integration
+v0589,out,low,selective generation; generic uncertainty
+v0590,out,low,no text; unclear
+v0591,out,low,agent society inspection tool
+v0592,out,low,chatbot conspiracy content audit; misinformation
+v0593,out,low,VLM judge manipulation; not safety framing
+v0594,out,high,tabular decision models
+v0595,out,high,generic adversarial examples
+v0596,out,high,text embeddings
+v0597,out,low,verifiable neural networks; generic verification
+v0598,out,med,hallucination detection benchmark
+v0599,out,low,brain uploading pessimism; neuroscience

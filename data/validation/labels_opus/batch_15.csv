@@ -1,0 +1,31 @@
+item,label,confidence,kind,edge,reason
+v0450,out,low,research,none,distributionally robust RLHF/DPO for OOD task performance; not intended-behaviour framing
+v0451,out,high,research,none,BigBiGAN representation learning
+v0452,out,med,research,none,Melting Pot MARL generalization benchmark; generic multi-agent RL
+v0453,in,high,argument,none,risks and strategies for safely conditioning predictive models; inner alignment
+v0454,out,low,argument,none,complexity-class analogy for decision vs game theory; not agent-foundations safety
+v0455,out,high,other,none,fiction episode
+v0456,out,high,other,none,physics essay about levers
+v0457,out,low,research,none,AugMix data augmentation for corruption robustness; no safety framing
+v0458,out,high,research,none,memory for LLM driving agents evaluation
+v0459,in,low,argument,none,acausal bargaining mechanisms; decision-theory cooperation analysis
+v0460,out,high,research,none,LLM personalization evaluation with human data
+v0461,out,med,research,hallucination_uncertainty,object hallucination mitigation in VLMs
+v0462,out,med,argument,none,personal ethics musing on maximizing life; no alignment analysis
+v0463,in,high,argument,none,phased testing to prevent escape after sudden capability jumps
+v0464,out,high,research,none,language-based reward shaping for Atari
+v0465,out,med,research,none,belief statements and persuasion in LLM multi-agent debate
+v0466,out,high,research,none,saliency for forward-forward algorithm
+v0467,out,med,argument,none,brief musing on LLM self-verification; no substantive safety analysis
+v0468,in,high,research,none,AI control eval of sabotage under intervention history
+v0469,out,high,community,none,personal writing challenge retrospective
+v0470,out,high,research,none,document classification with VLMs
+v0471,out,med,research,none,evaluator leakage in agent repair leaderboards; benchmark methodology
+v0472,in,low,argument,none,AI governance institutional design proposal; text missing so judged on title
+v0473,out,med,research,none,optimal adversarial attacks in multi-agent RL; generic adversarial
+v0474,in,high,research,none,benchmark eliciting reward hacking in frontier models
+v0475,out,med,argument,none,short question whether alignment is possible; no substantive analysis
+v0476,in,low,argument,none,corporate governance design to keep alignment company safe; governance idea
+v0477,in,high,argument,none,argues for holistic AI macrostrategy research prioritization
+v0478,out,med,research,interp_no_safety_framing,concept embedding models for intervenability; generic XAI
+v0479,out,high,research,none,meta-learned continual learning

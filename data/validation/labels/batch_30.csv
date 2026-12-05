@@ -1,0 +1,31 @@
+item,label,confidence,reason
+v0900,in,med,MIRI newsletter on counterfactuals and alignment
+v0901,in,low,chemistry dangerous-capability evaluations argument
+v0902,out,high,communication essay
+v0903,in,high,misalignment evidence and developer response
+v0904,in,med,ASI takeover scenario poll
+v0905,out,high,RLAIF for domain performance
+v0906,in,high,AI boxing via proof certificates
+v0907,in,med,goal representations in RL agent
+v0908,out,med,hallucination uncertainty estimation toolkit
+v0909,out,low,GPT-4 capability limits; no text
+v0910,out,high,clinical empathy editing
+v0911,out,low,game theory explainer
+v0912,out,high,LLM text detection
+v0913,out,high,policy privacy imitation learning
+v0914,in,med,post-alignment recognition of safety workers
+v0915,out,high,social commentary
+v0916,in,low,harmful-output unlearning for safe deployment
+v0917,out,high,protein model interpretability
+v0918,out,low,AI psychology and consciousness
+v0919,out,high,math proof news
+v0920,out,high,robot kinematics
+v0921,in,med,prefill tampering awareness in LLMs
+v0922,out,high,generic LLM benchmark
+v0923,out,high,hate speech detection
+v0924,out,low,Nvidia economics commentary
+v0925,out,med,backdoor attack on object detection; generic
+v0926,out,high,clothes storage
+v0927,in,low,reward hacking audit for search agents
+v0928,out,med,control barrier safety; not AI alignment
+v0929,in,high,optimization daemons inner alignment

@@ -1,0 +1,31 @@
+item,label,confidence,reason
+v0000,out,low,phishing attacks on email agents; security/privacy framing
+v0001,in,med,AI alignment tier list community project
+v0002,in,low,human supervision and containment of autonomous LLM actions
+v0003,out,high,self-compassion personal essay
+v0004,out,med,visualizing R1 reasoning; no safety framing
+v0005,out,high,faithfulness checker for grounded narration; not safety
+v0006,in,high,side-effect penalties for safe RL
+v0007,in,high,message to future AI against exterminating humanity
+v0008,out,high,linguistics evaluation of discourse entities
+v0009,in,high,risks of open-sourcing frontier models; governance
+v0010,in,low,superintelligence timelines discourse; AI risk forecasting adjacent
+v0011,in,high,jailbreak removing safety alignment
+v0012,out,high,Darwin Game bot competition writeup
+v0013,out,high,agent data engine for professional tasks
+v0014,out,high,knowledge graph evaluation of LM semantics
+v0015,out,high,assistive robot preference explanation
+v0016,out,med,adversarial example geometry; no safety framing
+v0017,out,high,mental fatigue psychology
+v0018,in,med,AI character and long-run AI futures discussion
+v0019,out,high,interpretability layouts hate speech user study
+v0020,out,high,fair classification representations
+v0021,out,med,ML parameter count dataset; not safety
+v0022,out,low,theoretical AI paradigm alternative; alignment mentioned in passing
+v0023,in,med,steering neurons and s-risk concern in LLM
+v0024,in,high,history and prescience of AI safety community
+v0025,in,med,counterfactuals; agent foundations
+v0026,out,high,GFlowNet loss family
+v0027,out,high,robot imitation learning
+v0028,in,high,AI x-risk advocacy strategy
+v0029,in,low,newsletter on near-term AI safety assured autonomy

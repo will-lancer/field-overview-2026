@@ -1,0 +1,47 @@
+[
+ [
+  "findings/h1_leaders.png",
+  "The most prolific researchers, all time and now",
+  "Items per researcher in the headline corpus (all authors of each item; aliases and forum handles merged, org bylines dropped). Bar colour is the area where the researcher has most items. The all-time list is a legacy of the forum era: Stuart Armstrong has most of his items before 2023. In 2025–26 the leaders are a mix of interpretability and control researchers (Nanda, Greenblatt, Roger) and academic ML-security groups."
+ ],
+ [
+  "findings/h2_largest_area.png",
+  "Which area is largest, year by year",
+  "Each cell: the area's rank (#) and share (%) of that year's counted headline items; shade = share; box = the largest area that year. Agent foundations is the largest area every year to 2021, as in Kirchner's 2022 map; agendas lead in 2022 and risk arguments in 2023; from 2024 jailbreaks & adversarial attacks lead, and in 2026 jailbreaks, agent safety & control and LLM behavior & evals are within two points of each other. 2026 runs to the 30 November cutoff (11 months)."
+ ],
+ [
+  "findings/h3_growth_yoy.png",
+  "Year-over-year growth, and the move to arXiv",
+  "Counted headline items. Left: items per year, arXiv vs forums, blogs and podcasts (AF, LessWrong, lab and org blogs, 80,000 Hours, Alignment Newsletter); ×-labels: the whole field's growth on the previous year. The field roughly doubled from 2021 to 2022 and again from 2025 to 2026 (with only 11 months of 2026). arXiv went from 12% of items in 2022 to 73% in 2026. Right: arXiv's share of each year's items. 2026 runs to the 30 November cutoff (11 months). Undated items (44) are not shown."
+ ],
+ [
+  "findings/h4_growth_multiple.png",
+  "How much each area grew since Kirchner's snapshot",
+  "Counted headline items in each k = 9 area at the end of the corpus (30 Nov 2026) divided by the items dated to 21 March 2022, the end of Kirchner's data (log scale; labels: items then → now). Jailbreaks and LLM evals barely existed in 2022; agent foundations, the largest area then, grew least. With the broader 2022 replication set as the base, the multiples are smaller (then_now.json growth_multiple) but the order is similar."
+ ],
+ [
+  "findings/h4b_growth_2025_2026.png",
+  "How much each area grew from 2025 to 2026",
+  "Counted headline items dated 2026 divided by items dated 2025, per k = 9 area (labels: 2025 → 2026); bottom bar: the whole field (×2.0). 2026 runs to the 30 November cutoff, so a full year would be about 9% higher."
+ ],
+ [
+  "findings/h5_topics_new_and_fading.png",
+  "Topics that appeared, and topics that faded",
+  "HDBSCAN topics (min cluster size 150, on the 10-D UMAP of the headline corpus; about half of all items are noise and not shown). Open circle: counted items dated 2022; filled: 2026 (to 30 Nov). Sorted by the ratio. Agent runtime security, prompt injection, safety fine-tuning & refusal, emergent misalignment, CoT monitorability, evaluation awareness and reward hacking had essentially no items in 2022; Goodhart/impact/power-seeking is the one topic that shrank. The forum core (risk, strategy, agent foundations) is a single large topic."
+ ],
+ [
+  "findings/h6_two_communities.png",
+  "Two communities with little overlap",
+  "Distinct authors (cleaned names) of counted headline items in each era, by whether they published on LessWrong/AF, on arXiv, or both in that era (blogs and podcasts left out). A forum write-up of an author's own arXiv paper counts as publishing on both. Work that appears on several venues (e.g. an arXiv paper and its lab-blog or forum post) counts once on each venue; Alignment Newsletter summaries do not count as copies."
+ ],
+ [
+  "findings/h7_forum_shift.png",
+  "The Alignment Forum faded; LessWrong carries the forum side",
+  "Headline items per year on the Alignment Forum (Alignment Forum posts are also on LessWrong and count for both), LessWrong, and lab/org blogs and podcasts. AF research posts peaked in 2023 (533) and in 2026 number 174, while LessWrong alignment posts grew from 1,110 in 2022 to 2,520. Work that appears on several venues (e.g. an arXiv paper and its lab-blog or forum post) counts once on each venue; Alignment Newsletter summaries do not count as copies. 2026 runs to the 30 November cutoff (11 months)."
+ ],
+ [
+  "findings/h8_continuity.png",
+  "How much of today's work comes from the 2022 community",
+  "Share of counted 2025–26 headline items that have at least one author (cleaned names) who also has an item dated up to 2022. Most AF posts still come from the 2022 community; most arXiv papers do not."
+ ]
+]

@@ -1,0 +1,31 @@
+item,label,confidence,reason
+v0600,out,high,unsupervised learning physics-inspired; not safety
+v0601,in,med,agent foundations; expected utility from Pareto-efficient decisions
+v0602,out,low,finance agent benchmark risk auditing; domain deployment safety
+v0603,out,med,quantifying human ethics; no AI risk link
+v0604,in,high,Anthropic interpretability circuits updates
+v0605,in,high,career guide for AI risk research
+v0606,in,med,hardware limits to prevent dangerous AGI
+v0607,in,med,AI obedience test idea; control/alignment discussion
+v0608,in,high,sandbagging model organisms
+v0609,out,high,AI-text detection; not safety
+v0610,out,high,generic adversarial robustness time series
+v0611,out,high,psychology rationality essay
+v0612,out,high,statistics of biodiversity index
+v0613,out,high,language model consistency; not safety
+v0614,out,high,computing education
+v0615,in,high,AI takeover scenarios list
+v0616,out,med,simulation/doom satire group intro; not alignment research
+v0617,out,high,compositional reasoning benchmark
+v0618,out,med,web agent training environments; not safety
+v0619,out,low,assurance of LLM cyber-physical systems; engineering safety
+v0620,out,med,memorization privacy; no alignment framing
+v0621,in,low,AI capability trends and forecasting METR horizons
+v0622,in,high,AI policy and strategy career guide
+v0623,out,med,LessWrong review meta post
+v0624,out,high,site funding comment
+v0625,in,low,instilling virtuous behavior in RL agents; value alignment
+v0626,out,high,drug user support LLM
+v0627,out,high,generic interpretability user study
+v0628,in,high,CoT monitorability and concealment
+v0629,in,low,safety evaluation of LLMs harmful content

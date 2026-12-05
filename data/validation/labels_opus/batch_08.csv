@@ -1,0 +1,31 @@
+item,label,confidence,kind,edge,reason
+v0240,out,low,research,safe_rl_control,fuzz testing of RL and driving models for crash states; software testing
+v0241,in,med,argument,none,toy asymptotic model of AI takeoff speed framed by AI risk
+v0242,out,high,research,none,optimal transport PCA; unrelated
+v0243,in,low,argument,none,summary of discussion on LLM capabilities misuse and release policy
+v0244,out,med,argument,none,dissolves Moravec paradox; no safety contribution
+v0245,in,med,research,none,survey of LLM safety and trustworthiness via verification and validation
+v0246,in,low,research,none,announces MIRI expository report on Lob theorem for agent foundations
+v0247,out,med,other,none,fiction excerpt about aligned AGI
+v0248,out,low,argument,none,AI-enabled disinformation threat to democracy; misuse not alignment
+v0249,out,low,research,safe_rl_control,safe RL crash reduction via demonstration filtering; robotics safety
+v0250,in,high,argument,none,interpretable world models and ontology identification for specifying goals
+v0251,out,high,news,none,forecasting newsletter roundup
+v0252,in,med,argument,none,governance proposal for frontier AI safety reporting
+v0253,in,med,argument,none,analogy arguing superintelligence is dangerous regardless of agency
+v0254,in,high,research,none,corrigibility safety layer for AGI utility function improvement
+v0255,out,high,news,none,news quote of PM meeting with lab CEOs
+v0256,in,low,argument,none,decision theory argument for bounded utility via mugging
+v0257,out,low,research,none,robust IRL under dynamics mismatch; generic RL robustness
+v0258,out,high,research,none,semantic similarity NLP method
+v0259,out,high,research,none,LLMs for loop invariant generation
+v0260,out,med,argument,none,short musing on politics of singleton preferences
+v0261,out,low,other,none,no text available; title only
+v0262,out,low,research,none,formal verification of driving perception network; not alignment
+v0263,out,low,research,security_infosec,enterprise trust risk security review of agentic systems
+v0264,out,high,research,security_infosec,rowhammer attack on LLM inference; hardware security
+v0265,out,high,argument,none,essay on solving death
+v0266,out,med,news,none,reading list of governance ideas for labs; no own argument
+v0267,out,med,research,none,ChatGPT influence on user moral judgments; AI ethics
+v0268,in,med,argument,none,case studies of restrained technologies with lessons for slowing AI
+v0269,out,high,research,none,theory of self-supervised learning

@@ -1,0 +1,31 @@
+item,label,confidence,kind,edge,reason
+v0420,out,high,research,none,cross-entropy vs verifier objective for math/code; task performance
+v0421,out,med,research,none,argumentation-based explainable medical decision support; no safety framing
+v0422,in,low,argument,none,Pascal's mugging as decision-theory problem; classic agent-foundations topic
+v0423,in,med,argument,none,ARC director post arguing alignment situation and case for mechanistic explanation agenda
+v0424,out,med,research,security_infosec,privacy-preserving agent against context hijacking; privacy focus
+v0425,in,low,research,interp_no_safety_framing,mech interp circuits for echo tasks in Qwen; no safety framing
+v0426,out,high,news,none,Alignment Newsletter issue; newsletter
+v0427,out,low,argument,none,general essay on big-world heuristics; AI risk at most tangential in excerpt
+v0428,in,low,research,interp_no_safety_framing,polytope lens interpretability notebook; small tool post
+v0429,in,high,argument,none,analysis of how pragmatic alignment advanced capabilities; field strategy argument
+v0430,out,high,other,none,80k podcast on pesticide suicide prevention
+v0431,out,high,research,none,active learning for prompt example selection
+v0432,in,low,research,safe_rl_control,optimal human monitoring of robot that may deviate from safe plan; oversight game
+v0433,out,med,research,hallucination_uncertainty,RAG faithfulness via FFN suppression; factuality not safety
+v0434,out,high,research,none,decision forest inference database benchmarking
+v0435,in,low,argument,none,essay on human alignment generation and multi-agent alignment for AI; weak substance
+v0436,out,high,research,none,speaker info leakage from acoustic models; privacy
+v0437,out,med,argument,security_infosec,agentic AI security discussion paper; infosec framing
+v0438,in,med,research,interp_no_safety_framing,training matching pursuit SAEs on Gemma; interpretability methods
+v0439,out,med,news,none,link post quoting Bengio interview
+v0440,out,med,argument,none,informal probe of ideological blind spots in LLMs; not alignment research
+v0441,in,high,argument,none,position paper on evidence standards in misalignment research
+v0442,out,med,research,none,model editing amplifies demographic bias; generic bias
+v0443,in,high,research,none,scaling circuit analysis interpretability to Chinchilla
+v0444,out,med,other,none,short superintelligence fiction
+v0445,out,high,research,none,unsupervised skill discovery in RL
+v0446,out,low,research,none,LLM code reviewers biased by model provenance; framed as discrimination
+v0447,in,med,research,none,condensation theory research directions; agent-foundations style abstraction theory
+v0448,out,high,research,none,brain alignment of video transformers; unrelated sense
+v0449,out,high,research,none,Norwegian QA datasets

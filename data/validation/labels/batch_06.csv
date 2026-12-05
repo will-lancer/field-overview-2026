@@ -1,0 +1,31 @@
+item,label,confidence,reason
+v0180,in,med,Sunak speech on AI safety risks and summit
+v0181,out,high,dental clinical LLM
+v0182,out,high,neural network verification competition
+v0183,out,high,fashion advice
+v0184,in,low,open RLHF alignment dataset; usability-focused
+v0185,in,low,algorithmic progress data for intelligence explosion
+v0186,out,med,safe RL cost penalty; generic safe RL
+v0187,in,low,reward function comparison for learned rewards
+v0188,out,high,adversarial training pipeline
+v0189,in,high,defining reward hacking
+v0190,out,high,text anonymization privacy
+v0191,out,high,social media manipulation detection
+v0192,out,high,economics of automation labour
+v0193,out,high,DNN safety-critical debugging
+v0194,out,low,glitch tokens in GPT; no safety framing
+v0195,out,high,MIP formulations for ReLU nets
+v0196,out,high,bit regularized networks
+v0197,out,high,life extension ethics
+v0198,out,high,scholarly QA interface
+v0199,out,high,reproductive technology summit
+v0200,in,low,theory of concepts; agent foundations adjacent
+v0201,out,high,mental health online communities
+v0202,out,high,finding lost phone
+v0203,in,high,invocation overhang and safety evals
+v0204,out,low,AI and jobs inequality podcast summary
+v0205,in,high,shutdown incentives and takeover formal model
+v0206,in,med,incomplete models; infra-Bayesian agent foundations
+v0207,in,high,neuroscience for value alignment
+v0208,out,high,image difference captioning
+v0209,in,low,SAE steering vectors for model behaviour

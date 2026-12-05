@@ -1,0 +1,31 @@
+item,label,confidence,reason
+v0030,out,med,physical safety text classification; not AI risk
+v0031,in,med,decision theory for embedded agents
+v0032,in,high,AI summit series governance
+v0033,out,high,African dialect NLP
+v0034,in,med,debate on whether to wait on AI risk
+v0035,out,med,research review system reform
+v0036,in,med,AI feedback loops and takeoff dynamics forecasting
+v0037,in,high,AI control protocol evaluation
+v0038,out,high,agent benchmark for shop running
+v0039,out,low,capability benchmark trend extrapolation; economic automation
+v0040,out,high,uncertainty estimation classifiers
+v0041,in,low,book review about AI risk and impacts
+v0042,in,low,faithfulness of reasoning chains under RL
+v0043,in,med,decision theory foundations for rational agents
+v0044,in,high,arguments about AI doom probability
+v0045,out,high,data selection entropy law
+v0046,in,high,AI governance burden of proof for model safety
+v0047,out,high,generic explainability feature attribution
+v0048,in,med,inferring human preferences; value learning
+v0049,out,high,abstract reasoning benchmark
+v0050,out,med,agent authorization security; infosec
+v0051,out,high,agent memory cryptography
+v0052,out,high,controllable research agent framework
+v0053,out,high,social psychology essay
+v0054,out,med,AI forecasting bot; not risk forecasting
+v0055,out,high,epistemics fallacy essay
+v0056,out,high,diffusion unlearning
+v0057,in,high,self-study advice for alignment research
+v0058,in,low,AI bio uplift risk podcast; dangerous capabilities
+v0059,in,high,using AI to make AI safe

@@ -1,0 +1,31 @@
+item,label,confidence,kind,edge,reason
+v0900,out,high,news,none,MIRI monthly newsletter
+v0901,in,med,argument,none,Argues dangerous-capability evals need distinct chemistry domain
+v0902,out,high,argument,none,Math canonical forms and communication
+v0903,in,high,argument,none,Whether catching scheming AI would lead to slowdown; strategy
+v0904,in,med,argument,none,Analysis of ASI takeover scenario intuitions via polls
+v0905,out,high,research,none,RLAIF for Traditional Chinese Medicine task performance
+v0906,in,high,research,none,AI confinement via Lean proof certificates
+v0907,in,high,research,none,Finding goal representations in RL agent for retargeting alignment
+v0908,out,med,research,hallucination_uncertainty,Uncertainty estimation toolkit for LLMs
+v0909,out,low,community,none,Question post with no text
+v0910,out,high,research,none,LLM empathy editing in healthcare
+v0911,out,high,argument,none,Explainer on Nash equilibria
+v0912,out,med,research,none,Detecting LLM-generated text
+v0913,out,med,research,none,Protecting RL policies from cloning; confidentiality
+v0914,out,high,community,none,Brief note on recognition for safety workers
+v0915,out,high,argument,none,Moral Mazes and corporate competition
+v0916,in,med,research,none,Unlearning harmful knowledge with refusal for safe deployment
+v0917,out,low,research,interp_no_safety_framing,Interpreting protein language model representations
+v0918,out,med,argument,none,AI psychology for consciousness and interaction ethics
+v0919,out,med,news,none,Zvi commentary roundup on AI proving Riemann hypothesis
+v0920,out,high,research,none,Robot body schema learning
+v0921,in,high,research,none,Prefill awareness as confound for alignment evals
+v0922,out,med,research,none,Capability benchmark suite for LLMs
+v0923,out,high,research,none,Multimodal hate speech detection
+v0924,out,low,argument,none,Shower-thought on Nvidia as governance actor; thin
+v0925,in,low,research,none,Backdoor attack on object detection; generic vision security
+v0926,out,high,other,none,Clothes storage
+v0927,in,med,research,none,Auditing reward hacking in search-agent rewards
+v0928,out,low,research,safe_rl_control,Control barrier functions for robot safety; classical control
+v0929,out,low,community,none,Question on evidence for optimization daemons

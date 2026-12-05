@@ -1,0 +1,689 @@
+{
+ "h1_leaders": {
+  "All time": [
+   [
+    "Stuart Armstrong",
+    480,
+    "9. Agent foundations & decision theory"
+   ],
+   [
+    "Neel Nanda",
+    131,
+    "3. Mechanistic interpretability"
+   ],
+   [
+    "Paul Christiano",
+    130,
+    "6. Alignment problem & research agendas"
+   ],
+   [
+    "Abram Demski",
+    128,
+    "9. Agent foundations & decision theory"
+   ],
+   [
+    "John Wentworth",
+    115,
+    "9. Agent foundations & decision theory"
+   ],
+   [
+    "Alexander Matt Turner",
+    112,
+    "9. Agent foundations & decision theory"
+   ],
+   [
+    "Evan Hubinger",
+    99,
+    "6. Alignment problem & research agendas"
+   ],
+   [
+    "Scott Garrabrant",
+    98,
+    "9. Agent foundations & decision theory"
+   ],
+   [
+    "Steven Byrnes",
+    94,
+    "6. Alignment problem & research agendas"
+   ],
+   [
+    "Buck Shlegeris",
+    91,
+    "5. Governance, policy & strategy"
+   ],
+   [
+    "David Scott Krueger",
+    88,
+    "5. Governance, policy & strategy"
+   ],
+   [
+    "Eliezer Yudkowsky",
+    82,
+    "4. AI risk arguments & futures"
+   ],
+   [
+    "Ryan Greenblatt",
+    82,
+    "5. Governance, policy & strategy"
+   ],
+   [
+    "Fabien Roger",
+    81,
+    "1. LLM behavior & alignment evals"
+   ],
+   [
+    "Richard Ngo",
+    76,
+    "6. Alignment problem & research agendas"
+   ]
+  ],
+  "Up to 2022": [
+   [
+    "Stuart Armstrong",
+    461,
+    "9. Agent foundations & decision theory"
+   ],
+   [
+    "Paul Christiano",
+    119,
+    "6. Alignment problem & research agendas"
+   ],
+   [
+    "Abram Demski",
+    103,
+    "9. Agent foundations & decision theory"
+   ],
+   [
+    "Scott Garrabrant",
+    98,
+    "9. Agent foundations & decision theory"
+   ],
+   [
+    "John Wentworth",
+    76,
+    "9. Agent foundations & decision theory"
+   ],
+   [
+    "Alexander Matt Turner",
+    73,
+    "9. Agent foundations & decision theory"
+   ],
+   [
+    "Eliezer Yudkowsky",
+    71,
+    "4. AI risk arguments & futures"
+   ],
+   [
+    "Evan Hubinger",
+    58,
+    "6. Alignment problem & research agendas"
+   ],
+   [
+    "Luke Muehlhauser",
+    57,
+    "4. AI risk arguments & futures"
+   ],
+   [
+    "Wei Dai",
+    55,
+    "9. Agent foundations & decision theory"
+   ],
+   [
+    "Jessica Taylor",
+    53,
+    "9. Agent foundations & decision theory"
+   ],
+   [
+    "Katja Grace",
+    50,
+    "4. AI risk arguments & futures"
+   ],
+   [
+    "Adam Shimi",
+    46,
+    "6. Alignment problem & research agendas"
+   ],
+   [
+    "Steven Byrnes",
+    45,
+    "6. Alignment problem & research agendas"
+   ],
+   [
+    "Rohin Shah",
+    44,
+    "6. Alignment problem & research agendas"
+   ]
+  ],
+  "2025–26": [
+   [
+    "Neel Nanda",
+    66,
+    "1. LLM behavior & alignment evals"
+   ],
+   [
+    "Jing Shao",
+    57,
+    "7. Jailbreaks & adversarial attacks"
+   ],
+   [
+    "David Africa",
+    55,
+    "1. LLM behavior & alignment evals"
+   ],
+   [
+    "Yang Liu",
+    53,
+    "7. Jailbreaks & adversarial attacks"
+   ],
+   [
+    "Ryan Greenblatt",
+    52,
+    "5. Governance, policy & strategy"
+   ],
+   [
+    "Dawn Song",
+    51,
+    "7. Jailbreaks & adversarial attacks"
+   ],
+   [
+    "Fabien Roger",
+    47,
+    "1. LLM behavior & alignment evals"
+   ],
+   [
+    "Xingjun Ma",
+    47,
+    "7. Jailbreaks & adversarial attacks"
+   ],
+   [
+    "Bo Li",
+    47,
+    "7. Jailbreaks & adversarial attacks"
+   ],
+   [
+    "Philip Torr",
+    44,
+    "7. Jailbreaks & adversarial attacks"
+   ],
+   [
+    "Yaodong Yang",
+    43,
+    "2. Preference learning & RLHF"
+   ],
+   [
+    "Jie Zhang",
+    43,
+    "7. Jailbreaks & adversarial attacks"
+   ],
+   [
+    "David Scott Krueger",
+    42,
+    "5. Governance, policy & strategy"
+   ],
+   [
+    "Chaowei Xiao",
+    40,
+    "7. Jailbreaks & adversarial attacks"
+   ],
+   [
+    "Dongrui Liu",
+    40,
+    "8. Agent safety & AI control"
+   ]
+  ]
+ },
+ "h2_share_by_year": {
+  "1. LLM behavior & alignment evals": {
+   "2016": 0.007,
+   "2017": 0.008,
+   "2018": 0.007,
+   "2019": 0.009,
+   "2020": 0.019,
+   "2021": 0.053,
+   "2022": 0.04,
+   "2023": 0.098,
+   "2024": 0.128,
+   "2025": 0.171,
+   "2026": 0.213
+  },
+  "2. Preference learning & RLHF": {
+   "2016": 0.0,
+   "2017": 0.016,
+   "2018": 0.012,
+   "2019": 0.026,
+   "2020": 0.023,
+   "2021": 0.019,
+   "2022": 0.018,
+   "2023": 0.032,
+   "2024": 0.144,
+   "2025": 0.117,
+   "2026": 0.076
+  },
+  "3. Mechanistic interpretability": {
+   "2016": 0.007,
+   "2017": 0.0,
+   "2018": 0.017,
+   "2019": 0.024,
+   "2020": 0.041,
+   "2021": 0.059,
+   "2022": 0.103,
+   "2023": 0.1,
+   "2024": 0.09,
+   "2025": 0.062,
+   "2026": 0.064
+  },
+  "4. AI risk arguments & futures": {
+   "2016": 0.178,
+   "2017": 0.198,
+   "2018": 0.169,
+   "2019": 0.131,
+   "2020": 0.167,
+   "2021": 0.167,
+   "2022": 0.226,
+   "2023": 0.221,
+   "2024": 0.083,
+   "2025": 0.089,
+   "2026": 0.049
+  },
+  "5. Governance, policy & strategy": {
+   "2016": 0.072,
+   "2017": 0.053,
+   "2018": 0.075,
+   "2019": 0.069,
+   "2020": 0.13,
+   "2021": 0.11,
+   "2022": 0.106,
+   "2023": 0.154,
+   "2024": 0.131,
+   "2025": 0.107,
+   "2026": 0.085
+  },
+  "6. Alignment problem & research agendas": {
+   "2016": 0.079,
+   "2017": 0.085,
+   "2018": 0.242,
+   "2019": 0.216,
+   "2020": 0.194,
+   "2021": 0.234,
+   "2022": 0.273,
+   "2023": 0.189,
+   "2024": 0.081,
+   "2025": 0.076,
+   "2026": 0.048
+  },
+  "7. Jailbreaks & adversarial attacks": {
+   "2016": 0.0,
+   "2017": 0.004,
+   "2018": 0.005,
+   "2019": 0.009,
+   "2020": 0.01,
+   "2021": 0.022,
+   "2022": 0.029,
+   "2023": 0.063,
+   "2024": 0.234,
+   "2025": 0.267,
+   "2026": 0.226
+  },
+  "8. Agent safety & AI control": {
+   "2016": 0.059,
+   "2017": 0.057,
+   "2018": 0.063,
+   "2019": 0.101,
+   "2020": 0.091,
+   "2021": 0.1,
+   "2022": 0.052,
+   "2023": 0.049,
+   "2024": 0.052,
+   "2025": 0.084,
+   "2026": 0.219
+  },
+  "9. Agent foundations & decision theory": {
+   "2016": 0.599,
+   "2017": 0.579,
+   "2018": 0.409,
+   "2019": 0.418,
+   "2020": 0.326,
+   "2021": 0.236,
+   "2022": 0.154,
+   "2023": 0.094,
+   "2024": 0.057,
+   "2025": 0.027,
+   "2026": 0.02
+  }
+ },
+ "h2_largest_by_year": {
+  "2016": "9. Agent foundations & decision theory",
+  "2017": "9. Agent foundations & decision theory",
+  "2018": "9. Agent foundations & decision theory",
+  "2019": "9. Agent foundations & decision theory",
+  "2020": "9. Agent foundations & decision theory",
+  "2021": "9. Agent foundations & decision theory",
+  "2022": "6. Alignment problem & research agendas",
+  "2023": "4. AI risk arguments & futures",
+  "2024": "7. Jailbreaks & adversarial attacks",
+  "2025": "7. Jailbreaks & adversarial attacks",
+  "2026": "7. Jailbreaks & adversarial attacks"
+ },
+ "h3": {
+  "per_year": {
+   "2016": {
+    "Forums, blogs & podcasts": 138,
+    "arXiv": 14
+   },
+   "2017": {
+    "Forums, blogs & podcasts": 227,
+    "arXiv": 20
+   },
+   "2018": {
+    "Forums, blogs & podcasts": 368,
+    "arXiv": 45
+   },
+   "2019": {
+    "Forums, blogs & podcasts": 409,
+    "arXiv": 58
+   },
+   "2020": {
+    "Forums, blogs & podcasts": 438,
+    "arXiv": 78
+   },
+   "2021": {
+    "Forums, blogs & podcasts": 508,
+    "arXiv": 120
+   },
+   "2022": {
+    "Forums, blogs & podcasts": 1136,
+    "arXiv": 161
+   },
+   "2023": {
+    "Forums, blogs & podcasts": 1690,
+    "arXiv": 451
+   },
+   "2024": {
+    "Forums, blogs & podcasts": 1144,
+    "arXiv": 1489
+   },
+   "2025": {
+    "Forums, blogs & podcasts": 1713,
+    "arXiv": 3047
+   },
+   "2026": {
+    "Forums, blogs & podcasts": 2647,
+    "arXiv": 6998
+   }
+  },
+  "yoy": {
+   "arXiv": {
+    "2017": 1.43,
+    "2018": 2.25,
+    "2019": 1.29,
+    "2020": 1.34,
+    "2021": 1.54,
+    "2022": 1.34,
+    "2023": 2.8,
+    "2024": 3.3,
+    "2025": 2.05,
+    "2026": 2.3
+   },
+   "Forums, blogs & podcasts": {
+    "2017": 1.64,
+    "2018": 1.62,
+    "2019": 1.11,
+    "2020": 1.07,
+    "2021": 1.16,
+    "2022": 2.24,
+    "2023": 1.49,
+    "2024": 0.68,
+    "2025": 1.5,
+    "2026": 1.55
+   }
+  },
+  "yoy_total": {
+   "2017": 1.62,
+   "2018": 1.67,
+   "2019": 1.13,
+   "2020": 1.1,
+   "2021": 1.22,
+   "2022": 2.07,
+   "2023": 1.65,
+   "2024": 1.23,
+   "2025": 1.81,
+   "2026": 2.03
+  },
+  "arxiv_share": {
+   "2016": 0.092,
+   "2017": 0.081,
+   "2018": 0.109,
+   "2019": 0.124,
+   "2020": 0.151,
+   "2021": 0.191,
+   "2022": 0.124,
+   "2023": 0.211,
+   "2024": 0.566,
+   "2025": 0.64,
+   "2026": 0.726
+  }
+ },
+ "h4b_2025_2026": {
+  "8. Agent safety & AI control": [
+   401,
+   2113,
+   5.27
+  ],
+  "1. LLM behavior & alignment evals": [
+   812,
+   2056,
+   2.53
+  ],
+  "3. Mechanistic interpretability": [
+   297,
+   616,
+   2.07
+  ],
+  "7. Jailbreaks & adversarial attacks": [
+   1270,
+   2176,
+   1.71
+  ],
+  "5. Governance, policy & strategy": [
+   509,
+   821,
+   1.61
+  ],
+  "9. Agent foundations & decision theory": [
+   128,
+   193,
+   1.51
+  ],
+  "2. Preference learning & RLHF": [
+   558,
+   731,
+   1.31
+  ],
+  "6. Alignment problem & research agendas": [
+   362,
+   467,
+   1.29
+  ],
+  "4. AI risk arguments & futures": [
+   423,
+   472,
+   1.12
+  ],
+  "All": [
+   4760,
+   9645,
+   2.03
+  ]
+ },
+ "h5_topic_2022_only_vs_2026": {
+  "Medical & clinical LLM safety": [
+   1,
+   128
+  ],
+  "Text-to-image safety & concept erasure": [
+   3,
+   90
+  ],
+  "Alignment faking & deceptive alignment": [
+   13,
+   59
+  ],
+  "Honesty, sycophancy & hallucination": [
+   12,
+   356
+  ],
+  "Emergent misalignment & personas": [
+   0,
+   158
+  ],
+  "Chain-of-thought monitorability": [
+   1,
+   145
+  ],
+  "Goodhart, impact & power-seeking": [
+   59,
+   14
+  ],
+  "Evaluation awareness & scheming evals": [
+   0,
+   106
+  ],
+  "Activation steering": [
+   2,
+   182
+  ],
+  "Mechanistic interpretability (SAEs, circuits)": [
+   85,
+   261
+  ],
+  "Human values & value-alignment theory": [
+   15,
+   46
+  ],
+  "Reward hacking": [
+   2,
+   146
+  ],
+  "RLHF & preference optimisation": [
+   25,
+   681
+  ],
+  "Forum core: risk, strategy & agent foundations": [
+   621,
+   1295
+  ],
+  "Backdoors & data poisoning": [
+   14,
+   123
+  ],
+  "Multimodal (VLM) safety": [
+   3,
+   258
+  ],
+  "Safe RL & safety-critical control": [
+   45,
+   199
+  ],
+  "Safety fine-tuning & refusal": [
+   0,
+   269
+  ],
+  "Jailbreak attacks & defences": [
+   0,
+   237
+  ],
+  "Prompt injection": [
+   1,
+   220
+  ],
+  "Agent runtime security & guardrails": [
+   1,
+   512
+  ]
+ },
+ "h6_overlap": {
+  "Up to 2022": {
+   "forum_only": 828,
+   "both": 71,
+   "arxiv_only": 1406
+  },
+  "2023–24": {
+   "forum_only": 1043,
+   "both": 208,
+   "arxiv_only": 7022
+  },
+  "2025–26": {
+   "forum_only": 1769,
+   "both": 570,
+   "arxiv_only": 28756
+  }
+ },
+ "h7_forums_per_year": {
+  "Alignment Forum": {
+   "2016": 97,
+   "2017": 140,
+   "2018": 160,
+   "2019": 254,
+   "2020": 260,
+   "2021": 311,
+   "2022": 478,
+   "2023": 533,
+   "2024": 323,
+   "2025": 419,
+   "2026": 174
+  },
+  "LessWrong": {
+   "2016": 143,
+   "2017": 240,
+   "2018": 305,
+   "2019": 343,
+   "2020": 353,
+   "2021": 446,
+   "2022": 1110,
+   "2023": 1651,
+   "2024": 1093,
+   "2025": 1630,
+   "2026": 2520
+  },
+  "Blogs & podcasts": {
+   "2016": 12,
+   "2017": 18,
+   "2018": 22,
+   "2019": 15,
+   "2020": 20,
+   "2021": 36,
+   "2022": 64,
+   "2023": 133,
+   "2024": 181,
+   "2025": 370,
+   "2026": 425
+  }
+ },
+ "h8_items_with_early_author_2025_26": {
+  "All": [
+   3185,
+   14405,
+   0.221
+  ],
+  "Alignment Forum": [
+   362,
+   508,
+   0.713
+  ],
+  "LessWrong": [
+   933,
+   3362,
+   0.278
+  ],
+  "Blogs & podcasts": [
+   52,
+   490,
+   0.106
+  ],
+  "arXiv": [
+   1838,
+   10045,
+   0.183
+  ]
+ }
+}

@@ -1,0 +1,31 @@
+item,label,confidence,reason
+v0240,out,high,fuzz testing of RL models; software testing
+v0241,in,med,takeoff speed toy model for AI risk
+v0242,out,high,Wasserstein PCA
+v0243,out,low,GPT-3 workshop capabilities and societal impact; broad
+v0244,out,high,Moravec paradox essay
+v0245,in,low,LLM safety and trustworthiness survey
+v0246,in,high,Loeb theorem for MIRI agent foundations
+v0247,in,low,fiction about aligned AGI values
+v0248,out,low,AI disinformation operations; misuse not alignment
+v0249,out,med,safe RL exploration method; generic
+v0250,in,high,goal specification and world models argument
+v0251,out,med,forecasting newsletter; mostly general forecasting
+v0252,in,high,frontier AI developer safety reporting governance
+v0253,in,high,AI x-risk analogy for outreach
+v0254,in,high,AGI safety layer utility function
+v0255,in,med,PM meeting with AI labs on existential risk
+v0256,out,low,decision theory paradox; no AI link
+v0257,out,high,IRL under dynamics mismatch
+v0258,out,high,semantic similarity
+v0259,out,high,loop invariants with LLMs
+v0260,in,low,AI singleton values analogy essay
+v0261,out,low,empty text; title only
+v0262,out,high,perception network verification
+v0263,out,low,agentic AI trust and security management review
+v0264,out,high,rowhammer hardware attack
+v0265,out,high,immortalism essay
+v0266,in,high,x-risk reading list for AI labs
+v0267,out,med,ChatGPT moral advice influence on users
+v0268,in,med,restraint of technologies relevant to AI coordination
+v0269,out,high,self-supervised learning theory

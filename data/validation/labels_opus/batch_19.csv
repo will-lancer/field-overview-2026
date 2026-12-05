@@ -1,0 +1,31 @@
+item,label,confidence,kind,edge,reason
+v0570,out,high,research,none,small models for instruction evolution; data generation for performance
+v0571,out,med,research,none,adversarial examples survey; generic adversarial ML
+v0572,out,med,other,none,80k podcast on EA and moral philosophy
+v0573,out,high,research,none,performative effects of decision support systems
+v0574,in,high,research,none,METR assessment of AI R&D acceleration risk at frontier lab
+v0575,out,med,research,none,adversarial attacks on medical classifiers; generic adversarial ML
+v0576,out,high,news,none,Zvi weekly AI roundup
+v0577,out,high,other,none,80k problem profile on pandemics; bio risk as field
+v0578,out,high,research,none,judge-free n-gram benchmark for open generation
+v0579,out,med,research,none,synthetic moral fables dataset; value alignment only mentioned
+v0580,out,high,research,none,RL for Parkinson's gait freezing prediction
+v0581,in,med,argument,none,proposes definition of optimizer; agent foundations deconfusion
+v0582,in,med,research,none,Goodhart taxonomy paper; text missing so judged on title
+v0583,out,med,research,none,robust MDPs via no-regret dynamics; no safety framing
+v0584,out,low,argument,none,Lifespan Dilemma on unbounded utility; ethics not AI-specific
+v0585,out,high,research,none,clinical LLM prompt phrasing sensitivity
+v0586,out,high,research,none,hadith verification browser plugin
+v0587,in,low,research,none,phenomenological bridges is MIRI naturalized-induction topic; text missing
+v0588,out,med,research,none,discrete integration via model counting; NN verification benchmarks only
+v0589,out,med,research,hallucination_uncertainty,self-evaluation for selective generation; calibration
+v0590,out,low,other,none,no text; title ambiguous
+v0591,out,med,research,none,operator UI for generative agent societies
+v0592,out,med,research,none,audit of chatbot guardrails on conspiracy theories; misinformation
+v0593,out,low,research,none,injected log text sways VLM progress judges; evaluator robustness
+v0594,out,high,research,none,typed decision models on tabular data
+v0595,out,high,research,none,adversarial examples survey
+v0596,out,high,research,none,general text embeddings
+v0597,out,low,research,none,verifiably robust training; no explicit safety framing
+v0598,out,med,research,hallucination_uncertainty,hallucination detection benchmark for RAG
+v0599,in,low,argument,none,pessimism on uploading without reverse engineering; framed for AI x-risk strategy

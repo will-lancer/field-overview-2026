@@ -1,0 +1,31 @@
+item,label,confidence,kind,edge,reason
+v0510,out,high,community,none,Timaeus hiring announcement
+v0511,out,low,argument,none,speculative essay on decentralized time structures; safety link only gestural
+v0512,out,high,research,none,explainable VLA robot foundation model; capabilities
+v0513,out,high,research,none,PII extraction in federated LLM fine-tuning; privacy
+v0514,out,high,news,none,news repost of CHAI launch
+v0515,out,high,community,none,80k career resources reading list
+v0516,in,low,research,none,survey tracking public awareness of AI x-risk with policy implications
+v0517,out,med,community,none,request for reading on AI content moderation
+v0518,in,med,research,none,BASALT competition on learning hard-to-specify tasks from human feedback
+v0519,out,med,argument,none,history of AI hype cycles; no safety analysis
+v0520,out,high,news,none,Zvi weekly AI roundup
+v0521,out,low,research,none,personalization bias in safety-utility tradeoff; fairness framing
+v0522,in,low,argument,none,rough intuitions toward agent foundations theory
+v0523,out,high,other,none,poem with ChatGPT responses
+v0524,out,med,news,none,linkpost on AI consciousness; model welfare adjacent
+v0525,out,high,research,none,SVM processing chain optimization
+v0526,in,med,research,none,preference inference for biased inconsistent agents; value learning
+v0527,out,low,community,none,grantmaking process for corrigibility fund; some field commentary
+v0528,in,med,argument,none,backchaining from alignment Manhattan project scenario to research needs
+v0529,out,high,research,none,early stopping robustness to label noise theory
+v0530,out,med,community,none,FAR AI organizational update
+v0531,out,high,research,none,quantum ML with pretrained networks
+v0532,in,low,argument,none,educational chapter explaining orthogonality Goodhart instrumental convergence
+v0533,out,high,community,none,post-mortem of AI safety course project
+v0534,out,med,research,none,reliability growth models for AV disengagements; not AI alignment
+v0535,out,med,research,none,LLM judge disagreement fingerprints; evaluation methodology
+v0536,in,med,research,none,persistent SAEs with prompt-injection monitoring application
+v0537,out,med,news,none,linkpost on GPT-2 staged release update
+v0538,in,low,argument,none,response defending AI x-risk arguments against transhumanist critique
+v0539,in,med,research,none,forecasting with incomplete models; infra-Bayesian agent foundations

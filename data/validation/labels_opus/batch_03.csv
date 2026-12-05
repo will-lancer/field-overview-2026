@@ -1,0 +1,31 @@
+item,label,confidence,kind,edge,reason
+v0090,in,high,research,none,training against CoT monitors yields obfuscated reasoning generalizing to unseen tasks
+v0091,in,low,research,none,IRL reward identification method; value alignment cited as motivation
+v0092,out,high,research,interp_no_safety_framing,aggregated class activation map visualization; generic XAI
+v0093,out,med,research,none,statistical gating of agent self-improvement for performance reliability
+v0094,out,med,research,none,data poisoning attack on offline MARL; generic adversarial ML
+v0095,in,low,argument,none,forecasting outcomes of US government vs frontier lab standoff; AI policy precedent
+v0096,out,high,research,none,test selection for deep learning models
+v0097,out,med,community,none,sequence rerun pointer post with short summary
+v0098,out,med,research,hallucination_uncertainty,factual consistency feedback for clinical summarization
+v0099,out,med,research,none,recommender systems measuring value vs engagement
+v0100,out,med,research,none,gender bias mitigation via feature steering; fairness
+v0101,in,low,argument,none,toy model of deliberation time before risky AI development
+v0102,out,high,other,none,poem and simulation theology
+v0103,out,med,research,none,adversarial vs corruption robustness; no safety framing
+v0104,in,low,research,none,taxonomy of ML safety techniques for safety-critical deployment
+v0105,in,high,research,none,identifying safety-critical experts in MoE LLMs; refusal behaviour
+v0106,in,med,argument,none,convergent evolution as evidence for selection pressures relevant to alignment
+v0107,out,low,research,none,humans vs LMs at next-token prediction; capability measurement
+v0108,out,med,research,none,LLM multi-agent perimeter defense simulation
+v0109,out,high,research,none,prediction consistency under fine-tuning multiplicity
+v0110,out,low,research,none,autonomous vehicle corner case generation; traditional safety testing
+v0111,in,med,argument,none,resolving disagreements on evidential correlations for acausal trade
+v0112,out,med,research,hallucination_uncertainty,hallucination detection calibration for production
+v0113,out,high,news,none,Zvi AI newsletter roundup
+v0114,out,med,community,none,personal motivation for working on AI safety
+v0115,out,med,argument,none,how people aggregate arguments; rationality with passing AI risk link
+v0116,out,low,research,interp_no_safety_framing,probing agent failure attribution; reliability not safety framed
+v0117,out,high,research,none,cross-cultural offensiveness annotation dataset
+v0118,in,low,argument,security_infosec,analysis of frontier model dangerous cyber capabilities from system card
+v0119,in,med,research,none,inframeasure theory and domain theory; agent foundations

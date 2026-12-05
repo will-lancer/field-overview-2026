@@ -1,0 +1,31 @@
+item,label,confidence,reason
+v0090,in,high,CoT obfuscation from training against monitors
+v0091,out,low,IRL algorithm; value alignment only motivation
+v0092,out,high,explainability visualization
+v0093,out,low,self-improvement update gating; reliability not safety
+v0094,out,med,data poisoning of MARL; adversarial ML
+v0095,in,med,forecasting US government action on frontier AI regulation
+v0096,out,high,DL test selection
+v0097,in,med,hard takeoff AI self-improvement discussion
+v0098,out,med,hallucination feedback in clinical summarization
+v0099,out,low,recommender engagement vs value measurement
+v0100,out,med,bias mitigation via feature steering
+v0101,in,med,existential risk decision under AGI development
+v0102,out,high,simulation theory poem
+v0103,out,med,adversarial robustness vs noise; no safety framing
+v0104,out,low,ML safety taxonomy for dependability; engineering safety
+v0105,in,med,safety alignment vulnerabilities in MoE LLMs
+v0106,in,high,convergent evolution lessons for alignment
+v0107,out,low,LM versus human next-token prediction capability
+v0108,out,high,LLM team perimeter defense simulation
+v0109,out,high,fine-tuning multiplicity tabular
+v0110,out,high,autonomous vehicle corner cases
+v0111,in,med,evidential correlations acausal trade decision theory
+v0112,out,med,hallucination detection
+v0113,in,med,Zvi AI newsletter covering alignment and policy
+v0114,in,high,motivation for AI safety work
+v0115,out,high,argument evaluation heuristics
+v0116,out,high,agent failure attribution
+v0117,out,high,offensiveness annotation dataset
+v0118,in,high,dangerous cyber capabilities of frontier model
+v0119,in,med,inframeasure theory for alignment

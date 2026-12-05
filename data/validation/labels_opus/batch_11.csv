@@ -1,0 +1,31 @@
+item,label,confidence,kind,edge,reason
+v0330,out,med,community,none,advocacy anecdote urging constituents to meet policymakers
+v0331,in,high,research,none,OSINT detection of real-world AI scheming incidents
+v0332,out,med,community,none,80k updates on career rankings and research pages
+v0333,out,high,other,none,workshop proceedings front matter on logic programming
+v0334,out,med,research,none,emotions in LLM negotiation outcomes
+v0335,out,low,research,security_infosec,provable robustness of RAG to corpus poisoning; generic adversarial robustness
+v0336,in,high,argument,none,international institutional models for advanced AI governance
+v0337,in,high,argument,none,governance roles across takeoff speed and alignment difficulty
+v0338,in,med,argument,none,podcast on interpretability research and AI safety
+v0339,out,med,argument,none,cognitive science of dual-process reasoning
+v0340,out,low,argument,none,epistemics concept of resolvable uncertainty; AI example only illustrative
+v0341,out,low,research,security_infosec,federated learning backdoor defense; generic adversarial ML
+v0342,in,low,argument,none,metric optimization causing gaming and manipulation in AI; Goodhart
+v0343,out,med,research,interp_no_safety_framing,human-readable memory for RL agents; performance and debugging
+v0344,in,low,argument,none,child-rearing analogy proposal for alignment strategy
+v0345,out,med,other,none,Bostrom excerpt on cosmic endowment size
+v0346,out,med,research,interp_no_safety_framing,explanations and circuit discovery for image classifiers
+v0347,out,low,argument,none,muddled essay on infohazards and openness
+v0348,in,low,argument,security_infosec,analysis of lab compliance with RSP weight-security commitments
+v0349,in,high,argument,none,agent foundations critique of reductive utility functions
+v0350,out,high,research,none,karma anchoring experiment
+v0351,out,med,research,interp_no_safety_framing,LLM explanations of RL policies for process control
+v0352,out,med,research,none,conformal post-processing for monotonicity properties; unrelated alignment sense
+v0353,out,high,research,none,privacy inference attacks on face recognition
+v0354,out,low,other,none,no text available; title only
+v0355,out,high,other,none,symposium proceedings listing
+v0356,in,low,argument,none,observability problem in alignment with proposed solution via child analogy
+v0357,in,med,research,none,AIXI optimality depends on universal prior; agent foundations
+v0358,in,low,argument,none,proposes revealed preference studies of RL policies for safety
+v0359,out,high,community,none,course impact evaluation on career outcomes

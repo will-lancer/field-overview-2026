@@ -1,0 +1,619 @@
+\begin{thebibliography}{93}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Amodei et~al.(2016)Amodei, Olah, Steinhardt, Christiano, Schulman, and
+  Man{\'e}]{Amodei:2016}
+Dario Amodei, Chris Olah, Jacob Steinhardt, Paul Christiano, John Schulman, and
+  Dan Man{\'e}.
+\newblock Concrete problems in {AI} safety.
+\newblock \emph{arXiv preprint arXiv:1606.06565}, 2016.
+
+\bibitem[Anderljung et~al.(2023)Anderljung, Barnhart, Korinek, Leung, O'Keefe,
+  Whittlestone, et~al.]{Anderljung:2023}
+Markus Anderljung, Joslyn Barnhart, Anton Korinek, Jade Leung, Cullen O'Keefe,
+  Jess Whittlestone, et~al.
+\newblock Frontier {AI} regulation: Managing emerging risks to public safety.
+\newblock \emph{arXiv preprint arXiv:2307.03718}, 2023.
+
+\bibitem[{Anthropic}(2023)]{Anthropic:2023}
+{Anthropic}.
+\newblock Anthropic's responsible scaling policy.
+\newblock
+  \url{https://www.anthropic.com/news/anthropics-responsible-scaling-policy},
+  2023.
+
+\bibitem[Arditi et~al.(2024)Arditi, Obeso, Syed, Paleka, Panickssery, Gurnee,
+  and Nanda]{Arditi:2024}
+Andy Arditi, Oscar Obeso, Aaquib Syed, Daniel Paleka, Nina Panickssery, Wes
+  Gurnee, and Neel Nanda.
+\newblock Refusal in language models is mediated by a single direction.
+\newblock \emph{Advances in Neural Information Processing Systems}, 37, 2024.
+
+\bibitem[Askell et~al.(2021)Askell, Bai, Chen, Drain, Ganguli, Henighan, Jones,
+  Joseph, Mann, DasSarma, et~al.]{Askell:2021}
+Amanda Askell, Yuntao Bai, Anna Chen, Dawn Drain, Deep Ganguli, Tom Henighan,
+  Andy Jones, Nicholas Joseph, Ben Mann, Nova DasSarma, et~al.
+\newblock A general language assistant as a laboratory for alignment.
+\newblock \emph{arXiv preprint arXiv:2112.00861}, 2021.
+
+\bibitem[Bai et~al.(2022{\natexlab{a}})Bai, Jones, Ndousse, Askell, Chen,
+  DasSarma, Drain, Fort, Ganguli, Henighan, et~al.]{Bai:2022}
+Yuntao Bai, Andy Jones, Kamal Ndousse, Amanda Askell, Anna Chen, Nova DasSarma,
+  Dawn Drain, Stanislav Fort, Deep Ganguli, Tom Henighan, et~al.
+\newblock Training a helpful and harmless assistant with reinforcement learning
+  from human feedback.
+\newblock \emph{arXiv preprint arXiv:2204.05862}, 2022{\natexlab{a}}.
+
+\bibitem[Bai et~al.(2022{\natexlab{b}})Bai, Kadavath, Kundu, Askell, Kernion,
+  Jones, et~al.]{Bai:2022b}
+Yuntao Bai, Saurav Kadavath, Sandipan Kundu, Amanda Askell, Jackson Kernion,
+  Andy Jones, et~al.
+\newblock Constitutional {AI}: Harmlessness from {AI} feedback.
+\newblock \emph{arXiv preprint arXiv:2212.08073}, 2022{\natexlab{b}}.
+
+\bibitem[Baker et~al.(2025)Baker, Huizinga, Gao, Dou, Guan, Madry, Zaremba,
+  et~al.]{Baker:2025}
+Bowen Baker, Joost Huizinga, Leo Gao, Zehao Dou, Melody~Y. Guan, Aleksander
+  Madry, Wojciech Zaremba, et~al.
+\newblock Monitoring reasoning models for misbehavior and the risks of
+  promoting obfuscation.
+\newblock \emph{arXiv preprint arXiv:2503.11926}, 2025.
+
+\bibitem[Barnett \& Scher(2025)Barnett and Scher]{Barnett:2025}
+Peter Barnett and Aaron Scher.
+\newblock {AI} governance to avoid extinction: The strategic landscape and
+  actionable research questions.
+\newblock \emph{arXiv preprint arXiv:2505.04592}, 2025.
+
+\bibitem[Bengio et~al.(2024)Bengio, Hinton, Yao, Song, Abbeel, Darrell,
+  et~al.]{Bengio:2024}
+Yoshua Bengio, Geoffrey Hinton, Andrew Yao, Dawn Song, Pieter Abbeel, Trevor
+  Darrell, et~al.
+\newblock Managing extreme {AI} risks amid rapid progress.
+\newblock \emph{Science}, 384\penalty0 (6698):\penalty0 842--845, 2024.
+
+\bibitem[Bengio et~al.(2025)Bengio, Mindermann, Privitera, et~al.]{Bengio:2025}
+Yoshua Bengio, S{\"o}ren Mindermann, Daniel Privitera, et~al.
+\newblock International {AI} safety report.
+\newblock \emph{arXiv preprint arXiv:2501.17805}, 2025.
+
+\bibitem[Benton et~al.(2024)Benton, Wagner, Christiansen, Anil, Perez,
+  Srivastav, et~al.]{Benton:2024}
+Joe Benton, Misha Wagner, Eric Christiansen, Cem Anil, Ethan Perez, Jai
+  Srivastav, et~al.
+\newblock Sabotage evaluations for frontier models.
+\newblock \emph{arXiv preprint arXiv:2410.21514}, 2024.
+
+\bibitem[Betley et~al.(2025)Betley, Tan, Warncke, Sztyber-Betley, Bao, Soto,
+  et~al.]{Betley:2025}
+Jan Betley, Daniel Tan, Niels Warncke, Anna Sztyber-Betley, Xuchan Bao,
+  Mart{\'i}n Soto, et~al.
+\newblock Emergent misalignment: Narrow finetuning can produce broadly
+  misaligned {LLMs}.
+\newblock \emph{arXiv preprint arXiv:2502.17424}, 2025.
+
+\bibitem[Bostrom(2012)]{Bostrom:2012}
+Nick Bostrom.
+\newblock The superintelligent will: Motivation and instrumental rationality in
+  advanced artificial agents.
+\newblock \emph{Minds and Machines}, 22\penalty0 (2):\penalty0 71--85, 2012.
+
+\bibitem[Bostrom(2014)]{Bostrom:2014}
+Nick Bostrom.
+\newblock \emph{Superintelligence: Paths, Dangers, Strategies}.
+\newblock Oxford University Press, 2014.
+
+\bibitem[Bricken et~al.(2023)Bricken, Templeton, Batson, Chen, Jermyn, Conerly,
+  et~al.]{Bricken:2023}
+Trenton Bricken, Adly Templeton, Joshua Batson, Brian Chen, Adam Jermyn, Tom
+  Conerly, et~al.
+\newblock Towards monosemanticity: Decomposing language models with dictionary
+  learning.
+\newblock Transformer Circuits Thread,
+  \url{https://transformer-circuits.pub/2023/monosemantic-features}, 2023.
+
+\bibitem[Carlsmith(2022)]{Carlsmith:2022}
+Joseph Carlsmith.
+\newblock Is power-seeking {AI} an existential risk?
+\newblock \emph{arXiv preprint arXiv:2206.13353}, 2022.
+
+\bibitem[{Center for AI Safety}(2023)]{CAIS:2023}
+{Center for AI Safety}.
+\newblock Statement on {AI} risk.
+\newblock \url{https://www.safe.ai/statement-on-ai-risk}, 2023.
+
+\bibitem[Christiano(2018{\natexlab{a}})]{Christiano:2018}
+Paul Christiano.
+\newblock Clarifying ``{AI} alignment''.
+\newblock \url{https://ai-alignment.com/clarifying-ai-alignment-cec47cd69dd6},
+  2018{\natexlab{a}}.
+
+\bibitem[Christiano(2018{\natexlab{b}})]{Christiano:2018takeoff}
+Paul Christiano.
+\newblock Takeoff speeds.
+\newblock The sideways view,
+  \url{https://sideways-view.com/2018/02/24/takeoff-speeds/},
+  2018{\natexlab{b}}.
+
+\bibitem[Christiano et~al.(2017)Christiano, Leike, Brown, Martic, Legg, and
+  Amodei]{Christiano:2017}
+Paul Christiano, Jan Leike, Tom~B. Brown, Miljan Martic, Shane Legg, and Dario
+  Amodei.
+\newblock Deep reinforcement learning from human preferences.
+\newblock \emph{Advances in Neural Information Processing Systems}, 30, 2017.
+
+\bibitem[Christiano et~al.(2018)Christiano, Shlegeris, and
+  Amodei]{Christiano:2018b}
+Paul Christiano, Buck Shlegeris, and Dario Amodei.
+\newblock Supervising strong learners by amplifying weak experts.
+\newblock \emph{arXiv preprint arXiv:1810.08575}, 2018.
+
+\bibitem[Cohan et~al.(2020)Cohan, Feldman, Beltagy, Downey, and
+  Weld]{Cohan:2020}
+Arman Cohan, Sergey Feldman, Iz~Beltagy, Doug Downey, and Daniel~S. Weld.
+\newblock {SPECTER}: Document-level representation learning using
+  citation-informed transformers.
+\newblock In \emph{Proceedings of the 58th Annual Meeting of the Association
+  for Computational Linguistics}, 2020.
+
+\bibitem[Cunningham et~al.(2023)Cunningham, Ewart, Riggs, Huben, and
+  Sharkey]{Cunningham:2023}
+Hoagy Cunningham, Aidan Ewart, Logan Riggs, Robert Huben, and Lee Sharkey.
+\newblock Sparse autoencoders find highly interpretable features in language
+  models.
+\newblock \emph{arXiv preprint arXiv:2309.08600}, 2023.
+
+\bibitem[Curry et~al.(2019)Curry, Mullins, and Whitehouse]{Curry:2019}
+Oliver~Scott Curry, Daniel~Austin Mullins, and Harvey Whitehouse.
+\newblock Is it good to cooperate? {T}esting the theory of
+  morality-as-cooperation in 60 societies.
+\newblock \emph{Current Anthropology}, 60\penalty0 (1):\penalty0 47--69, 2019.
+
+\bibitem[Dafoe(2018)]{Dafoe:2018}
+Allan Dafoe.
+\newblock {AI} governance: A research agenda.
+\newblock Technical report, Future of Humanity Institute, University of Oxford,
+  2018.
+
+\bibitem[de~Solla~Price(1963)]{Price:1963}
+Derek~J. de~Solla~Price.
+\newblock \emph{Little Science, Big Science}.
+\newblock Columbia University Press, New York, 1963.
+
+\bibitem[Demski \& Garrabrant(2019)Demski and Garrabrant]{Demski:2019}
+Abram Demski and Scott Garrabrant.
+\newblock Embedded agency.
+\newblock \emph{arXiv preprint arXiv:1902.09469}, 2019.
+
+\bibitem[Elhage et~al.(2022)Elhage, Hume, Olsson, Schiefer, Henighan, Kravec,
+  et~al.]{Elhage:2022}
+Nelson Elhage, Tristan Hume, Catherine Olsson, Nicholas Schiefer, Tom Henighan,
+  Shauna Kravec, et~al.
+\newblock Toy models of superposition.
+\newblock \emph{arXiv preprint arXiv:2209.10652}, 2022.
+
+\bibitem[Gabriel(2020)]{Gabriel:2020}
+Iason Gabriel.
+\newblock Artificial intelligence, values and alignment.
+\newblock \emph{Minds and Machines}, 30:\penalty0 411--437, 2020.
+
+\bibitem[Garrabrant et~al.(2016)Garrabrant, Benson-Tilsen, Critch, Soares, and
+  Taylor]{Garrabrant:2016}
+Scott Garrabrant, Tsvi Benson-Tilsen, Andrew Critch, Nate Soares, and Jessica
+  Taylor.
+\newblock Logical induction.
+\newblock \emph{arXiv preprint arXiv:1609.03543}, 2016.
+
+\bibitem[Goodfellow et~al.(2014)Goodfellow, Shlens, and
+  Szegedy]{Goodfellow:2014}
+Ian~J. Goodfellow, Jonathon Shlens, and Christian Szegedy.
+\newblock Explaining and harnessing adversarial examples.
+\newblock \emph{arXiv preprint arXiv:1412.6572}, 2014.
+
+\bibitem[Grace et~al.(2024)Grace, Stewart, Sandk{\"u}hler, Thomas,
+  Weinstein-Raun, and Brauner]{Grace:2024}
+Katja Grace, Harlan Stewart, Julia~Fabienne Sandk{\"u}hler, Stephen Thomas, Ben
+  Weinstein-Raun, and Jan Brauner.
+\newblock Thousands of {AI} authors on the future of {AI}.
+\newblock \emph{arXiv preprint arXiv:2401.02843}, 2024.
+
+\bibitem[Graham et~al.(2013)Graham, Haidt, Koleva, Motyl, Iyer, Wojcik, and
+  Ditto]{Graham:2013}
+Jesse Graham, Jonathan Haidt, Sena Koleva, Matt Motyl, Ravi Iyer, Sean~P.
+  Wojcik, and Peter~H. Ditto.
+\newblock Moral foundations theory: The pragmatic validity of moral pluralism.
+\newblock In \emph{Advances in Experimental Social Psychology}, volume~47, pp.\
+   55--130. Academic Press, 2013.
+
+\bibitem[Greenblatt et~al.(2023)Greenblatt, Shlegeris, Sachan, and
+  Roger]{Greenblatt:2023}
+Ryan Greenblatt, Buck Shlegeris, Kshitij Sachan, and Fabien Roger.
+\newblock {AI} control: Improving safety despite intentional subversion.
+\newblock \emph{arXiv preprint arXiv:2312.06942}, 2023.
+
+\bibitem[Greenblatt et~al.(2024)Greenblatt, Denison, Wright, Roger, MacDiarmid,
+  Marks, et~al.]{Greenblatt:2024}
+Ryan Greenblatt, Carson Denison, Benjamin Wright, Fabien Roger, Monte
+  MacDiarmid, Sam Marks, et~al.
+\newblock Alignment faking in large language models.
+\newblock \emph{arXiv preprint arXiv:2412.14093}, 2024.
+
+\bibitem[Greshake et~al.(2023)Greshake, Abdelnabi, Mishra, Endres, Holz, and
+  Fritz]{Greshake:2023}
+Kai Greshake, Sahar Abdelnabi, Shailesh Mishra, Christoph Endres, Thorsten
+  Holz, and Mario Fritz.
+\newblock Not what you've signed up for: Compromising real-world
+  {LLM}-integrated applications with indirect prompt injection.
+\newblock \emph{arXiv preprint arXiv:2302.12173}, 2023.
+
+\bibitem[Hadfield-Menell et~al.(2016)Hadfield-Menell, Dragan, Abbeel, and
+  Russell]{HadfieldMenell:2016}
+Dylan Hadfield-Menell, Anca Dragan, Pieter Abbeel, and Stuart Russell.
+\newblock Cooperative inverse reinforcement learning.
+\newblock \emph{Advances in Neural Information Processing Systems}, 29, 2016.
+
+\bibitem[Hendrycks et~al.(2023)Hendrycks, Mazeika, and
+  Woodside]{Hendrycks:2023}
+Dan Hendrycks, Mantas Mazeika, and Thomas Woodside.
+\newblock An overview of catastrophic {AI} risks.
+\newblock \emph{arXiv preprint arXiv:2306.12001}, 2023.
+
+\bibitem[Hilton(2022)]{Hilton:2022}
+Benjamin Hilton.
+\newblock Preventing an {AI}-related catastrophe.
+\newblock 80,000 Hours problem profile,
+  \url{https://80000hours.org/problem-profiles/artificial-intelligence/}, 2022.
+
+\bibitem[Hubinger et~al.(2019)Hubinger, van Merwijk, Mikulik, Skalse, and
+  Garrabrant]{Hubinger:2019}
+Evan Hubinger, Chris van Merwijk, Vladimir Mikulik, Joar Skalse, and Scott
+  Garrabrant.
+\newblock Risks from learned optimization in advanced machine learning systems.
+\newblock \emph{arXiv preprint arXiv:1906.01820}, 2019.
+
+\bibitem[Hubinger et~al.(2024)Hubinger, Denison, Mu, Lambert, Tong, MacDiarmid,
+  et~al.]{Hubinger:2024}
+Evan Hubinger, Carson Denison, Jesse Mu, Mike Lambert, Meg Tong, Monte
+  MacDiarmid, et~al.
+\newblock Sleeper agents: Training deceptive {LLMs} that persist through safety
+  training.
+\newblock \emph{arXiv preprint arXiv:2401.05566}, 2024.
+
+\bibitem[Hyv{\"a}rinen(2022)]{Hyvarinen:2022}
+Ada-Maaria Hyv{\"a}rinen.
+\newblock How {I} failed to form views on {AI} safety.
+\newblock Effective Altruism Forum,
+  \url{https://forum.effectivealtruism.org/posts/ST3JjsLdTBnaK46BD}, 2022.
+
+\bibitem[Inan et~al.(2023)Inan, Upasani, Chi, Rungta, Iyer, Mao, Tontchev,
+  et~al.]{Inan:2023}
+Hakan Inan, Kartikeya Upasani, Jianfeng Chi, Rashi Rungta, Krithika Iyer,
+  Yuning Mao, Michael Tontchev, et~al.
+\newblock Llama guard: {LLM}-based input-output safeguard for human-{AI}
+  conversations.
+\newblock \emph{arXiv preprint arXiv:2312.06674}, 2023.
+
+\bibitem[Irving et~al.(2018)Irving, Christiano, and Amodei]{Irving:2018}
+Geoffrey Irving, Paul Christiano, and Dario Amodei.
+\newblock {AI} safety via debate.
+\newblock \emph{arXiv preprint arXiv:1805.00899}, 2018.
+
+\bibitem[Kirchner et~al.(2022)Kirchner, Smith, Thibodeau, McDonell, and
+  Reynolds]{Kirchner:2022}
+Jan~H. Kirchner, Logan Smith, Jacques Thibodeau, Kyle McDonell, and Laria
+  Reynolds.
+\newblock Researching alignment research: Unsupervised analysis.
+\newblock \emph{arXiv preprint arXiv:2206.02841}, 2022.
+
+\bibitem[Kokotajlo et~al.(2025)Kokotajlo, Alexander, Larsen, Lifland, and
+  Dean]{Kokotajlo:2025}
+Daniel Kokotajlo, Scott Alexander, Thomas Larsen, Eli Lifland, and Romeo Dean.
+\newblock {AI} 2027.
+\newblock \url{https://ai-2027.com}, 2025.
+
+\bibitem[Kuhn(1962)]{Kuhn:1962}
+Thomas~S. Kuhn.
+\newblock \emph{The Structure of Scientific Revolutions}.
+\newblock University of Chicago Press, Chicago, 1962.
+
+\bibitem[Kulveit et~al.(2025)Kulveit, Douglas, Ammann, Turan, Krueger, and
+  Duvenaud]{Kulveit:2025}
+Jan Kulveit, Raymond Douglas, Nora Ammann, Deger Turan, David Krueger, and
+  David Duvenaud.
+\newblock Gradual disempowerment: Systemic existential risks from incremental
+  {AI} development.
+\newblock \emph{arXiv preprint arXiv:2501.16946}, 2025.
+
+\bibitem[Langosco et~al.(2022)Langosco, Koch, Sharkey, Pfau, Orseau, and
+  Krueger]{Langosco:2022}
+Lauro Langosco, Jack Koch, Lee Sharkey, Jacob Pfau, Laurent Orseau, and David
+  Krueger.
+\newblock Goal misgeneralization in deep reinforcement learning.
+\newblock \emph{Proceedings of the 39th International Conference on Machine
+  Learning, PMLR}, 162, 2022.
+
+\bibitem[Lanham et~al.(2023)Lanham, Chen, Radhakrishnan, Steiner, Denison,
+  Hernandez, et~al.]{Lanham:2023}
+Tamera Lanham, Anna Chen, Ansh Radhakrishnan, Benoit Steiner, Carson Denison,
+  Danny Hernandez, et~al.
+\newblock Measuring faithfulness in chain-of-thought reasoning.
+\newblock \emph{arXiv preprint arXiv:2307.13702}, 2023.
+
+\bibitem[Leike et~al.(2018)Leike, Krueger, Everitt, Martic, Maini, and
+  Legg]{Leike:2018}
+Jan Leike, David Krueger, Tom Everitt, Miljan Martic, Vishal Maini, and Shane
+  Legg.
+\newblock Scalable agent alignment via reward modeling: A research direction.
+\newblock \emph{arXiv preprint arXiv:1811.07871}, 2018.
+
+\bibitem[Lindsey et~al.(2025)Lindsey, Gurnee, Ameisen, Chen, Pearce, Turner,
+  Citro, et~al.]{Lindsey:2025}
+Jack Lindsey, Wes Gurnee, Emmanuel Ameisen, Brian Chen, Adam Pearce,
+  Nicholas~L. Turner, Craig Citro, et~al.
+\newblock On the biology of a large language model.
+\newblock Transformer Circuits Thread,
+  \url{https://transformer-circuits.pub/2025/attribution-graphs/biology.html},
+  2025.
+
+\bibitem[McAleese(2023)]{McAleese:2023}
+Stephen McAleese.
+\newblock An overview of the {AI} safety funding situation.
+\newblock LessWrong, 2023.
+
+\bibitem[McAleese \& NunoSempere(2022)McAleese and NunoSempere]{McAleese:2022}
+Stephen McAleese and NunoSempere.
+\newblock Estimating the current and future number of {AI} safety researchers.
+\newblock LessWrong, 2022.
+
+\bibitem[McInnes et~al.(2018)McInnes, Healy, and Melville]{McInnes:2018}
+Leland McInnes, John Healy, and James Melville.
+\newblock {UMAP}: Uniform manifold approximation and projection for dimension
+  reduction.
+\newblock \emph{arXiv preprint arXiv:1802.03426}, 2018.
+
+\bibitem[Meinke et~al.(2024)Meinke, Schoen, Scheurer, Balesni, Shah, and
+  Hobbhahn]{Meinke:2024}
+Alexander Meinke, Bronson Schoen, J{\'e}r{\'e}my Scheurer, Mikita Balesni,
+  Rusheb Shah, and Marius Hobbhahn.
+\newblock Frontier models are capable of in-context scheming.
+\newblock \emph{arXiv preprint arXiv:2412.04984}, 2024.
+
+\bibitem[Muennighoff et~al.(2023)Muennighoff, Tazi, Magne, and
+  Reimers]{Muennighoff:2023}
+Niklas Muennighoff, Nouamane Tazi, Lo{\"i}c Magne, and Nils Reimers.
+\newblock {MTEB}: Massive text embedding benchmark.
+\newblock In \emph{Proceedings of the 17th Conference of the European Chapter
+  of the Association for Computational Linguistics}, 2023.
+
+\bibitem[Mullins(1972)]{Mullins:1972}
+Nicholas~C. Mullins.
+\newblock The development of a scientific specialty: The {Phage Group} and the
+  origins of molecular biology.
+\newblock \emph{Minerva}, 10\penalty0 (1):\penalty0 51--82, 1972.
+
+\bibitem[Ngo et~al.(2022)Ngo, Chan, and Mindermann]{Ngo:2022}
+Richard Ngo, Lawrence Chan, and S{\"o}ren Mindermann.
+\newblock The alignment problem from a deep learning perspective.
+\newblock \emph{arXiv preprint arXiv:2209.00626}, 2022.
+
+\bibitem[Olah et~al.(2020)Olah, Cammarata, Schubert, Goh, Petrov, and
+  Carter]{Olah:2020}
+Chris Olah, Nick Cammarata, Ludwig Schubert, Gabriel Goh, Michael Petrov, and
+  Shan Carter.
+\newblock Zoom in: An introduction to circuits.
+\newblock \emph{Distill}, 2020.
+\newblock \doi{10.23915/distill.00024.001}.
+
+\bibitem[Omohundro(2008)]{Omohundro:2008}
+Stephen~M. Omohundro.
+\newblock The basic {AI} drives.
+\newblock In \emph{Artificial General Intelligence 2008: Proceedings of the
+  First AGI Conference}, volume 171 of \emph{Frontiers in Artificial
+  Intelligence and Applications}, pp.\  483--492. IOS Press, 2008.
+
+\bibitem[{Open Philanthropy}(2026)]{OpenPhil:grants}
+{Open Philanthropy}.
+\newblock Grants database: Potential risks from advanced artificial
+  intelligence.
+\newblock \url{https://www.openphilanthropy.org/grants/}, 2026.
+\newblock Accessed December 2026.
+
+\bibitem[Ord(2020)]{Ord:2020}
+Toby Ord.
+\newblock \emph{The Precipice: Existential Risk and the Future of Humanity}.
+\newblock Hachette, 2020.
+
+\bibitem[Ouyang et~al.(2022)Ouyang, Wu, Jiang, Almeida, Wainwright, Mishkin,
+  Zhang, Agarwal, Slama, Ray, et~al.]{Ouyang:2022}
+Long Ouyang, Jeff Wu, Xu~Jiang, Diogo Almeida, Carroll~L. Wainwright, Pamela
+  Mishkin, Chong Zhang, Sandhini Agarwal, Katarina Slama, Alex Ray, et~al.
+\newblock Training language models to follow instructions with human feedback.
+\newblock \emph{Advances in Neural Information Processing Systems}, 35, 2022.
+
+\bibitem[Perez et~al.(2022)Perez, Ringer, Luko{\accent20 s}i{\=u}t{\.e},
+  Nguyen, Chen, Heiner, et~al.]{Perez:2022}
+Ethan Perez, Sam Ringer, Kamilė Luko{\accent20 s}i{\=u}t{\.e}, Karina Nguyen,
+  Edwin Chen, Scott Heiner, et~al.
+\newblock Discovering language model behaviors with model-written evaluations.
+\newblock \emph{arXiv preprint arXiv:2212.09251}, 2022.
+
+\bibitem[Qi et~al.(2023{\natexlab{a}})Qi, Huang, Panda, Henderson, Wang, and
+  Mittal]{Qi:2023b}
+Xiangyu Qi, Kaixuan Huang, Ashwinee Panda, Peter Henderson, Mengdi Wang, and
+  Prateek Mittal.
+\newblock Visual adversarial examples jailbreak aligned large language models.
+\newblock \emph{arXiv preprint arXiv:2306.13213}, 2023{\natexlab{a}}.
+
+\bibitem[Qi et~al.(2023{\natexlab{b}})Qi, Zeng, Xie, Chen, Jia, Mittal, and
+  Henderson]{Qi:2023a}
+Xiangyu Qi, Yi~Zeng, Tinghao Xie, Pin-Yu Chen, Ruoxi Jia, Prateek Mittal, and
+  Peter Henderson.
+\newblock Fine-tuning aligned language models compromises safety, even when
+  users do not intend to!
+\newblock \emph{arXiv preprint arXiv:2310.03693}, 2023{\natexlab{b}}.
+
+\bibitem[Rafailov et~al.(2023)Rafailov, Sharma, Mitchell, Ermon, Manning, and
+  Finn]{Rafailov:2023}
+Rafael Rafailov, Archit Sharma, Eric Mitchell, Stefano Ermon, Christopher~D.
+  Manning, and Chelsea Finn.
+\newblock Direct preference optimization: Your language model is secretly a
+  reward model.
+\newblock \emph{Advances in Neural Information Processing Systems}, 36, 2023.
+
+\bibitem[Ruan et~al.(2023)Ruan, Dong, Wang, Pitis, Zhou, Ba, Dubois,
+  et~al.]{Ruan:2023}
+Yangjun Ruan, Honghua Dong, Andrew Wang, Silviu Pitis, Yongchao Zhou, Jimmy Ba,
+  Yann Dubois, et~al.
+\newblock Identifying the risks of {LM} agents with an {LM}-emulated sandbox.
+\newblock \emph{arXiv preprint arXiv:2309.15817}, 2023.
+
+\bibitem[Russell(2019)]{Russell:2019}
+Stuart Russell.
+\newblock \emph{Human Compatible: Artificial Intelligence and the Problem of
+  Control}.
+\newblock Viking, 2019.
+
+\bibitem[Scheurer et~al.(2023)Scheurer, Balesni, and Hobbhahn]{Scheurer:2023}
+J{\'e}r{\'e}my Scheurer, Mikita Balesni, and Marius Hobbhahn.
+\newblock Large language models can strategically deceive their users when put
+  under pressure.
+\newblock \emph{arXiv preprint arXiv:2311.07590}, 2023.
+
+\bibitem[Schwartz(1992)]{Schwartz:1992}
+Shalom~H. Schwartz.
+\newblock Universals in the content and structure of values: Theoretical
+  advances and empirical tests in 20 countries.
+\newblock In \emph{Advances in Experimental Social Psychology}, volume~25, pp.\
+   1--65. Academic Press, 1992.
+
+\bibitem[Sharma et~al.(2023)Sharma, Tong, Korbak, Duvenaud, Askell, Bowman,
+  et~al.]{Sharma:2023}
+Mrinank Sharma, Meg Tong, Tomasz Korbak, David Duvenaud, Amanda Askell,
+  Samuel~R. Bowman, et~al.
+\newblock Towards understanding sycophancy in language models.
+\newblock \emph{arXiv preprint arXiv:2310.13548}, 2023.
+
+\bibitem[Shimi(2021)]{Shimi:2021}
+Adam Shimi.
+\newblock Epistemological framing for {AI} alignment research.
+\newblock AI Alignment Forum,
+  \url{https://www.alignmentforum.org/posts/Y4YHTBziAscS5WPN7}, 2021.
+
+\bibitem[Singh et~al.(2023)Singh, D'Arcy, Cohan, Downey, and
+  Feldman]{Singh:2023}
+Amanpreet Singh, Mike D'Arcy, Arman Cohan, Doug Downey, and Sergey Feldman.
+\newblock {SciRepEval}: A multi-format benchmark for scientific document
+  representations.
+\newblock In \emph{Proceedings of the 2023 Conference on Empirical Methods in
+  Natural Language Processing}, 2023.
+
+\bibitem[Soares et~al.(2015)Soares, Fallenstein, Yudkowsky, and
+  Armstrong]{Soares:2015}
+Nate Soares, Benja Fallenstein, Eliezer Yudkowsky, and Stuart Armstrong.
+\newblock Corrigibility.
+\newblock In \emph{Workshops at the Twenty-Ninth AAAI Conference on Artificial
+  Intelligence}, 2015.
+
+\bibitem[Szegedy et~al.(2013)Szegedy, Zaremba, Sutskever, Bruna, Erhan,
+  Goodfellow, and Fergus]{Szegedy:2013}
+Christian Szegedy, Wojciech Zaremba, Ilya Sutskever, Joan Bruna, Dumitru Erhan,
+  Ian Goodfellow, and Rob Fergus.
+\newblock Intriguing properties of neural networks.
+\newblock \emph{arXiv preprint arXiv:1312.6199}, 2013.
+
+\bibitem[Turner et~al.(2021)Turner, Smith, Shah, Critch, and
+  Tadepalli]{Turner:2021}
+Alexander~Matt Turner, Logan Smith, Rohin Shah, Andrew Critch, and Prasad
+  Tadepalli.
+\newblock Optimal policies tend to seek power.
+\newblock \emph{Advances in Neural Information Processing Systems}, 34, 2021.
+
+\bibitem[Turner et~al.(2023)Turner, Thiergart, Leech, Udell, Vazquez, Mini, and
+  MacDiarmid]{Turner:2023}
+Alexander~Matt Turner, Lisa Thiergart, Gavin Leech, David Udell, Juan~J.
+  Vazquez, Ulisse Mini, and Monte MacDiarmid.
+\newblock Steering language models with activation engineering.
+\newblock \emph{arXiv preprint arXiv:2308.10248}, 2023.
+
+\bibitem[Turpin et~al.(2023)Turpin, Michael, Perez, and Bowman]{Turpin:2023}
+Miles Turpin, Julian Michael, Ethan Perez, and Samuel~R. Bowman.
+\newblock Language models don't always say what they think: Unfaithful
+  explanations in chain-of-thought prompting.
+\newblock \emph{Advances in Neural Information Processing Systems}, 36, 2023.
+
+\bibitem[{TypeSafe}(2026)]{TypeSafe:Jev}
+{TypeSafe}.
+\newblock Jev (system one {API}).
+\newblock \url{https://docs.typesafe.ai/api/system-one.md}, 2026.
+
+\bibitem[van~der Weij et~al.(2024)van~der Weij, Hofst{\"a}tter, Jaffe, Brown,
+  and Ward]{vanderWeij:2024}
+Teun van~der Weij, Felix Hofst{\"a}tter, Ollie Jaffe, Samuel~F. Brown, and
+  Francis~Rhys Ward.
+\newblock {AI} sandbagging: Language models can strategically underperform on
+  evaluations.
+\newblock \emph{arXiv preprint arXiv:2406.07358}, 2024.
+
+\bibitem[Weeks(2016)]{Weeks:2016}
+John~R. Weeks.
+\newblock \emph{Population: An Introduction to Concepts and Issues}.
+\newblock Cengage Learning, Boston, MA, 12th edition, 2016.
+
+\bibitem[Wei et~al.(2023)Wei, Haghtalab, and Steinhardt]{Wei:2023}
+Alexander Wei, Nika Haghtalab, and Jacob Steinhardt.
+\newblock Jailbroken: How does {LLM} safety training fail?
+\newblock \emph{Advances in Neural Information Processing Systems}, 36, 2023.
+
+\bibitem[Wentworth(2021)]{Wentworth:2021}
+John~S. Wentworth.
+\newblock How to get into independent research on alignment/agency.
+\newblock AI Alignment Forum,
+  \url{https://www.alignmentforum.org/posts/P3Yt66Wh5g7SbkKuT}, 2021.
+
+\bibitem[Yudkowsky(2004)]{Yudkowsky:2004}
+Eliezer Yudkowsky.
+\newblock Coherent extrapolated volition.
+\newblock Technical report, Singularity Institute for Artificial Intelligence,
+  2004.
+
+\bibitem[Yudkowsky(2013)]{Yudkowsky:2013}
+Eliezer Yudkowsky.
+\newblock Intelligence explosion microeconomics.
+\newblock Technical Report 2013-1, Machine Intelligence Research Institute,
+  2013.
+
+\bibitem[Yudkowsky(2016)]{Yudkowsky:2016}
+Eliezer Yudkowsky.
+\newblock The {AI} alignment problem: Why it's hard, and where to start.
+\newblock Symbolic Systems Distinguished Speaker lecture, Stanford University.
+  Transcript: \url{https://intelligence.org/stanford-talk/}, 2016.
+
+\bibitem[Yudkowsky \& Soares(2017)Yudkowsky and Soares]{Yudkowsky:2017}
+Eliezer Yudkowsky and Nate Soares.
+\newblock Functional decision theory: A new theory of instrumental rationality.
+\newblock \emph{arXiv preprint arXiv:1710.05060}, 2017.
+
+\bibitem[zeshen(2022)]{zeshen:2022}
+zeshen.
+\newblock A newcomer's guide to the technical {AI} safety field.
+\newblock LessWrong, \url{https://www.lesswrong.com/posts/5rsa37pBjo4Cf9fkE},
+  2022.
+
+\bibitem[Zhang et~al.(2024)Zhang, Li, Zeng, and Wang]{Zhang:2024}
+Dun Zhang, Jiacheng Li, Ziyang Zeng, and Fulong Wang.
+\newblock Jasper and stella: Distillation of {SOTA} embedding models.
+\newblock \emph{arXiv preprint arXiv:2412.19048}, 2024.
+
+\bibitem[Zou et~al.(2023)Zou, Wang, Carlini, Nasr, Kolter, and
+  Fredrikson]{Zou:2023}
+Andy Zou, Zifan Wang, Nicholas Carlini, Milad Nasr, J.~Zico Kolter, and Matt
+  Fredrikson.
+\newblock Universal and transferable adversarial attacks on aligned language
+  models.
+\newblock \emph{arXiv preprint arXiv:2307.15043}, 2023.
+
+\end{thebibliography}

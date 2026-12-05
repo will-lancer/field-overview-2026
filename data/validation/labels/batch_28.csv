@@ -1,0 +1,31 @@
+item,label,confidence,reason
+v0840,out,high,volunteering advice; not AI
+v0841,in,high,corrigibility analysis
+v0842,out,high,medical LLM benchmark
+v0843,in,high,deception and alignment essay
+v0844,out,low,multi-agent debate accuracy evaluation; no safety framing
+v0845,out,high,rap synthesis
+v0846,out,high,probabilistic logic programming
+v0847,out,low,vague design-vs-deployed framing; no clear alignment content
+v0848,out,high,robot RL
+v0849,in,low,congressional testimony on AI policy and national security
+v0850,out,high,reasoning generalization theory
+v0851,out,high,explanation simulatability; no safety framing
+v0852,in,high,PIBBSS alignment fellowship
+v0853,out,high,model extraction; security
+v0854,in,high,AI governance and risk
+v0855,out,high,instruction following capability
+v0856,out,high,generic vision robustness
+v0857,out,med,doomsday argument; not AI alignment
+v0858,out,high,robot clarification ethics; no catastrophic link
+v0859,out,high,RL exploration
+v0860,in,med,AI risk project review
+v0861,out,low,web security for announcements; infosec
+v0862,out,med,generic safe RL constraints
+v0863,out,low,word of the year commentary
+v0864,in,high,emergent misalignment mechanism
+v0865,in,high,jailbreaks via persona modulation
+v0866,out,high,attribution methods; no safety framing
+v0867,in,high,alignment analogy essay
+v0868,out,high,clinical abstention
+v0869,in,low,value learning via IRL and preferences

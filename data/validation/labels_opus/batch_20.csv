@@ -1,0 +1,31 @@
+item,label,confidence,kind,edge,reason
+v0600,out,high,research,none,physics-inspired unsupervised learning agent; no safety content
+v0601,in,med,research,none,coherence theorem distillation; decision theory / agent foundations
+v0602,out,low,argument,hallucination_uncertainty,risk-focused auditing of finance LLM agents; domain reliability not alignment
+v0603,out,med,argument,none,moral philosophy primer; Friendly AI only mentioned as context
+v0604,in,med,research,none,Anthropic interpretability team preliminary circuits results
+v0605,out,high,community,none,80k career review for AI risk research
+v0606,in,med,argument,none,analysis of compute/hardware limits to prevent unsafe AGI takeoff
+v0607,in,med,argument,none,utility indifference idea to stop AI adapting to safety countermeasures
+v0608,in,high,research,none,model organisms of natural sandbagging for safety research
+v0609,out,med,research,none,AI-text detector bias mechanism; fairness not alignment
+v0610,out,high,research,none,time-series adversarial attacks; generic adversarial ML
+v0611,out,high,other,none,rationality musing about psychology; unrelated to AI
+v0612,out,high,other,none,statistical critique of biodiversity index
+v0613,out,med,research,none,improving PLM consistency via dictionary; capability work
+v0614,out,high,research,none,computing education study
+v0615,out,high,community,none,request for list of AI takeover scenarios; no content
+v0616,out,med,other,none,satirical simulation/anthropics org announcement
+v0617,out,high,research,interp_no_safety_framing,compositional reasoning benchmark; interp without safety aim
+v0618,out,med,research,safe_rl_control,synthetic environments for web agent training; capability focus
+v0619,out,low,research,hallucination_uncertainty,neuro-symbolic assurance of LLM CPS plans; engineering reliability not alignment
+v0620,out,med,research,none,memorization scaling; privacy framed
+v0621,out,med,research,none,benchmark comparison of model capability trends
+v0622,out,med,community,none,career guide for AI policy work
+v0623,out,high,community,none,LessWrong annual review logistics
+v0624,out,high,community,none,site funding suggestion
+v0625,in,low,research,none,affinity-based RL to instill virtuous agent behaviour; machine ethics alignment
+v0626,out,high,research,none,LLM support personas for drug users; health NLP
+v0627,out,med,research,interp_no_safety_framing,human-subject study of model interpretability; no safety framing
+v0628,in,high,research,none,CoT faithfulness/concealment across training checkpoints
+v0629,in,med,research,none,Chinese LLM safety benchmark incl instruction attacks

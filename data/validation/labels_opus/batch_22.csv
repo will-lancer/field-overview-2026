@@ -1,0 +1,31 @@
+item,label,confidence,kind,edge,reason
+v0660,out,high,community,none,question about bookmarking LessWrong posts
+v0661,out,high,research,none,meta-learning few-shot method
+v0662,in,med,research,none,trick for UDT calculations in decision problems; decision theory
+v0663,out,med,community,none,sequence rerun stub with short summary
+v0664,out,med,research,none,falsification tooling for autonomous systems testing; generic verification
+v0665,out,med,community,none,question asking for references on post-AGI future
+v0666,in,med,research,none,automated jailbreak of text-to-image safety filters
+v0667,out,med,other,none,low-substance call to action on alignment
+v0668,out,med,research,hallucination_uncertainty,knowledge conflict distractors in LLMs; hallucination robustness
+v0669,out,high,argument,none,personal essay on asymmetric failure modes
+v0670,in,med,argument,none,critique of how x-risk agendas get projected onto LLM empirical work
+v0671,out,high,research,security_infosec,network intrusion detection
+v0672,out,med,argument,none,biosecurity field outlook; bio risk as field in itself
+v0673,in,med,argument,none,international standards as AI governance coordination tool
+v0674,in,med,argument,none,evolution analogy for alignment generalisation argument
+v0675,in,med,research,none,proposed fix to 5-and-10 problem; agent foundations
+v0676,out,low,argument,none,lethal autonomous weapons and power concentration; not frontier AI risk
+v0677,out,high,research,none,text-molecule retrieval
+v0678,out,low,research,none,LM self-detoxification; generic toxicity mitigation
+v0679,out,low,argument,none,Kantian framework for machine ethics; no alignment risk link
+v0680,out,low,argument,none,utility vs probability identifiability in EA value drift context
+v0681,out,med,other,none,casual chatbot safety-filter poking; little analysis
+v0682,in,med,argument,none,strategy argument for alignment researchers reducing AI s-risks
+v0683,out,med,research,none,deterministic handoff validation for multi-agent LLM reliability
+v0684,out,high,research,none,synthetic image detection
+v0685,out,med,research,hallucination_uncertainty,survey of hallucination mechanisms
+v0686,in,med,argument,none,concept representation obstacle to Friendly AI
+v0687,out,med,research,safe_rl_control,constrained safe RL policy bifurcation for vehicle control
+v0688,out,high,other,none,data science puzzle answer
+v0689,in,low,argument,none,argues AI safety focus depends on AGI timeline

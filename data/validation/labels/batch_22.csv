@@ -1,0 +1,31 @@
+item,label,confidence,reason
+v0660,out,high,LessWrong post bookmarking question
+v0661,out,high,meta-learning
+v0662,in,med,decision theory puzzle; cooperation among copies
+v0663,out,high,sequence rerun on human psychology
+v0664,out,med,falsification of autonomous systems; verification not alignment
+v0665,in,low,AGI takeover aftermath speculation
+v0666,in,med,jailbreaking text-to-image safety filters
+v0667,in,med,alignment advocacy post
+v0668,out,high,knowledge conflicts in LLMs
+v0669,out,low,general epistemics essay
+v0670,in,high,AI safety research agenda methodology critique
+v0671,out,high,network intrusion detection
+v0672,out,high,biosecurity not AI
+v0673,in,med,international standards for AI governance
+v0674,in,low,natural selection analogy for alignment
+v0675,in,high,agent foundations 5-and-10 problem
+v0676,out,low,autonomous weapons near-term risk; not alignment
+v0677,out,high,molecule retrieval
+v0678,out,med,toxicity detox; generic content harm
+v0679,out,med,machine ethics framework; no catastrophic risk link
+v0680,out,low,utility and probability philosophy; EA
+v0681,in,low,probing chatbot safety systems on AI goals
+v0682,in,med,alignment researchers and s-risks
+v0683,out,low,reliability governance for LLM agent workflows
+v0684,out,high,synthetic image detection
+v0685,out,med,hallucination survey
+v0686,in,high,friendly AI concept problem
+v0687,out,low,safe RL constrained control
+v0688,out,high,data science puzzle game
+v0689,in,high,AI safety focus and timelines

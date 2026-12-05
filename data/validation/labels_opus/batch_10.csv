@@ -1,0 +1,31 @@
+item,label,confidence,kind,edge,reason
+v0300,out,med,research,security_infosec,agent skill malware scanner disagreement dataset; software supply-chain security
+v0301,out,high,community,none,community dispute over protest messaging
+v0302,in,high,research,none,effect of training incentives on chain-of-thought monitorability
+v0303,out,high,community,none,meetup announcement
+v0304,out,high,research,security_infosec,attack detection for DNA storage systems
+v0305,out,high,research,security_infosec,evaluating Copilot code review on security bugs
+v0306,in,med,argument,none,safety-focused breakdown of EU GPAI code of practice consultation
+v0307,in,med,argument,none,restatement of core alignment problems and risk case
+v0308,in,high,research,none,evaluates LLM deception and lie detection in social game
+v0309,out,high,research,none,NMT architecture evaluation
+v0310,in,low,argument,none,whether AI assistants should ever deceive; honesty alignment
+v0311,in,low,argument,none,terminal vs instrumental values bearing on AI safety disagreements
+v0312,out,med,research,security_infosec,LLM overview for cyber-defense
+v0313,in,med,argument,none,critique of SIAI Friendly AI strategy feasibility
+v0314,out,high,news,none,weekly community link roundup
+v0315,out,med,research,none,metascience on diversity of AI research
+v0316,out,high,research,none,autonomous driving trajectory planning
+v0317,in,low,research,none,agents estimating human values and norms for alignment
+v0318,out,low,research,security_infosec,backdoor attack mechanism in scene graph models; generic adversarial ML
+v0319,in,high,argument,none,mechanisms for verifiable claims about AI safety; governance
+v0320,in,high,research,none,new jailbreak family against aligned LLMs
+v0321,out,low,argument,none,AI job displacement of youth; economic impact not alignment
+v0322,out,high,other,none,podcast on bioweapons and nuclear security
+v0323,in,low,research,security_infosec,LLMs falsely authenticating developer identity claims; manipulation vulnerability
+v0324,out,med,community,none,advocacy tactic of asking speakers about AI safety
+v0325,in,med,research,none,release of Matryoshka SAEs for interpretability
+v0326,in,high,research,none,mechanistic interpretability via parameter decomposition
+v0327,out,high,argument,none,smart city AI ethics review
+v0328,out,high,research,none,bioacoustic detection
+v0329,out,med,research,none,human value dataset for dialogue performance

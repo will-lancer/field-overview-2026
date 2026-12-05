@@ -1,0 +1,31 @@
+item,label,confidence,reason
+v0360,out,med,generic uncertainty/OOD detection for classifiers
+v0361,in,med,low-impact AI safety agent design
+v0362,out,high,interpretable CNNs; no safety framing
+v0363,out,high,Grokipedia vs Wikipedia comparison
+v0364,out,high,rationalist meetup announcement; not AI safety
+v0365,out,high,agent harness performance; not safety
+v0366,out,med,adversarial attacks on medical tokenizers; generic robustness
+v0367,out,low,human feedback RL for task learning
+v0368,out,med,agent civilization simulation; capability focus
+v0369,in,low,textual backdoor attacks on models
+v0370,in,high,AI 2027 scenario; AI risk forecasting
+v0371,in,high,AGI 2027 vignette; risk forecasting scenario
+v0372,out,high,synthetic image detection dataset
+v0373,in,high,MIRI newsletter; alignment and governance
+v0374,in,high,AI alignment value copying reference problem
+v0375,out,low,forecasting funding debate; not AI risk specific
+v0376,in,low,multi-agent LLM conformity framed as safety
+v0377,in,med,empathic RL to reduce side effects; AI safety framing
+v0378,in,high,interview on risks from AI
+v0379,in,high,paperclip maximizer vs tool agent discussion
+v0380,in,low,agent runtime guard against prompt injection; agent safety
+v0381,in,high,instrumental convergence power-seeking theory
+v0382,out,low,parameter count dataset; trends not risk
+v0383,out,low,decision support for agents; reliability not safety
+v0384,out,high,hardware fault testing of neural networks
+v0385,in,high,alignment distillation practicum
+v0386,in,med,calibration and self-knowledge; honesty-oriented safety paper
+v0387,in,high,AI Safety Newsletter
+v0388,in,high,fellowship for AI safety societal impacts
+v0389,in,low,AI chips forecasting for AI policy institute

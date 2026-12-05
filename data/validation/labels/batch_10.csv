@@ -1,0 +1,31 @@
+item,label,confidence,reason
+v0300,out,med,agent skill malware scanner disagreement; infosec
+v0301,in,low,EA AI safety activism messaging controversy
+v0302,in,high,chain-of-thought monitorability under training incentives
+v0303,out,high,meetup announcement
+v0304,out,high,DNA storage threat detection
+v0305,out,high,code review security flaws
+v0306,in,high,EU frontier AI regulation feedback
+v0307,in,high,personal account of alignment problem and risk
+v0308,in,med,deception and lie detection in LLM game
+v0309,out,high,NMT architecture evaluation
+v0310,in,low,honesty versus support in personal AI assistants
+v0311,in,low,values perpetuation tied to AI safety disagreements
+v0312,out,high,LLM cyber-defense overview
+v0313,in,med,evaluating SI friendly AI strategy
+v0314,out,low,rationalist link roundup
+v0315,out,high,AI research diversity bibliometrics
+v0316,out,high,autonomous driving planning
+v0317,in,low,estimating human values for aligned agents
+v0318,in,low,backdoor attack in scene graph models
+v0319,in,high,mechanisms for verifiable claims in AI development
+v0320,in,high,jailbreak attack on aligned LLMs
+v0321,out,low,AI job displacement youth; economics
+v0322,out,med,bio and nuclear security podcast
+v0323,in,low,LLM identity-claim manipulation; jailbreak-adjacent
+v0324,in,high,asking AI companies about safety
+v0325,in,med,SAEs for interpretability
+v0326,in,high,mechanistic interpretability parameter decomposition
+v0327,out,high,smart city ethics
+v0328,out,high,bioacoustics detection
+v0329,out,low,value dataset for dialogue systems

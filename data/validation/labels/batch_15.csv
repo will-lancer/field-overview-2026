@@ -1,0 +1,31 @@
+item,label,confidence,reason
+v0450,in,low,robust RLHF under preference shift
+v0451,out,high,GAN representation learning
+v0452,out,med,generic MARL evaluation suite
+v0453,in,high,safe use of predictive models; ELK
+v0454,in,low,decision theory and game theory complexity
+v0455,out,low,fiction story
+v0456,out,high,physics explainer; not AI
+v0457,out,high,data augmentation robustness
+v0458,out,high,LLM driving agent memory evaluation
+v0459,in,low,acausal bargaining decision theory
+v0460,out,high,LLM personalization evaluation
+v0461,out,high,vision-language hallucination mitigation
+v0462,out,low,value ethics musing; no AI risk link
+v0463,in,high,preventing escape during capability jumps
+v0464,out,high,reward shaping for sample efficiency
+v0465,out,low,agent belief boxes and persuasion
+v0466,out,high,forward-forward saliency analysis
+v0467,out,low,sycophancy-like anecdote; shallow opinion post
+v0468,in,high,AI control evaluation of sabotage
+v0469,out,high,blogging retrospective
+v0470,out,high,document classification geoscience
+v0471,out,high,agent repair leaderboard instability
+v0472,in,high,AI safety governance institutional design
+v0473,out,med,adversarial attacks in multi-agent RL
+v0474,in,high,reward hacking benchmark for frontier models
+v0475,in,high,whether AGI alignment is possible
+v0476,in,high,AI lab governance design against treacherous turn
+v0477,in,high,AI macrostrategy for good outcomes
+v0478,out,high,concept-based explainable AI
+v0479,out,high,continual learning

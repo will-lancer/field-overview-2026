@@ -1,0 +1,2 @@
+# Always write SyncTeX data (PDF <-> source double-click), whoever runs latexmk.
+$pdflatex = 'pdflatex -synctex=1 %O %S';

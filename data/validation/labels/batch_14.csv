@@ -1,0 +1,31 @@
+item,label,confidence,reason
+v0420,out,high,cross-entropy post-training for verifiable tasks; performance
+v0421,out,low,explainable LLM decision support; no safety framing
+v0422,in,med,Pascal's mugging decision theory; LessWrong decision theory
+v0423,in,high,ARC research agenda on misalignment detection
+v0424,out,high,privacy protection for agents
+v0425,in,low,circuit analysis of small model; interpretability exercise
+v0426,in,high,Alignment Newsletter issue
+v0427,in,low,big-world strategic intuitions; likely alignment-adjacent essay
+v0428,in,med,neural network interpretability via polytope lens
+v0429,in,high,history of alignment research and capabilities
+v0430,out,high,suicide prevention podcast
+v0431,out,high,active prompt design; not safety
+v0432,out,low,human monitoring of robots; generic trust game
+v0433,out,high,RAG faithfulness; not safety
+v0434,out,high,decision forest inference platforms
+v0435,in,high,alignment discussion post
+v0436,out,high,speech recognition privacy
+v0437,out,low,agent cybersecurity discussion paper; infosec
+v0438,in,med,sparse autoencoders for interpretability
+v0439,in,high,Bengio interview on AI risks
+v0440,out,low,ideological blind spots in Claude; not safety framing
+v0441,in,high,misalignment research methodology position
+v0442,out,med,bias and misinformation in model editing
+v0443,in,med,circuit interpretability scaling in Chinchilla
+v0444,out,low,superintelligence fiction piece
+v0445,out,high,skill discovery model-based RL
+v0446,in,low,LLM favoritism toward other LLMs; monitoring collusion
+v0447,in,med,condensation theory; agent foundations research directions
+v0448,out,high,brain alignment of video transformers
+v0449,out,high,Norwegian QA datasets

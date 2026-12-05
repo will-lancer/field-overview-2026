@@ -1,0 +1,31 @@
+item,label,confidence,kind,edge,reason
+v0810,out,med,community,none,Network analysis of AI Twitter discourse; sensemaking not safety research
+v0811,out,med,research,none,Probabilistic language for perception test scenarios; generic testing
+v0812,out,high,research,none,Emotional support dialogue strategy bias
+v0813,out,med,news,none,News of DoD testing panel and report release
+v0814,out,med,research,interp_no_safety_framing,Counterfactual explanations of RL policies; no safety framing
+v0815,out,med,research,security_infosec,Identity verification of anonymous API models; supply chain not safety
+v0816,out,low,research,safe_rl_control,Formal verification of autonomous vehicles with DNNs; classical safety engineering
+v0817,out,high,argument,none,Personal rationality advice on identity
+v0818,in,high,research,none,Tests whether models can evade activation monitors via neurofeedback
+v0819,out,high,community,none,Meetup announcement
+v0820,in,low,research,none,RLHF alternative for aligning LLM outputs; framed as automating alignment
+v0821,out,med,argument,none,Scam-baiting chatbot idea; not safety
+v0822,out,high,research,none,Meta-learning bandits
+v0823,out,med,research,none,Socially responsible AI survey focused on fairness and trust
+v0824,in,med,argument,none,Conceptual trilemma between generality agency and alignment
+v0825,in,med,research,none,Causal analysis of LLM safety; RLHF overfitting and adversarial attacks
+v0826,in,low,argument,none,Argument for making superintelligence benevolent; speculative alignment proposal
+v0827,in,med,research,none,Selection theorems for modularity; AI safety research agenda experiments
+v0828,out,high,research,none,Multilingual FrameNet corpus
+v0829,out,high,other,none,80k cause profile on promoting EA
+v0830,in,high,argument,none,AI safety via debate compared with evidence law
+v0831,in,low,research,interp_no_safety_framing,Tensor notation tutorial for transformer interpretability
+v0832,out,med,research,safe_rl_control,Autonomous driving planner safety evaluation
+v0833,out,high,community,none,Question about learning resources for AI safety
+v0834,out,med,research,none,Human explanation feedback for RL sample efficiency
+v0835,in,high,research,none,Agent foundations; reflective stability and logical priors
+v0836,out,med,research,safe_rl_control,RL for adversarial driving performance
+v0837,in,low,research,interp_no_safety_framing,Mech interp teaching puzzle on embeddings
+v0838,out,med,research,hallucination_uncertainty,LLM uncertainty quantification via embeddings; no safety framing
+v0839,in,med,research,none,MATS interpretability; pruning to find model skeletons

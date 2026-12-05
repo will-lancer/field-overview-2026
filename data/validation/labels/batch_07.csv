@@ -1,0 +1,31 @@
+item,label,confidence,reason
+v0210,in,low,safety moderation of chatbots and user experience
+v0211,out,high,diffusion model failure mode; no AI risk framing
+v0212,out,med,self-improving coding agents; capabilities
+v0213,in,high,value drift threat models for AGI
+v0214,out,low,AI progress in StarCraft; capabilities trend
+v0215,in,high,safety alignment collapse and jailbreaks in reasoning models
+v0216,in,low,filk song about AI takeover
+v0217,in,high,UK frontier AI risks discussion paper
+v0218,in,high,AI control trusted monitoring
+v0219,in,high,AI safety benchmark competition
+v0220,in,high,corrigibility toy model
+v0221,out,low,prompt injection security architecture; infosec framing
+v0222,in,high,arguments for AI existential risk
+v0223,in,high,inner alignment failure modes
+v0224,in,med,AGI threat to democracy and world order
+v0225,in,low,org structure advice for AI safety projects
+v0226,in,high,campaign for AI safety and slowdown
+v0227,in,low,recursive self-improvement argument
+v0228,in,high,AI safety and governance fellowship
+v0229,in,low,safety guardrail models; content moderation
+v0230,out,high,Universal Transformers architecture
+v0231,out,high,RNN integration dynamics
+v0232,in,med,deception and manipulation among learning agents
+v0233,in,high,critique of CEV value alignment proposal
+v0234,in,high,value alignment philosophy
+v0235,out,high,financial think tank announcement
+v0236,in,high,expert forecasts of AI existential risk
+v0237,in,low,SIAI existential risk org critique
+v0238,in,med,AI policy career in US government
+v0239,in,high,weak-to-strong generalization experiment tutorial

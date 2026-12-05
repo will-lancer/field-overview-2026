@@ -1,0 +1,31 @@
+item,label,confidence,kind,edge,reason
+v0000,in,med,research,security_infosec,benchmark of LLM agents complying with adaptive phishing; framed as agent safety eval
+v0001,out,high,community,none,announcement of tier-list website seeking feedback; no substantive content
+v0002,in,low,research,none,runtime for bounding risk of autonomous LLM actions; human supervision; borderline systems work
+v0003,out,high,other,none,self-help essay on self-compassion
+v0004,out,high,research,interp_no_safety_framing,visualizing R1 chain-of-thought embeddings; no safety framing
+v0005,out,med,research,hallucination_uncertainty,faithfulness checker for grounded narrations; reliability not safety
+v0006,in,high,research,none,side-effect penalties for safe RL agents; impact regularization
+v0007,in,med,argument,none,text empty; known essay arguing to future AI against exterminating humanity
+v0008,out,high,research,none,linguistic entity tracking eval of GPT models
+v0009,in,high,argument,none,governance analysis of open-sourcing risks of highly capable foundation models
+v0010,in,low,argument,none,argues lab behaviour consistent with near superintelligence; timelines forecasting argument
+v0011,in,high,research,none,jailbreak removing safety alignment by pruning parameters
+v0012,out,high,other,none,Darwin game tournament writeup
+v0013,out,high,research,none,data engine for verifiable agent tasks in professional domains
+v0014,out,high,research,none,knowledge graph evaluation of LM semantics; trust framing only
+v0015,out,high,research,none,explainable assistive robot preference reasoning
+v0016,out,med,research,none,geometry of adversarial examples; generic adversarial ML
+v0017,out,high,other,none,psychology of mental fatigue
+v0018,in,med,argument,none,podcast arguing AI character is key lever for safe transition to superintelligence
+v0019,out,high,research,interp_no_safety_framing,user study of interpretability layouts for hate speech
+v0020,out,high,research,none,fair classification representations
+v0021,in,low,research,none,dataset of ML parameter counts to inform AI forecasting
+v0022,out,low,argument,none,speculative ecological AI paradigm; alignment only as motivation
+v0023,out,med,community,none,short question asking researchers about s-risk worry
+v0024,out,med,community,none,linkpost of AI-written retrospective on early safety community predictions
+v0025,in,med,research,none,formalizing counterfactuals under logical uncertainty; agent foundations
+v0026,out,high,research,none,GFlowNet loss family; generic generative modelling
+v0027,out,high,research,none,offline imitation learning for robot manipulation
+v0028,in,med,argument,none,strategy argument on AI x-risk advocacy and persuasion
+v0029,out,high,news,none,link to a newsletter

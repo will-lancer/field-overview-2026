@@ -1,0 +1,31 @@
+item,label,confidence,reason
+v0780,in,med,AGI geopolitics and preparedness policy
+v0781,out,low,NN generalization theory; no explicit safety aim
+v0782,out,high,counterfactual explanations image; generic XAI
+v0783,in,low,safety conditions in agent skills pruning
+v0784,out,high,instruction tuning data selection for performance
+v0785,out,med,medical QA robustness; not alignment risk
+v0786,in,med,prompt injection attack variants
+v0787,out,high,HTML authoring tool
+v0788,in,med,agents modifying own reward functions
+v0789,in,low,LLM risks and guardrails survey
+v0790,in,low,parameter decomposition interpretability
+v0791,out,high,personality recognition
+v0792,in,high,AI control protocols
+v0793,out,low,SAE geometry; interpretability without safety framing
+v0794,in,high,AI researchers confronting catastrophic risk
+v0795,in,med,cooperative AI evaluation of LMs
+v0796,in,med,decision theory and multiverse cooperation
+v0797,out,low,interpreting number variables; no safety aim
+v0798,out,high,coding agent memory tool
+v0799,in,low,mechanistic interpretability and steering
+v0800,out,low,RL backdoor attack; generic adversarial ML
+v0801,out,high,mental health cause
+v0802,out,med,human-like LLM behaviours; not safety
+v0803,in,high,superintelligence ban legislation
+v0804,out,high,learning from demonstration
+v0805,out,high,test-time scaling answer aggregation
+v0806,in,high,decision theory for aligning AI
+v0807,in,med,AI safety funding prioritization
+v0808,out,low,larger language models critique draft; unclear
+v0809,in,high,model splintering and alignment

@@ -1,0 +1,31 @@
+item,label,confidence,reason
+v0810,in,low,AI risk discourse analysis
+v0811,out,high,scenario language for perception systems
+v0812,out,high,emotional support conversation
+v0813,out,med,DoD AI testing; not frontier risk
+v0814,out,med,explainable RL; no safety framing
+v0815,out,med,model identity verification; not safety
+v0816,out,med,verification for autonomous systems; classic safety engineering
+v0817,in,low,agent architecture identity essay; alignment-adjacent
+v0818,in,high,activation control versus probes for misbehavior
+v0819,out,high,meetup announcement
+v0820,in,med,reward modelling for RLHF alignment
+v0821,out,low,adversarial strategy anecdote
+v0822,out,high,bandit meta-learning
+v0823,out,med,socially responsible AI; fairness focus
+v0824,in,high,generality agency alignment trilemma
+v0825,in,low,LLM security backdoor causality analysis
+v0826,in,med,making superintelligence benevolent argument
+v0827,in,low,selection theorems modularity; Wentworth agenda
+v0828,out,high,FrameNet corpus
+v0829,out,high,effective altruism promotion
+v0830,in,high,debate safety and evidence law
+v0831,in,low,interpretability notation tool
+v0832,out,high,autonomous driving evaluation
+v0833,in,med,learning AI safety
+v0834,out,high,human-guided RL augmentation
+v0835,in,high,logical priors agent foundations
+v0836,out,high,driving RL
+v0837,in,low,mech interp puzzle
+v0838,out,med,LLM uncertainty quantification
+v0839,in,low,Rashomon ridge MATS interpretability

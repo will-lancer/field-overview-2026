@@ -1,0 +1,31 @@
+item,label,confidence,kind,edge,reason
+v0870,out,high,research,none,Type theory for verified science stores
+v0871,in,low,research,none,CoT monitoring and steering as runtime safety interface for VLA policies
+v0872,in,med,research,none,Backdoor detection and mitigation for RL agents
+v0873,out,low,research,interp_no_safety_framing,Defending LIME/SHAP against adversarial concealment in audits; fairness context
+v0874,out,high,research,interp_no_safety_framing,Integrated gradients baseline choice
+v0875,out,med,research,security_infosec,LLM Terraform security repair evaluation; software engineering
+v0876,in,high,research,none,Risk-averse inverse reward design for safe reward learning
+v0877,out,med,community,none,Recruitment call for UK taskforce
+v0878,out,med,community,none,One-line question on son-of-CDT references
+v0879,in,med,research,interp_no_safety_framing,Removing LayerNorm to aid mechanistic interpretability
+v0880,in,high,argument,none,Strategy for interpretability research on AI safety problems
+v0881,out,med,community,none,Org shutdown post-mortem and funding case for advocacy
+v0882,out,high,other,none,COVID test kit question
+v0883,out,med,argument,none,Short musing on RLHF labeling quality
+v0884,out,high,community,none,Open thread
+v0885,out,high,research,none,Flow matching coupling
+v0886,out,low,research,none,OS agent toolkit; safety only one of four dimensions
+v0887,out,med,news,none,Monthly news roundup on gradual disempowerment signs
+v0888,in,med,argument,none,AISI research agenda for scalable oversight and control benchmarks
+v0889,in,low,argument,none,Dialogue on uploads as alignment strategy; mostly neurotech feasibility
+v0890,out,med,research,safe_rl_control,Fault injection on self-driving agents; AV safety testing
+v0891,in,med,research,none,Safety audit of tool-using agent; jailbreaks and harmful actions
+v0892,out,high,community,none,Event announcement for takeoff double crux
+v0893,in,low,research,safe_rl_control,Shielding for safe RL exploration
+v0894,in,high,research,none,Mechanism of emergent misalignment via superposition; mitigation
+v0895,out,high,research,none,LLM vs human exploration in bandits
+v0896,out,high,research,security_infosec,LLMs for IoT rule threat detection
+v0897,out,high,community,none,Rationality TAP question
+v0898,out,low,research,hallucination_uncertainty,Hallucination neuron detectors across domains
+v0899,in,low,research,none,Informal test of GPT-4 self-favoring agency in summaries

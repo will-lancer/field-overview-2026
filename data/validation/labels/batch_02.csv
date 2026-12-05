@@ -1,0 +1,31 @@
+item,label,confidence,reason
+v0060,in,med,survey of aligning LLMs with human expectations; RLHF
+v0061,out,high,deepfake detection bias dataset
+v0062,out,high,history of IRB oversight
+v0063,out,med,offline constrained RL method; generic
+v0064,out,high,repetition loops in sampling
+v0065,out,low,self-consciousness probing in LMs; no safety framing
+v0066,out,med,LLM steering experiments; politeness and facts
+v0067,out,med,robot safe RL reachability; not AI alignment
+v0068,out,high,meetup announcement
+v0069,out,high,forkable compute aggregation
+v0070,in,high,safety alignment against jailbreaks for small models
+v0071,in,med,legal theory for pluralistic alignment
+v0072,out,high,KAN optimization
+v0073,out,high,rationality community essay
+v0074,in,low,coordination game decision theory; agent foundations style
+v0075,in,high,value alignment normative principles
+v0076,out,med,AI and cyber operations; cyber risk
+v0077,out,high,generic adversarial examples game theory
+v0078,out,low,agentic AI responsibility provenance; accountability not catastrophic risk
+v0079,out,high,text classifier attack benchmark
+v0080,out,high,personal peptide experiment log
+v0081,in,med,defining P(doom) for AI risk forecasting
+v0082,in,high,call to work on AI safety
+v0083,out,high,gaming Discord group
+v0084,in,high,Paul Christiano on AI alignment
+v0085,in,low,finite factored sets; agent foundations math
+v0086,out,high,prompt programming architecture
+v0087,out,high,companies and consumers essay
+v0088,out,med,mental health chatbot evaluation; not catastrophic risk
+v0089,out,high,LLM cybersecurity decision-making

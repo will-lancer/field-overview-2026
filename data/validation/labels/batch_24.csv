@@ -1,0 +1,31 @@
+item,label,confidence,reason
+v0720,in,high,goal-directedness and coherence of RL policies; alignment-relevant
+v0721,out,high,mobile GUI agent efficiency
+v0722,in,med,AI doom scenarios for communication
+v0723,out,med,generic explainability token attribution
+v0724,out,high,zeroth-order optimization
+v0725,out,med,copyright and memorization; passing alignment mention
+v0726,in,med,LLM safety detector for responses
+v0727,in,high,AGI safety lecture series
+v0728,out,high,telescope scheduling validation
+v0729,in,med,AGI timelines and risk discussion
+v0730,in,low,monitoring coding agents; control-flavoured tooling
+v0731,in,med,bias in appraising AI safety risk
+v0732,out,low,empty text; title about AGI possibility
+v0733,out,high,generalization theory
+v0734,out,med,personal agency rationality; not AI
+v0735,out,high,GANs
+v0736,in,med,AGI takeoff and elite governance parable
+v0737,out,low,backdoor attack on vision models; generic adversarial ML
+v0738,out,high,generic adversarial defence
+v0739,in,high,policy-makers handling AGI; risk forecasting
+v0740,in,high,honesty training for LLMs
+v0741,in,med,superintelligence takeover argument
+v0742,out,med,alignment Q&A chatbot tool; field-support not research
+v0743,out,high,synthetic image detection
+v0744,in,med,formal value alignment model
+v0745,out,med,preference learning for RL task; no safety framing
+v0746,out,high,agent self-evolution survey
+v0747,in,low,manipulation by AI in human-AI teaming; value misalignment
+v0748,out,med,model welfare concern about plugin
+v0749,out,high,PRC police budget

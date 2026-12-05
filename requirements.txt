@@ -1,0 +1,15 @@
+# Python 3.12. Everything the local scripts need (scraping, corpus build, statistics, figures).
+# The GPU steps (embeddings, UMAP, k-means sweep, video) run on Modal; their dependencies are
+# declared in the image definitions inside scripts/embed/ and scripts/video/.
+numpy
+scipy
+scikit-learn
+matplotlib
+wordcloud
+plotly
+networkx
+requests
+beautifulsoup4
+lxml
+openpyxl
+modal
