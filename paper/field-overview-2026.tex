@@ -102,7 +102,7 @@ The main findings of this paper can be roughly summarized as follows: AI safety 
 field has dramatically changed over time, historically focusing on agent foundations and alignment
 fundamentals, and in recent years being dominated by empirical, LLM-specific work. AI safety itself
 is growing astonishingly fast---the doubling time of the number of AI safety papers on the arXiv is
-$1.01$ years, in contrast with, for example, \verb|physics.hep-th|, which has a doubling time of $26.6$
+$1.01$ years, in contrast with, for example, \verb|hep-th|, which has a doubling time of $26.6$
 years. This dramatic growth is represented in various statistics, like the fact that $83\%$ of
 researchers publishing in 2025--2026 were first-time authors, and the fact that $92\%$ of all AI
 safety researchers have published fewer than five AI safety papers or blog posts. AI safety's
@@ -145,14 +145,16 @@ differentiate~\citep{Kuhn:1962,Price:1963,Mullins:1972}.
 
 However, there is still a ``privileged'' number of subareas in AI safety in some sense. For this we
 have to turn to a different metric: the adjusted Rand index (ARI). The ARI tells you how ``stable''
-the groupings of your $k$-means classification are. Its range is $0$ to $1$, and a score near one
-means that whenever you run $k$-means on random subsets of your data with $k$ fixed, the same groups
+the groupings of your $k$-means classification are. Its range is $0$ to $1$\footnote{Actually, the 
+ARI can be negative---its real range is $[-0.5, 1]$. However, one only reaches the lower ARI bound 
+if the groupings are adversarially chosen, so the usual effective range for the ARI is approximately $[0, 1]$.}, 
+and a score near one means that whenever you run $k$-means on random subsets of your data with $k$ fixed, the same groups
 form every time. That is, each publication gets grouped in with the same items every single time you
 run this classification. This is opposed to an ARI score near $0$, which means that the assignment
 of items to groups is essentially random. Since we can't rely on the silhouette score, or other
 metrics like the inertia\footnote{The usual way of determining $k$ is to plot the ``inertia'' of
 your classification and then pick $k$ at the ``elbow'' of your graph. However, our graph has no
-discernable elbow, and thus we have to turn to other metrics.}, we instead choose $k$ by computing the ARI for
+discernible elbow, and thus we have to turn to other metrics.}, we instead choose $k$ by computing the ARI for
 $k \in \{5, \ldots, 30\}$, and choosing the $k$-value with the highest ARI. This turned out to be
 $k = 9$. So, if one is to slice up AI safety into distinct clusters, $k = 9$ is likely the most
 accurate number.
@@ -438,7 +440,7 @@ The most important features of Fig.~\ref{fig:K3} are the facts that:
     \item Agent foundations went from $63\%$ of publications in 2015 to $2\%$ of publications in 2026,
     while at the same time, five empirical AI safety areas went from a combined $1\%$ in 2015 to $78\%$
     in 2026. Note that the publication rate of agent foundations actually remained approximately
-    constant from 2015--2026---everything else around it simply became much larger.
+    constant from 2015 to 2026---everything else around it simply became much larger.
     \item The breakout area of 2026 is agent safety \& AI control, going from $490$ items in 2025 to
       $1{,}982$ in 2026, a $4.0\times$ increase.
 \end{enumerate}
@@ -516,7 +518,7 @@ The entire field of AI safety has become primarily empirical over the past four 
 also affected LessWrong: the percentage of risk arguments from up to 2022 to 2025--2026 went from
 $43\%$ to $23\%$, and the percentage of agent foundations work went from $31\%$
 to $6\%$. Agent foundations as a subject moved from mostly living on the Alignment Forum ($54\%$ of
-its publications) to most living on LessWrong ($67\%$ of its publications).
+its publications) to mostly living on LessWrong ($67\%$ of its publications).
 
 \section{Methods}
 \label{sec:methods}
@@ -569,7 +571,7 @@ in this paper. More specifically, we did the following.
             unrelated sense (image-text alignment, sequence alignment); or any other non-safety ML
             or science.
         \end{quote}
-        Jev's accuracy was cross-checked with Opus's ratings, and we found good agreement
+        Jev's accuracy was cross-checked with Opus' ratings, and we found good agreement
         between the two (AUC $= 0.996$ on the arXiv). We added an additional line to the non-arXiv
         Jev prompt to exclude news articles and other journalistic pieces.
         \item \textbf{Deduplicate and fix author names.} We deduplicated the data and
@@ -595,7 +597,7 @@ in this paper. More specifically, we did the following.
         \item \textbf{Embed the publications as vectors using Jasper.} The Jasper
         embedder~\citep{Zhang:2024} takes in the string ``title [SEP] abstract'' for papers
         (``title [SEP] first $3{,}000$ characters'' for everything else), where [SEP] is a special
-        separation token, and embeds it as a vector in a $2048$-dimensional space. This embedder is the best small-model embedder we found, 
+        separation token, and embeds it as a vector in a $2{,}048$-dimensional space. This embedder is the best small-model embedder we found, 
         as shown in Sec.~\ref{ssec:verification}.
         \item \textbf{Cluster the data using $k$-means.} We used the $k$-means procedure to
         cluster the data ($10$ runs with independent seeds). We swept $k = 5, \ldots, 30$ to 
@@ -639,7 +641,7 @@ in this paper. More specifically, we did the following.
   \end{tabular}
   \caption{\textbf{Number of publications per source.} \emph{Main dataset}: every publication
     is classified by Jev. \emph{Kirchner 2022}: the counts in \citet{Kirchner:2022},
-    shown for scale. Kirchner et al. only used $k$-means analysis on the Alignment Forum posts, hand-picked arXiv papers, and
+    shown for scale. Kirchner et al.\ only used $k$-means analysis on the Alignment Forum posts, hand-picked arXiv papers, and
     Alignment Newsletter summaries.}
   \label{tab:sources}
 \end{table*}
@@ -704,7 +706,7 @@ purposefully chose to be conservative with our classification of AI safety paper
 try and reduce the amount of garbage in our dataset---this is a limitation of our analysis.
 
 We also varied each cutoff and recomputed our main results. The conclusions are mostly the same.
-The author statistics and the percentage of work from recent years barely change: for example,
+Most of our results barely change: for example,
 when we raise the arXiv cutoff to $0.9$ and the cutoff for everything else to $0.8$, the growth rate
 goes from $60\%$ to $59\%$ per year, the percentage of empirical work in 2026 goes from $78\%$ to $77\%$,
 and the percentage of first-time authors goes from $83\%$ to $85\%$. The most
@@ -740,7 +742,7 @@ Fig.~\ref{fig:T1T2}, where they come from the full replication dataset.
 We will finally note a few points of divergence with Kirchner et al.'s
 analysis~\citep{Kirchner:2022}. First,~\citet{Kirchner:2022} tested their AI safety 
 classifier against $1{,}000$ quantum physics papers to check its ability. We chose not to do
-this, as we thought it would tell us little about the accuracy of your classifier. We instead 
+this, as we thought it would tell us little about the accuracy of our classifier. We instead 
 tested against a blind sample from every score band of cs.AI, cs.LG, cs.CL and cs.CY papers and 
 LessWrong posts. Second,~\citet{Kirchner:2022} used a hand-picked list of papers in their dataset, 
 many of which are capabilities papers according to our classification (only $19\%$ of them
@@ -775,7 +777,7 @@ inaccurate.
 
 There are also a few smaller points to take note of: first, as stated previously, $k = 9$ was mostly
 a choice on our part. It was a motivated choice, but there are other coherent ways of dividing AI
-safety into subareas besides our own. Second, Opus' rankings of material have some amount of
+safety into subareas besides our own. Second, Opus' labels of material have some amount of
 irreducible inaccuracy. Opus' labels were cross-checked by the author on a blind random sample of
 $40$ items, and we found $70\%$ agreement between the two ($26$ of the $37$ items the author could decide).
 Most disagreements sit on the edges of the rubric rather than on clear cases: the author was
