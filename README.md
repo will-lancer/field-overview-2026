@@ -174,6 +174,9 @@ usernames have a name that the person gives themselves (the table with the evide
 found by language-model agents reading the person's own pages, and rerunning `resolve_handles_evidence.py`
 overwrites them, so keep a copy of the table before you do.
 
+The stability scores behind the choice of nine areas are in `data/embeddings/k_tests.csv` (one row per number of
+areas, for the Jasper and SPECTER embeddings). `modal run scripts/embed/modal_gpu.py --stage ktests` rebuilds it.
+
 ## License
 
 - **Code:** MIT (see [`LICENSE`](LICENSE)).
