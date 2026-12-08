@@ -194,7 +194,7 @@ AdamGleave,5,confirmed,Adam Gleave,name_shaped: equals a corpus author's name,,h
 flandry19,5,unknown,,,,https://www.lesswrong.com/users/flandry19
 mishka,5,unknown,,,,https://www.lesswrong.com/users/mishka
 RussellThor,5,probable,,,,https://www.lesswrong.com/users/russellthor
-RGRGRG,5,confirmed,Rick Goldstein,agent: Co-posted LW post names Rick Goldstein as mentor alongside the only listed authors Zephaniah Roe (mentee) and RGRGRG.,https://www.lesswrong.com/posts/pCJXa3DbEfGjcZAgZ/alternative-models-of-superposition,https://www.lesswrong.com/users/rgrgrg
+RGRGRG,5,probable,,,,https://www.lesswrong.com/users/rgrgrg
 TristanTrim,5,confirmed,Tristan Trim,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/tristantrim
 snewman,5,confirmed,Steve Newman,full_name: LessWrong profile,,https://www.lesswrong.com/users/snewman
 Sodium,5,pseudonym,,,,https://www.lesswrong.com/users/sodium
@@ -542,7 +542,7 @@ Narmeen,2,unknown,,,,https://www.lesswrong.com/users/narmeen
 alytose,2,confirmed,Soumyadeep Bose,full_name: LessWrong profile,,https://www.lesswrong.com/users/alytose
 hal2k,2,unknown,,,,https://www.lesswrong.com/users/hal2k
 aelwood,2,confirmed,Adam Elwood,full_name: LessWrong profile,,https://www.lesswrong.com/users/aelwood
-EQ,2,confirmed,Eli Qian,"agent: LW bio links eliqian.xyz, the personal site of Eli Qian.",https://eliqian.xyz,https://www.lesswrong.com/users/eq-1
+EQ,2,unknown,,,,https://www.lesswrong.com/users/eq-1
 CorrigibleAgent,2,unknown,,,,https://www.lesswrong.com/users/corrigibleagent
 Giles,2,confirmed,Giles Edkins,full_name: LessWrong profile,,https://www.lesswrong.com/users/giles
 viemccoy,2,confirmed,vie mccoy,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/viemccoy
