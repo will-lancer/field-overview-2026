@@ -781,8 +781,15 @@ we used the Jasper embedder, $k = 9$ for $k$-means, and the Jev classifier.
 \label{ssec:limitations}
 
 It's important to clearly state the limitations of our overview. The first, and most relevant one,
-is that our classification of what counts as ``AI safety'' is inherently lossy and biased, and thus
-should be taken with a grain of salt. Namely, in this paper, we did not consider capabilities work
+is that the quality of the publications in our analysis isn't measured. An inconsequential blog post 
+is counted the same as a massively influential arXiv paper. Indeed, a counting-based analysis inherently 
+rewards popularity more than depth. While this is a problem, we don't believe it is a massive one. Subjects 
+are popular usually because people are excited about them, and that typically only occurs when people get
+interesting results. So while ranking things by popularity is lossy and imprecise, it's not entirely
+inaccurate.
+
+The next biggest point is that our classification of what counts as ``AI safety'' is inherently lossy 
+and biased, and thus should be taken with a grain of salt. Namely, in this paper, we did not consider capabilities work
 that led to safety improvements as ``AI safety,'' and we excluded model welfare, infosec and
 model-weight security, generic fairness and bias work, privacy, AI ethics with no link to
 catastrophic or alignment risk, and news and community posts. We also chose to take a conservative
@@ -792,14 +799,8 @@ AI safety papers in exchange for a cleaner dataset. This choice, while chosen to
 beneficial, missed a small number of key papers in AI safety, like \emph{Toy Models of
 Superposition}~\citep{Elhage:2022} and \emph{Logical Induction}~\citep{Garrabrant:2016}. It is the
 best choice we found, as it ranks items almost identically to Opus, but its scope is nonetheless
-limited.
-
-The next biggest point is that quality isn't measured. An inconsequential paper is counted the same
-as a massively influential one. Indeed, a counting-based analysis inherently rewards popularity more
-than depth. While this is a problem, we don't believe it is a massive one. Subjects are popular
-usually because people are excited about them, and that typically only occurs when people get
-interesting results. So while ranking things by popularity is lossy and imprecise, it's not entirely
-inaccurate.
+limited. This conservative choice of cutoff doesn't actually affect our final conclusions, as
+was shown in Sec.~\ref{ssec:verification}.
 
 There are also a few smaller points to take note of: first, as stated previously, $k = 9$ was partially 
 a choice on our part. It was a motivated choice, but there are other coherent ways of dividing AI
