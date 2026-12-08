@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this dataset or code, please cite the paper."
+title: "An Unsupervised Analysis of AI Safety Research"
+type: dataset
+authors:
+  - family-names: Lancer
+    given-names: Will
+    affiliation: Cambridge Alignment Theory
+date-released: 2026-12-05
+repository-code: "https://github.com/will-lancer/field-overview-2026"
+url: "https://huggingface.co/datasets/wlancer/ai-safety-research-2026"
+license: MIT
+keywords:
+  - AI safety
+  - AI alignment
+  - scientometrics
+  - dataset
+preferred-citation:
+  type: unpublished
+  title: "An Unsupervised Analysis of AI Safety Research"
+  authors:
+    - family-names: Lancer
+      given-names: Will
+  year: 2026
+  url: "https://github.com/will-lancer/field-overview-2026"

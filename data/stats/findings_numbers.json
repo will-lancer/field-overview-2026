@@ -379,9 +379,9 @@
   "2026": "8. Agent safety & AI control"
  },
  "authors": {
-  "distinct": 36870,
-  "share_lt5": 0.916,
-  "share_1": 0.654,
+  "distinct": 36694,
+  "share_lt5": 0.915,
+  "share_1": 0.653,
   "n_ge60": 29,
   "max": 480,
   "top15": [
@@ -476,11 +476,11 @@
     18
    ],
    [
-    "Xuanjing Huang",
+    "Qi Zhang",
     16
    ],
    [
-    "Qi Zhang",
+    "Xuanjing Huang",
     16
    ],
    [

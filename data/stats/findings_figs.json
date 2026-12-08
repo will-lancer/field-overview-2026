@@ -603,19 +603,19 @@
  },
  "h6_overlap": {
   "Up to 2022": {
-   "forum_only": 825,
-   "both": 74,
-   "arxiv_only": 1639
+   "forum_only": 813,
+   "both": 84,
+   "arxiv_only": 1629
   },
   "2023–24": {
-   "forum_only": 1011,
-   "both": 240,
-   "arxiv_only": 9098
+   "forum_only": 969,
+   "both": 281,
+   "arxiv_only": 9057
   },
   "2025–26": {
-   "forum_only": 1781,
-   "both": 558,
-   "arxiv_only": 27184
+   "forum_only": 1668,
+   "both": 671,
+   "arxiv_only": 27070
   }
  },
  "h7_forums_per_year": {
@@ -661,9 +661,9 @@
  },
  "h8_items_with_early_author_2025_26": {
   "All": [
-   3243,
+   3271,
    13769,
-   0.236
+   0.238
   ],
   "Alignment Forum": [
    361,
@@ -671,19 +671,19 @@
    0.711
   ],
   "LessWrong": [
-   941,
+   948,
    3359,
-   0.28
+   0.282
   ],
   "Blogs & podcasts": [
-   52,
+   53,
    489,
-   0.106
+   0.108
   ],
   "arXiv": [
-   1889,
+   1909,
    9413,
-   0.201
+   0.203
   ]
  }
 }

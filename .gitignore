@@ -2,12 +2,13 @@ __pycache__/
 .DS_Store
 .env
 
-# Larger than GitHub's 100 MB file limit (see "Data" in the README)
+# Scraped text and embeddings: on Hugging Face, not in git (see "What is in data/" in the README)
+data/raw/
 data/corpus/corpus.jsonl
 data/corpus/corpus_v1forums.jsonl
-data/raw/arxiv_sweep/records.jsonl
-data/raw/lesswrong/posts.jsonl
 data/embeddings/emb_jasper.npy
+data/embeddings/emb_specter.npy
+data/embeddings/emb_specter2.npy
 
 # System fonts used for the figures and the video; not redistributable
 data/video/fonts/
@@ -20,3 +21,13 @@ paper/*.fls
 paper/*.log
 paper/*.out
 paper/*.synctex.gz
+
+# Working files of the username matching (scraped profiles and unconfirmed leads); the result is
+# data/corpus/author_handles_resolved.csv
+data/corpus/author_handles_profiles.jsonl
+data/corpus/author_handles_unresolved.jsonl
+data/corpus/author_handles_arxiv_cache.json
+data/corpus/author_handles_github_cache.json
+
+# Raw labels of the k-means stability fits; the summary is data/embeddings/k_tests.csv
+data/embeddings/ktests/

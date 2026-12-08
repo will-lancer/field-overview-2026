@@ -56,7 +56,7 @@ work, like LLM evals, jailbreak mitigation, and mech interp (with empirical work
 2026 publications). Third, almost all AI safety authors are new, with $83\%$ of 2025--2026 authors having no
 previous AI safety publications, and $92\%$ of all authors publishing fewer than five papers. And
 fourth, the AI safety community shifted from mostly publishing on forums to publishing
-on the arXiv---additionally, the forum of choice shifted from the Alignment
+on the arXiv ($70\%$ of 2026 publications)---additionally, the forum of choice shifted from the Alignment
 Forum up to 2021, to LessWrong in 2022 and beyond.
 
 \end{abstract}\end{minipage}\end{center}
@@ -92,31 +92,31 @@ in conjunction with mounting empirical
 evidence~\citep{Langosco:2022,Perez:2022,Scheurer:2023,Hubinger:2024,Greenblatt:2024,Meinke:2024,Betley:2025},
 indicates that extremely capable AI poses an existential threat to humanity if not aligned 
 properly to human values~\citep{CAIS:2023,Ord:2020,Hendrycks:2023,Bengio:2024,Grace:2024,Bengio:2025}. This
-possibility has prompted large-scale concern, and is one of the main drivers of the AI safety
+possibility has prompted large-scale concern, and is likely one of the main drivers of the AI safety
 industry's rapid growth~\citep{Hilton:2022,McAleese:2022}. It has also driven large amounts of
 philanthropic funding into the industry to help mitigate these
 threats~\citep{McAleese:2023,OpenPhil:grants}.
 
 
 The main findings of this paper can be roughly summarized as follows: AI safety is approximately a continuum of sub-subjects, with the most natural number of distinct sub-subjects being nine. The emphasis of the
-field has dramatically changed over time, historically focusing on agent foundations and alignment
-fundamentals, and in recent years being dominated by empirical, LLM-specific work. AI safety itself
-is growing astonishingly fast---the doubling time of the number of AI safety papers on the arXiv is
+field has dramatically changed over time, historically focusing on agent foundations and decision
+theory ($63\%$ of publications in 2015), and in recent years being dominated by empirical, LLM-specific work ($78\%$ of publications in 2026). 
+AI safety itself is growing astonishingly fast---the doubling time of the number of AI safety papers on the arXiv is
 $1.01$ years, in contrast with, for example, \verb|hep-th|, which has a doubling time of $26.6$
 years. This dramatic growth is represented in various statistics, like the fact that $83\%$ of
 researchers publishing in 2025--2026 were first-time authors, and the fact that $92\%$ of all AI
-safety researchers have published fewer than five AI safety papers or blog posts. AI safety's
-proliferation manifests primarily on the arXiv and LessWrong\footnote{LessWrong is a free public
+safety researchers have published fewer than five AI safety publications. AI safety's
+proliferation manifests primarily on the arXiv and LessWrong,\footnote{LessWrong is a free public
 forum where users post their writing and comment on each other's posts. It is primarily focused on
 the subjects of rationality, AI safety, philosophy, and forecasting. One of its sister sites, the
 Alignment Forum, is a similar website dedicated entirely to AI alignment, and its posts are
-frequently cross-posted to LessWrong.}, with $70\%$ of the field's publications being posted to the arXiv in
-2026. The emphasis on LessWrong is in contrast to previous years, when the main site to publish
-research besides the arXiv was the Alignment Forum, which is now rarely used. This transition to
-LessWrong is reflected in its posting statistics, where AI safety has gone from about $5\%$ of its
-posts in 2019--2021 to $36\%$ in 2026. LessWrong and the arXiv have minimal cross-pollination, with
-only $2.0\%$ of arXiv authors also posting on the forums, yet $24\%$ of forum authors submitting
-papers to the arXiv.
+frequently cross-posted to LessWrong.} with $70\%$ of the field's publications being posted to the arXiv in
+2026, and $25\%$ to LessWrong in the same time period. The emphasis on LessWrong is in contrast to 
+previous years, when the main site to publish research besides the arXiv was the Alignment Forum, 
+which is now rarely used ($1.8\%$ of publications in 2026). This transition to LessWrong is reflected 
+in its posting statistics, where AI safety has gone from about $15\%$ of its posts in 2019--2021 to 
+$37\%$ in 2026. LessWrong and the arXiv have minimal cross-pollination, with only $2.4\%$ of arXiv 
+authors also posting on the forums, yet $29\%$ of forum authors submitting papers to the arXiv.
 
 \section{Results}
 \label{sec:results}
@@ -137,7 +137,7 @@ division then it should be $k = 9$. This means the following: in unsupervised an
 $1$. Values near $1$ mean that items tightly cluster into distinct regions, while values near zero
 mean that items are as close to adjacent clusters as they are to their designated cluster---that is,
 the subject is ``continuous'' in some sense. For our analysis of AI safety papers and blog posts, we
-found a silhouette score of $0.068$. This is weak evidence of the idea that there are no hard
+found a silhouette score of $0.069$. This is weak evidence of the idea that there are no hard
 boundaries in AI safety, but it does give some numerical verification of the commonly held belief that
 AI safety is ``pre-paradigmatic'' \citep{Kuhn:1962,Shimi:2021,zeshen:2022}. This might be due to the
 fact that, historically, young fields lack sharp dividing lines until they grow large enough to
@@ -145,19 +145,22 @@ differentiate~\citep{Kuhn:1962,Price:1963,Mullins:1972}.
 
 However, there is still a ``privileged'' number of subareas in AI safety in some sense. For this we
 have to turn to a different metric: the adjusted Rand index (ARI). The ARI tells you how ``stable''
-the groupings of your $k$-means classification are. Its range is $0$ to $1$\footnote{Actually, the 
+the groupings of your $k$-means classification are. Its range is $0$ to $1$,\footnote{Actually, the 
 ARI can be negative---its real range is $[-0.5, 1]$. However, one only reaches the lower ARI bound 
-if the groupings are adversarially chosen, so the usual effective range for the ARI is approximately $[0, 1]$.}, 
+if the groupings are adversarially chosen, so the usual effective range for the ARI is approximately $[0, 1]$.}
 and a score near one means that whenever you run $k$-means on random subsets of your data with $k$ fixed, the same groups
 form every time. That is, each publication gets grouped in with the same items every single time you
 run this classification. This is opposed to an ARI score near $0$, which means that the assignment
 of items to groups is essentially random. Since we can't rely on the silhouette score, or other
-metrics like the inertia\footnote{The usual way of determining $k$ is to plot the ``inertia'' of
+metrics like the inertia,\footnote{The usual way of determining $k$ is to plot the ``inertia'' of
 your classification and then pick $k$ at the ``elbow'' of your graph. However, our graph has no
-discernible elbow, and thus we have to turn to other metrics.}, we instead choose $k$ by computing the ARI for
-$k \in \{5, \ldots, 30\}$, and choosing the $k$-value with the highest ARI. This turned out to be
-$k = 9$. So, if one is to slice up AI safety into distinct clusters, $k = 9$ is likely the most
-accurate number.
+discernible elbow, and thus we have to turn to other metrics.} we instead choose $k$ by computing the ARI for
+$k \in \{2, \ldots, 30\}$. The ARI is highest for the smallest values of $k$ and falls as $k$
+grows. This is to be expected, and happens for almost any dataset. Therefore, we stick to the standard
+practice of looking for a local maximum in the ARI to choose $k$. Such a maximum only occurs at $k = 9$.
+The ARI score at $k = 9$ is $0.91$, while the ARI scores at $k = 8$ and $k = 10$ are $0.81$
+and $0.81$, respectively. Thus, if one is to slice up AI safety into discrete clusters, $k = 9$
+is likely the most principled way to do this.
 
 Now to broadly frame the rest of this discussion. AI safety \emph{research} is broadly divided into
 \emph{technical work} and \emph{policy work}. Technical work is concerned with trying to make AI
@@ -300,7 +303,7 @@ analysis (Figs.~\ref{fig:K2} and~\ref{fig:M1}).
     robust defenses against these kinds of failure modes. Some more general classes of jailbreaks and
     adversarial attacks are prompt injections~\citep{Greshake:2023}, fine-tuning
     attacks~\citep{Qi:2023a}, backdoors~\citep{Hubinger:2024}, multimodal attacks~\citep{Qi:2023b},
-    and ablations~\citep{Arditi:2024}. This is now the largest area of AI safety, being $18\%$ of the
+    and ablations~\citep{Arditi:2024}. This is the largest area of AI safety overall, being $18\%$ of the
     field, and was the most popular AI safety area in 2024 and 2025---this is in sharp contrast to
     its beginnings, where it only composed $1\%$ of publications in 2020.
     \item \textbf{Agent safety \& AI control}. This area of research aims to keep AI agents safe
@@ -341,7 +344,7 @@ while also having multiple authors publishing $>100$ times.
   \includegraphics[width=\textwidth]{figures/K1_fig1_kstyle.pdf}
   \caption{\textbf{Publication venue and authorship data of AI safety over time.} 
     (a) Publications per year, sorted by publication venue. (b) Histogram of publications
-    per researcher (log scale for publication count). (c) Researchers per article, sorted
+    per researcher (log scale for the number of researchers). (c) Researchers per article, sorted
     by publication venue (log $y$).}
   \label{fig:K1}
   \vspace{1em}
@@ -362,11 +365,11 @@ while also having multiple authors publishing $>100$ times.
   \label{fig:C2}
 \end{figure*}
 
-In 2022, there were $1{,}238$ distinct authors publishing in AI safety. In 2026, there are $21{,}019$. This
+In 2022, there were $1{,}234$ distinct authors publishing in AI safety. In 2026, there are $20{,}953$. This
 constitutes a $17\times$ growth in authorship over the past four years. This is
 clearly extremely high. There are a few interesting properties of the current authorship body to take note of.
 First, the field has biased itself toward collaboration, going from $22\%$ of items having multiple authors
-in 2022 to $67\%$ in 2026. Second, \textbf{most authors are new}---$83\%$ of the 2025--2026
+in 2022 to $65\%$ in 2026. Second, \textbf{most authors are new}---$83\%$ of the 2025--2026
 authors are first-time publishers (Fig.~\ref{fig:C2}). The rate of first-time authorship varies
 from subject to subject: the lowest new-authorship rate is $64\%$ in risk arguments, and the highest
 is $88\%$ in LLM evals. In the language of population
@@ -387,8 +390,8 @@ forum sites (e.g., LessWrong and the Alignment Forum), with $88\%$ of forum post
 single-authored. This is in contrast to the arXiv, where $90\%$ of papers are multi-authored.
 
 Finally, the longevity of authors in AI safety is relatively normal, but their area of publication
-has historically changed: $56\%$ of the $475$ authors that had published at least three items up to 2022 published again
-in 2025--2026. However, only $29\%$ of the $173$ authors who published at least three items in both periods kept
+has historically changed: $56\%$ of the $477$ authors that had published at least three items up to 2022 published again
+in 2025--2026. However, only $30\%$ of the $175$ authors who published at least three items in both periods kept
 publishing in their 2022 main area. The largest transitions were from research agendas to governance
 ($36\%$ of the agendas authors) and from agent foundations to governance ($25\%$ of the agent
 foundations authors). Only $4/40$ of the early agent foundations authors still have it as their main area.
@@ -451,6 +454,7 @@ in 2022 to $5.5\%$ in 2026---it outgrew standard ML work by around $13\times$. F
 \textbf{one of the most interesting statistics of all}: the doubling time of
 the number of arXiv safety papers is $1.01$ years, and the doubling time
 of AI safety LessWrong and Alignment Forum posts is $2.31$ years (Fig.~\ref{fig:S1}).
+The doubling time of AI safety on LessWrong alone is $1.38$ years.
 
 \begin{figure*}[!tp]
   \centering
@@ -465,9 +469,14 @@ of AI safety LessWrong and Alignment Forum posts is $2.31$ years (Fig.~\ref{fig:
 
 The two main venues to publish AI safety research are the arXiv and LessWrong,
 with $82\%$ of all articles being published on these two sites ($52\%$ arXiv, $30\%$ LessWrong).
-The two communities usually don't mix, with only $2.0\%$ of authors that post to the arXiv 
+The two communities usually don't mix, with only $2.4\%$ of authors that post to the arXiv 
 for AI safety in 2025--2026 publishing on the forums as well. 
-In reverse, $24\%$ of forum authors publish on the arXiv.
+In reverse, $29\%$ of forum authors publish on the arXiv.
+Both of the numbers above are actually lower bounds. 
+This is because our matching of forum usernames to author
+names (cf. step 1d in Sec.~\ref{ssec:pipeline}) is imperfect, 
+and thus we likely missed a number of authors in this mapping,
+thus artificially decreasing the numbers above.
 
 The arXiv is the dominant AI safety publication venue (Fig.~\ref{fig:H3}). Starting from $14\%$ in 2022, the arXiv now
 hosts $70\%$ of the publications in AI safety in 2026, with the current rate of publication being
@@ -483,8 +492,9 @@ around $663$ per month.
 \end{figure*}
 
 As far as forums go, from $\sim$2022 to 2026, we saw LessWrong become the premier place to discuss
-AI safety, with the Alignment Forum falling out of fashion. In 2022, AI safety was only $18\%$ of that year's
-LessWrong posts, and this number jumped to $36\%$ in 2026. The current rate is around $324$ posts per month on LessWrong. On the other hand, the Alignment Forum only has around $14$ posts per
+AI safety, with the Alignment Forum falling out of fashion. In 2022, AI safety was only $26\%$ of that year's
+LessWrong posts, and this number jumped to $37\%$ in 2026. Here we count Alignment Forum
+posts as LessWrong posts, since every Alignment Forum post also appears on LessWrong. The current rate is around $324$ posts per month on LessWrong. On the other hand, the Alignment Forum only has around $14$ posts per
 month. This is a substantial drop from its earlier rate of $44$ per month in 2023, especially when you
 account for the massive growth of the field. The Alignment Forum
 went from $36\%$ of the field's posts in 2022 to only $1.8\%$ in 2026.
@@ -518,7 +528,7 @@ The entire field of AI safety has become primarily empirical over the past four 
 also affected LessWrong: the percentage of risk arguments from up to 2022 to 2025--2026 went from
 $43\%$ to $23\%$, and the percentage of agent foundations work went from $31\%$
 to $6\%$. Agent foundations as a subject moved from mostly living on the Alignment Forum ($54\%$ of
-its publications) to mostly living on LessWrong ($67\%$ of its publications).
+its publications) to mostly living on LessWrong ($68\%$ of its publications).
 
 \section{Methods}
 \label{sec:methods}
@@ -536,7 +546,7 @@ in this paper. More specifically, we did the following.
     \item \textbf{Build the corpus.}
     \begin{enumerate}
         \item \textbf{Implement a Nov.\ 30 cutoff to normalize the end publication time.}
-        All scraping was done on Dec.\ 2, 2026---the items published since then
+        All scraping was done on Dec.\ 2, 2026---the items published since the cutoff
         are recognized to be a small limitation of this overview.
         \item \textbf{Scrape the raw data.} We scraped every publication off of the Alignment Forum,
         LessWrong, arXiv's $\{$cs.AI, cs.LG, cs.CL, cs.CY$\}$, curated lists (e.g., the Shallow
@@ -546,7 +556,7 @@ in this paper. More specifically, we did the following.
         and governance blogs listed in Sec.~\ref{ssec:locations}, along with the 80,000 Hours podcast
         and blog posts, and the Alignment Newsletter. (Figure~\ref{fig:H7} excludes the Alignment Newsletter
         from ``blogs and podcasts.'')
-        \item \textbf{Classify the raw data to get AI safety papers.} We used the Jev classifier to
+        \item \textbf{Classify the raw data to get AI safety papers.} We used the Jev classifier~\citep{TypeSafe:Jev} to
         categorize the raw data as AI safety vs.\ non-AI safety work. We chose a confidence level of
         $0.8$ for the arXiv and $0.65$ for everything else (e.g., LessWrong), as this best balanced
         both recall and precision (see Fig.~\ref{fig:X2}). The Jev prompt is listed here for
@@ -571,12 +581,17 @@ in this paper. More specifically, we did the following.
             unrelated sense (image-text alignment, sequence alignment); or any other non-safety ML
             or science.
         \end{quote}
-        Jev's accuracy was cross-checked with Opus' ratings, and we found good agreement
+        Jev's accuracy was cross-checked with Opus 5.5's ratings, and we found good agreement
         between the two (AUC $= 0.996$ on the arXiv). We added an additional line to the non-arXiv
         Jev prompt to exclude news articles and other journalistic pieces.
         \item \textbf{Deduplicate and fix author names.} We deduplicated the data and
         mapped usernames to author names for sites like LessWrong (e.g., \verb|evhub|
-        $\xlongrightarrow{}$ Evan Hubinger). Note that, to preserve
+        $\xlongrightarrow{}$ Evan Hubinger). We only matched a username to a name when its owner
+        gives the name themselves: on their forum profile, on a website or GitHub account that
+        they link, or as an author of a paper that their own post presents. This matched $656$ of
+        the $1{,}570$ usernames, which wrote two-thirds of the posts published under a username.
+        The other usernames are kept as they are. Most of them have a single post, and $68$ are
+        deliberate pseudonyms. Note that, to preserve
         the numbers of blog posts vs.\ papers, we did not count a paper's associated blog
         post as a ``duplicate'' when considering statistics like posting rate for LessWrong
         vs.\ the arXiv, but we did exclude the blog posts from our data for questions like 
@@ -600,7 +615,7 @@ in this paper. More specifically, we did the following.
         separation token, and embeds it as a vector in a $2{,}048$-dimensional space. This embedder is the best small-model embedder we found, 
         as shown in Sec.~\ref{ssec:verification}.
         \item \textbf{Cluster the data using $k$-means.} We used the $k$-means procedure to
-        cluster the data ($10$ runs with independent seeds). We swept $k = 5, \ldots, 30$ to 
+        cluster the data ($10$ runs with independent seeds). We swept $k = 2, \ldots, 30$ to 
         find the most accurate value of $k$, and by the ARI criterion referenced earlier,
         deduced that $k = 9$ is the most accurate.
         \item \textbf{Run various analyses on the data to draw inferences from it.}
@@ -686,6 +701,11 @@ the probability cutoff. For reference, Jev is a classifier that outputs a probab
 binary classification---in our case, it was a distribution over the statement, ``This paper or post
 is AI alignment / AI safety research,'' being true or false. We chose the cutoff probability to best
 balance precision and recall, as shown in Fig.~\ref{fig:X2}.
+Jev is not perfect at these cutoffs. For arXiv papers from 2024 onward, $82\%$ of the papers
+that Jev keeps are AI safety according to Opus (the precision), and Jev keeps $82\%$ of the papers
+that Opus calls AI safety (the recall). For arXiv papers before 2024, the precision is $65\%$ and
+the recall is $53\%$. The AUC is high mostly because the arXiv is full of ordinary machine learning
+papers, which are easy to reject.
 
 \begin{figure}[!tb]
   \centering
@@ -714,11 +734,17 @@ sensitive result is the split between the arXiv and the forums, which depends
 on how strict the arXiv cutoff is relative to the cutoff for everything else.
 Concretely, raising the arXiv cutoff from $0.8$ to $0.9$, and leaving the other
 cutoff the same ($0.65$), lowers the arXiv's percentage of 2026
-publications from $70\%$ to $60\%$ (and its growth rate from $60\%$ to $53\%$ per year).
+publications from $70\%$ to $60\%$ (and the field's growth rate from $60\%$ to $53\%$ per year).
 
 Finally, the choice of $k$ in $k$-means. As discussed in Sec.~\ref{ssec:subject-areas},
 the metrics of silhouette score and inertia were uninformative for our data, so
-we instead chose $k$ to maximize the adjusted Rand index. This turned out to be
+we instead chose $k$ using the adjusted Rand index. For each $k$ from $2$ to $30$, we ran
+$k$-means on $100$ random subsets of the data ($80\%$ of the publications each) and averaged the ARI
+over every pair of runs. The ARI falls steadily as $k$ grows, from $0.98$ at $k = 2$ to $0.61$ at
+$k = 30$, with one exception: $k = 9$ scores $0.91$, while $k = 8$ and $k = 10$ both score $0.81$.
+The same peak shows up when we run $k$-means on two halves of the data that share no publications,
+and when we use the SPECTER embedder instead of Jasper (where $k = 9$ and $k = 10$ are the most
+stable values above $k = 4$). We therefore chose
 $k = 9$, in contrast to Kirchner et al.'s $k = 5$.
 
 The main independent check on our data was
@@ -794,6 +820,17 @@ alignment industry. Fourth, we did not scrape every place where AI safety work a
 the EA Forum (its API blocks automated access), conference papers that never appear on the arXiv
 (e.g., OpenReview-only workshop papers), journals, personal blogs and Substacks, and social media.
 arXiv papers outside cs.AI, cs.LG, cs.CL and cs.CY only entered our dataset if they were cross-listed to one of these areas or appeared on a curated list.
+Fifth, our author identification isn't perfect. Different 
+researchers with the same name are counted as one person. For example, our dataset has $75$ publications by
+``Yang Liu,'' which is very likely the work of several people. This inflates a few entries of
+Table~\ref{tab:top-authors} and the number of authors with $\geq 60$ publications. In the other
+direction, a forum author whose username we could not match to a real name is counted separately
+from the same person on the arXiv, which lowers our numbers for how much the forum and arXiv
+communities mix, and additionally lowers the publication count of the author in question. Sixth, 
+Jev misses more of the early arXiv papers than the recent ones: it finds
+about half of the AI safety papers from before 2024 and about $80\%$ after 2024. So
+the arXiv's percentage of publications in the early years is actually higher than we
+are reporting.
 
 \section{Conclusion}
 \label{sec:conclusion}

@@ -4,12 +4,14 @@ Usage (from field-overview-2026/):
   modal run scripts/embed/modal_gpu.py --stage embed     # 3 embeddings in parallel (H100)
   modal run scripts/embed/modal_gpu.py --stage sweep     # bake-off, then UMAP and k-means sweeps fanned out (L4)
   modal run scripts/embed/modal_gpu.py --stage all
+  modal run scripts/embed/modal_gpu.py --stage stability # k-means stability, 50 subsample fits per k (L4)
+  modal run scripts/embed/modal_gpu.py --stage ktests    # every test of k (100 fits each, k = 2..30, Jasper and SPECTER)
   modal run scripts/embed/modal_gpu.py --stage final     # final k-means (k = 5, 9), both corpus versions
   modal run scripts/embed/modal_gpu.py --stage maps      # UMAP 2D/3D (nn 250), HDBSCAN check, 2022 SPECTER replication
   modal run scripts/embed/modal_gpu.py --stage replication   # only the 2022 SPECTER replication
 Input:  data/embeddings/embed_input.jsonl.gz (28,948 union items), uploaded to the Modal volume "field-overview-2026".
 Output: data/embeddings/ (emb_*.npy fp16, L2-normalized; uids.json; bakeoff.json; umap_sweep.csv;
-        kmeans_sweep.csv; umap2d_*.npy for seed 0).
+        kmeans_sweep.csv; kmeans_stability.csv; k_tests.csv; ktests/*.npz; umap2d_*.npy for seed 0).
 """
 import json
 import pathlib
@@ -190,6 +192,158 @@ def kmeans_k(win, k):
 
 
 @app.function(image=cu_image, gpu="L4", volumes=VOLS, timeout=3600)
+def kmeans_stability(win, k, runs=50):
+    """`runs` fits on 80% subsamples; pairwise ARI on shared points, with a 95% CI of the mean (bootstrap over fits)."""
+    import cuml
+    import numpy as np
+    from sklearn.metrics import adjusted_rand_score
+    X = _X(win)
+    n = len(X)
+    rng = np.random.default_rng(2)
+    labs = []
+    for i in range(runs):
+        s = np.sort(rng.choice(n, int(0.8 * n), replace=False))
+        m = cuml.KMeans(n_clusters=k, random_state=i + 1, n_init=3).fit(X[s])
+        L = np.full(n, -1)
+        L[s] = np.asarray(m.labels_.get() if hasattr(m.labels_, "get") else m.labels_)
+        labs.append(L)
+    A = np.full((runs, runs), np.nan)
+    for a in range(runs):
+        for b in range(a + 1, runs):
+            sh = (labs[a] >= 0) & (labs[b] >= 0)
+            A[a, b] = A[b, a] = adjusted_rand_score(labs[a][sh], labs[b][sh])
+    boot = np.random.default_rng(0)
+    means = []
+    for _ in range(1000):
+        idx = boot.choice(runs, runs)
+        means.append(np.nanmean(A[np.ix_(idx, idx)]))  # a fit paired with itself is nan, so it drops out
+    return {"embedding": win, "k": k, "runs": runs, "n": n, "ari_mean": float(np.nanmean(A)),
+            "ari_min": float(np.nanmin(A)), "ari_ci95_lo": float(np.percentile(means, 2.5)),
+            "ari_ci95_hi": float(np.percentile(means, 97.5))}
+
+
+def _null(X, seed=0):
+    """Structureless reference data: one Gaussian with the mean and covariance of X (in X's principal axes, which
+    is the same thing for k-means). Any 'stability' k-means shows here comes from the shape of the cloud alone."""
+    import numpy as np
+    Xc = X - X.mean(0)
+    w = np.clip(np.linalg.eigvalsh((Xc.T @ Xc).astype(np.float64) / len(X)), 0, None)
+    return (np.random.default_rng(seed).standard_normal(X.shape) * np.sqrt(w)).astype(np.float32)
+
+
+@app.function(image=cu_image, gpu="L4", volumes=VOLS, timeout=7200)
+def k_tests(emb, k, runs=100):
+    """Every test of k we run, for one embedding and one k. All agreement scores are adjusted Rand indices (ARI).
+    sub3 / sub10: `runs` fits on random 80% subsamples (n_init 3 / 10), all pairs compared on shared points.
+    split: `runs` random splits into two halves; fit each half (n_init 10), label half B by the nearest centre of
+           half A, compare with half B's own fit. No item is shared between the two fits.
+    seed: `runs` fits on all the data with one initialisation each (different seeds), all pairs compared.
+    null3: as sub3 (50 fits) on structureless Gaussian data with the same covariance.
+    best: the lowest-inertia fit on all the data (n_init 20): inertia, silhouette (cosine, all items), Calinski-
+          Harabasz and Davies-Bouldin. Labels of the seed, sub10 and best fits are saved to the volume."""
+    import time
+    import cuml
+    import numpy as np
+    from sklearn.metrics import (adjusted_mutual_info_score, adjusted_rand_score, calinski_harabasz_score,
+                                 davies_bouldin_score, silhouette_score)
+    t0 = time.time()
+    vol.reload()
+    rows = _rows()
+    E = np.load(f"/vol/out/emb_{emb}.npy").astype(np.float32)
+    assert len(E) == len(rows), (len(E), len(rows))
+    X = np.ascontiguousarray(E[np.array([r["in_jev"] for r in rows])])
+    n = len(X)
+    get = lambda a: np.asarray(a.get() if hasattr(a, "get") else a)
+    fit = lambda D, seed, ni: cuml.KMeans(n_clusters=k, random_state=seed, n_init=ni).fit(D)
+
+    def pairs(labs, tag, out, n_boot=1000):
+        """Mean pairwise ARI over fits (on items both fits labelled), with a bootstrap-over-fits 95% CI."""
+        R = len(labs)
+        A = np.full((R, R), np.nan)
+        for a in range(R):
+            for b in range(a + 1, R):
+                sh = (labs[a] >= 0) & (labs[b] >= 0)
+                A[a, b] = A[b, a] = adjusted_rand_score(labs[a][sh], labs[b][sh])
+        boot = np.random.default_rng(0)
+        means = []
+        for _ in range(n_boot):
+            idx = boot.choice(R, R)
+            means.append(np.nanmean(A[np.ix_(idx, idx)]))  # a fit paired with itself is nan, so it drops out
+        v = A[np.triu_indices(R, 1)]
+        out.update({f"{tag}_mean": float(v.mean()), f"{tag}_median": float(np.median(v)), f"{tag}_min": float(v.min()),
+                    f"{tag}_lo": float(np.percentile(means, 2.5)), f"{tag}_hi": float(np.percentile(means, 97.5)),
+                    f"{tag}_frac_above_0.9": float((v > 0.9).mean())})
+        return A
+
+    def subsample(D, ni, R, seed):
+        rng = np.random.default_rng(seed)
+        labs = []
+        for i in range(R):
+            s = np.sort(rng.choice(n, int(0.8 * n), replace=False))
+            L = np.full(n, -1, dtype=np.int16)
+            L[s] = get(fit(D[s], i + 1, ni).labels_)
+            labs.append(L)
+        return labs
+
+    out = {"embedding": emb, "k": k, "runs": runs, "n": n}
+    # 80% subsamples, n_init 3 (as in the original sweep) and 10 (as in the paper's final fit)
+    sub3 = subsample(X, 3, runs, 2)
+    pairs(sub3, "sub3", out)
+    sub10 = subsample(X, 10, runs, 3)
+    pairs(sub10, "sub10", out)
+    prng = np.random.default_rng(5)  # a second agreement score on 300 random pairs, as a check on the ARI
+    pp = [prng.choice(runs, 2, replace=False) for _ in range(300)]
+    out["sub10_ami_mean"] = float(np.mean([adjusted_mutual_info_score(
+        sub10[a][(sub10[a] >= 0) & (sub10[b] >= 0)], sub10[b][(sub10[a] >= 0) & (sub10[b] >= 0)]) for a, b in pp]))
+    out["t_sub"] = time.time() - t0
+    # disjoint halves
+    rng = np.random.default_rng(4)
+    sp = []
+    for i in range(runs):
+        perm = rng.permutation(n)
+        a, b = perm[: n // 2], perm[n // 2:]
+        ca = get(fit(X[a], 2 * i + 1, 10).cluster_centers_)
+        lb = get(fit(X[b], 2 * i + 2, 10).labels_)
+        pred = np.argmin((ca ** 2).sum(1)[None, :] - 2 * X[b] @ ca.T, axis=1)
+        sp.append(adjusted_rand_score(lb, pred))
+    sp = np.array(sp)
+    bm = [np.random.default_rng(j).choice(sp, len(sp)).mean() for j in range(1000)]
+    out.update({"split_mean": float(sp.mean()), "split_min": float(sp.min()), "split_lo": float(np.percentile(bm, 2.5)),
+                "split_hi": float(np.percentile(bm, 97.5))})
+    out["t_split"] = time.time() - t0
+    # all the data, one initialisation per fit
+    seeds, inert = [], []
+    for i in range(runs):
+        m = fit(X, 1000 + i, 1)
+        seeds.append(get(m.labels_).astype(np.int16))
+        inert.append(float(m.inertia_))
+    pairs(seeds, "seed", out)
+    out.update({"seed_inertia_min": float(np.min(inert)), "seed_inertia_max": float(np.max(inert))})
+    # structureless reference
+    N = _null(X)
+    pairs(subsample(N, 3, 50, 2), "null3", out)
+    best_null = fit(N, 0, 5)
+    out["null_inertia"] = float(best_null.inertia_)
+    out["t_null"] = time.time() - t0
+    # best fit on all the data
+    best = fit(X, 0, 20)
+    bl = get(best.labels_).astype(np.int16)
+    out.update({"inertia": float(best.inertia_), "silhouette_cosine_full": float(silhouette_score(X, bl, metric="cosine")),
+                "calinski_harabasz": float(calinski_harabasz_score(X, bl)),
+                "davies_bouldin": float(davies_bouldin_score(X, bl)),
+                "smallest_cluster": int(np.bincount(bl, minlength=k).min())})
+    import os
+    os.makedirs("/vol/out/ktests", exist_ok=True)
+    np.savez_compressed(f"/vol/out/ktests/{emb}_k{k}.npz", seed=np.array(seeds), seed_inertia=np.array(inert),
+                        sub10=np.array(sub10), best=bl)
+    out["t_total"] = time.time() - t0
+    with open(f"/vol/out/ktests/{emb}_k{k}.json", "w") as f:
+        json.dump(out, f)
+    vol.commit()
+    return out
+
+
+@app.function(image=cu_image, gpu="L4", volumes=VOLS, timeout=3600)
 def final_kmeans(win, version, ks):
     """Final k-means fits (n_init=10, seed 0) on one corpus version ('in_jev' or 'in_kirchner'). Returns labels per k
     aligned to that version's rows (in uids.json order)."""
@@ -266,6 +420,35 @@ def main(stage: str = "all"):
                 w.writerows(rows)
         _download("umap2d_")
         print("sweeps done", flush=True)
+    if stage == "stability":  # k-means stability with 50 subsample fits per k (the sweep above uses 10)
+        km = list(kmeans_stability.map(["jasper"] * 26, range(5, 31)))
+        with open(LOCAL_OUT / "kmeans_stability.csv", "w", newline="") as f:
+            w = csv.DictWriter(f, fieldnames=km[0].keys())
+            w.writeheader()
+            w.writerows(km)
+        for r in km:
+            print(r, flush=True)
+    if stage == "ktests-probe":  # one k, to check the code and the run time before the full fan-out
+        print(k_tests.remote("jasper", 30), flush=True)
+    if stage == "ktests":  # every test of k, 100 fits each, k = 2..30, on Jasper and on SPECTER
+        args = [(e, k) for e in ("jasper", "specter") for k in range(2, 31)]
+        res = list(k_tests.starmap(args, return_exceptions=True))
+        ok = [r for r in res if isinstance(r, dict)]
+        for a_, r in zip(args, res):
+            if not isinstance(r, dict):
+                print("FAILED", a_, repr(r)[:300], flush=True)
+        with open(LOCAL_OUT / "k_tests.csv", "w", newline="") as f:
+            w = csv.DictWriter(f, fieldnames=ok[0].keys())
+            w.writeheader()
+            w.writerows(ok)
+        (LOCAL_OUT / "ktests").mkdir(exist_ok=True)
+        for e in vol.listdir("/out/ktests"):
+            name = pathlib.Path(e.path).name
+            if name.startswith("jasper_") and name.endswith(".npz"):
+                with open(LOCAL_OUT / "ktests" / name, "wb") as f:
+                    for chunk in vol.read_file(e.path):
+                        f.write(chunk)
+        print("k tests done:", len(ok), "of", len(args), flush=True)
     if stage == "update":  # corpus flags changed: upload the new input, embed only the appended rows, then refit below
         n_old = len(json.loads((LOCAL_OUT / "uids.json").read_text()))
         with vol.batch_upload(force=True) as b:

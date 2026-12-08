@@ -1,0 +1,1571 @@
+handle,items,status,name,evidence,source_url,profile
+abramdemski,116,confirmed,Abram Demski,full_name: LessWrong profile,,https://www.lesswrong.com/users/abramdemski
+johnswentworth,112,confirmed,John Wentworth,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/johnswentworth
+TurnTrout,90,confirmed,Alex Turner,full_name: LessWrong profile,,https://www.lesswrong.com/users/turntrout
+paulfchristiano,85,confirmed,Paul Christiano,full_name: LessWrong profile,,https://www.lesswrong.com/users/paulfchristiano
+evhub,74,confirmed,Evan Hubinger,full_name: LessWrong profile,,https://www.lesswrong.com/users/evhub
+Buck,65,confirmed,Michael Buck Shlegeris,full_name: LessWrong profile,,https://www.lesswrong.com/users/buck
+So8res,64,confirmed,Nate Soares,full_name: LessWrong profile,,https://www.lesswrong.com/users/so8res
+Zvi,62,confirmed,Zvi Mowshowitz,alias_file: already merged in data/corpus/author_aliases.json,,https://www.lesswrong.com/users/zvi
+jessicata,58,confirmed,Jessica Taylor,full_name: LessWrong profile,,https://www.lesswrong.com/users/jessica-liu-taylor
+DanielFilan,56,confirmed,Daniel Filan,name_shaped: equals a corpus author's name,,https://www.lesswrong.com/users/danielfilan
+lukeprog,46,confirmed,Luke Muehlhauser,full_name: LessWrong profile,,https://www.lesswrong.com/users/lukeprog
+adamShimi,44,confirmed,Adam Shimi,full_name: LessWrong profile,,https://www.lesswrong.com/users/adamshimi
+Diffractor,43,confirmed,Alex Appel,alias_file: already merged in data/corpus/author_aliases.json,,https://www.lesswrong.com/users/diffractor
+KatjaGrace,40,confirmed,Katja Grace,name_shaped: equals a corpus author's name,,https://www.lesswrong.com/users/katjagrace
+TsviBT,39,confirmed,Tsvi Benson-Tilsen,full_name: LessWrong profile,,https://www.lesswrong.com/users/tsvibt
+Davidmanheim,37,confirmed,David Manheim,full_name: LessWrong profile,,https://www.lesswrong.com/users/davidmanheim
+avturchin,35,confirmed,Alexey Turchin,alias_file: already merged in data/corpus/author_aliases.json,,https://www.lesswrong.com/users/avturchin
+RogerDearnaley,33,confirmed,Roger Dearnaley,full_name: LessWrong profile,,https://www.lesswrong.com/users/rogerdearnaley
+DragonGod,32,confirmed,Cinera Verinia,full_name: LessWrong profile,,https://www.lesswrong.com/users/dragongod
+PeterMcCluskey,30,confirmed,Peter McCluskey,alias_file: already merged in data/corpus/author_aliases.json,,https://www.lesswrong.com/users/petermccluskey
+scasper,30,confirmed,Stephen Casper,full_name: LessWrong profile,,https://www.lesswrong.com/users/scasper
+beren,30,confirmed,Beren Millidge,full_name: LessWrong profile,,https://www.lesswrong.com/users/beren-1
+Remmelt,29,confirmed,Remmelt Ellen,full_name: LessWrong profile,,https://www.lesswrong.com/users/remmelt-ellen
+VojtaKovarik,27,confirmed,Vojtech Kovarik,full_name: LessWrong profile,,https://www.lesswrong.com/users/vojtakovarik
+jsteinhardt,26,confirmed,Jacob Steinhardt,full_name: LessWrong profile,,https://www.lesswrong.com/users/jsteinhardt
+orthonormal,25,confirmed,Patrick LaVictoire,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/orthonormal
+tailcalled,25,pseudonym,,,,https://www.lesswrong.com/users/tailcalled
+Raemon,24,confirmed,Raymond Arnold,full_name: LessWrong profile,,https://www.lesswrong.com/users/raemon
+Shmi,24,unknown,,,,https://www.lesswrong.com/users/shmi
+Jozdien,24,confirmed,Arun Jose,full_name: LessWrong profile,,https://www.lesswrong.com/users/jozdien
+LawrenceC,24,confirmed,Lawrence Chan,full_name: LessWrong profile,,https://www.lesswrong.com/users/lawrencec
+Algon,23,pseudonym,,,,https://www.lesswrong.com/users/algon
+leogao,23,confirmed,Leo Gao,own_paper: arXiv 2511.13653 linked from their post,,https://www.lesswrong.com/users/leogao
+StefanHex,23,confirmed,Stefan Heimersheim,full_name: LessWrong profile,,https://www.lesswrong.com/users/stefan42
+MichaelDickens,23,confirmed,Michael Dickens,full_name: LessWrong profile,,https://www.lesswrong.com/users/michaeldickens
+owencb,22,confirmed,Owen Cotton-Barratt,full_name: LessWrong profile,,https://www.lesswrong.com/users/owencb
+Charbel-Raphaël,22,confirmed,Charbel-Raphael Segerie,full_name: LessWrong profile,,https://www.lesswrong.com/users/charbel-raphael
+StanislavKrym,22,confirmed,Stanislav Krym,agent: Handle is a personal name written together.,,https://www.lesswrong.com/users/stanislavkrym
+AlexMennen,21,confirmed,Alex Mennen,full_name: LessWrong profile,,https://www.lesswrong.com/users/alexmennen
+otto.barten,21,confirmed,Otto Barten,name_shaped: equals a corpus author's name,,https://www.lesswrong.com/users/otto-barten
+Vika,20,confirmed,Victoria Krakovna,full_name: LessWrong profile,,https://www.lesswrong.com/users/vika
+HoldenKarnofsky,20,confirmed,Holden Karnofsky,name_shaped: equals a corpus author's name,,https://www.lesswrong.com/users/holdenkarnofsky
+CallumMcDougall,20,confirmed,Callum McDougall,name_shaped: equals a corpus author's name,,https://www.lesswrong.com/users/callummcdougall
+Noosphere89,20,probable,,,,https://www.lesswrong.com/users/sharmake-farah
+rosehadshar,20,confirmed,Rose Hadshar,name_shaped: equals a corpus author's name,,https://www.lesswrong.com/users/rosehadshar
+StrivingForLegibility,20,unknown,,,,https://www.lesswrong.com/users/strivingforlegibility
+WillPetillo,19,confirmed,Will Petillo,alias_file: already merged in data/corpus/author_aliases.json,,https://www.lesswrong.com/users/willpetillo
+XiXiDu,18,confirmed,Alexander Kruel,alias_file: already merged in data/corpus/author_aliases.json,,https://www.lesswrong.com/users/xixidu
+Quinn,17,confirmed,Quinn Dougherty,full_name: LessWrong profile,,https://www.lesswrong.com/users/quinn-dougherty
+joshc,17,confirmed,Josh Clymer,full_name: LessWrong profile,,https://www.lesswrong.com/users/joshc
+JustinShovelain,16,confirmed,Justin Shovelain,alias_file: already merged in data/corpus/author_aliases.json,,https://www.lesswrong.com/users/justinshovelain
+habryka,16,confirmed,Oliver Habryka,full_name: LessWrong profile,,https://www.lesswrong.com/users/habryka4
+wdmacaskill,16,confirmed,William MacAskill,alias_file: already merged in data/corpus/author_aliases.json,,https://www.lesswrong.com/users/wdmacaskill
+Orpheus16,16,confirmed,Akash Wasil,alias_file: already merged in data/corpus/author_aliases.json,,https://www.lesswrong.com/users/akash-wasil
+RobertM,16,confirmed,Robert Mushkatblat,agent: LessWrong team page lists Robert Mushkatblat / RobertM on the LW core team.,https://www.lesswrong.com/posts/aG74jJkiPccqdkK3c/the-lesswrong-team-1,https://www.lesswrong.com/users/t3t
+PhilGoetz,15,confirmed,Phil Goetz,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/philgoetz
+JesseClifton,15,confirmed,Jesse Clifton,name_shaped: equals a corpus author's name,,https://www.lesswrong.com/users/jesseclifton
+NickyP,15,confirmed,Nicky Pochinkov,full_name: LessWrong profile,,https://www.lesswrong.com/users/nicky
+elifland,15,confirmed,Eli Lifland,alias_file: already merged in data/corpus/author_aliases.json,,https://www.lesswrong.com/users/elifland
+testingthewaters,15,unknown,,,,https://www.lesswrong.com/users/testingthewaters
+MiguelDev,15,confirmed,Miguel de Guzman,full_name: LessWrong profile,,https://www.lesswrong.com/users/migueldev
+Vishakha,15,confirmed,Vishakha Agrawal,full_name: LessWrong profile,,https://www.lesswrong.com/users/vishakha
+nostalgebraist,14,pseudonym,,,,https://www.lesswrong.com/users/nostalgebraist
+peterbarnett,14,confirmed,Peter Barnett,full_name: LessWrong profile,,https://www.lesswrong.com/users/peterbarnett
+Roko,14,confirmed,Roko Mijic,alias_file: already merged in data/corpus/author_aliases.json,,https://www.lesswrong.com/users/roko
+Hoagy,13,confirmed,Hoagy Cunningham,alias_file: already merged in data/corpus/author_aliases.json,,https://www.lesswrong.com/users/hoagy
+turchin,12,confirmed,Alexey Turchin,alias_file: already merged in data/corpus/author_aliases.json,,https://www.lesswrong.com/users/turchin
+Manfred,12,unknown,,,,https://www.lesswrong.com/users/manfred
+Squark,12,unknown,,,,https://www.lesswrong.com/users/squark
+Vaniver,12,confirmed,"Matthew ""Vaniver"" Gray",full_name: LessWrong profile,,https://www.lesswrong.com/users/vaniver
+michaelcohen,12,confirmed,Michael Cohen,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/michaelcohen
+Yitz,12,confirmed,Yitzi Litt,full_name: LessWrong profile,,https://www.lesswrong.com/users/yitz
+james.lucassen,12,confirmed,James Lucassen,name_shaped: equals a corpus author's name,,https://www.lesswrong.com/users/james-lucassen
+mwatkins,12,confirmed,Matthew Watkins,alias_file: already merged in data/corpus/author_aliases.json,,https://www.lesswrong.com/users/mwatkins
+RohanS,12,confirmed,Rohan Subramani,full_name: LessWrong profile,,https://www.lesswrong.com/users/rohans
+RomanS,11,probable,,,,https://www.lesswrong.com/users/romans
+harsimony,11,pseudonym,,,,https://www.lesswrong.com/users/harsimony
+davidad,11,confirmed,davidad (David A. Dalrymple),full_name: LessWrong profile,,https://www.lesswrong.com/users/davidad
+Kaarel,11,confirmed,Kaarel Hänni,full_name: LessWrong profile,,https://www.lesswrong.com/users/kaarel
+mattmacdermott,11,confirmed,Matt MacDermott,full_name: LessWrong profile,,https://www.lesswrong.com/users/mattmacdermott
+diegocaleiro,10,confirmed,Diego Caleiro,alias_file: already merged in data/corpus/author_aliases.json,,https://www.lesswrong.com/users/diegocaleiro
+sbenthall,10,confirmed,Sebastian Benthall,full_name: LessWrong profile,,https://www.lesswrong.com/users/sbenthall
+steven0461,10,confirmed,Steven Kaas,alias_file: already merged in data/corpus/author_aliases.json,,https://www.lesswrong.com/users/steven0461
+azsantosk,10,confirmed,Kelvin Santos,full_name: LessWrong profile,,https://www.lesswrong.com/users/azsantosk
+porby,10,pseudonym,,,,https://www.lesswrong.com/users/porby
+robertzk,10,confirmed,Robert Krzyzanowski,full_name: LessWrong profile,,https://www.lesswrong.com/users/robertzk
+1a3orn,10,pseudonym,,,,https://www.lesswrong.com/users/1a3orn
+bilalchughtai,10,confirmed,Bilal Chughtai,name_shaped: equals a corpus author's name,,https://www.lesswrong.com/users/bilalchughtai
+Benya,9,probable,,,,https://www.lesswrong.com/users/benja
+MinibearRex,9,unknown,,,,https://www.lesswrong.com/users/minibearrex
+Dmytry,9,confirmed,Dmytry Lavrov,agent: Post links dmytry.com images; that site is Dmytry Lavrov's home page.,http://dmytry.com,https://www.lesswrong.com/users/dmytry
+kingmaker,9,unknown,,,,https://www.lesswrong.com/users/kingmaker
+RyanCarey,9,confirmed,Ryan Carey,full_name: LessWrong profile,,https://www.lesswrong.com/users/ryancarey
+lemonhope,9,unknown,,,,https://www.lesswrong.com/users/lemonhope
+Heighn,9,unknown,,,,https://www.lesswrong.com/users/heighn
+TW123,9,confirmed,Thomas Woodside,alias_file: already merged in data/corpus/author_aliases.json,,https://www.lesswrong.com/users/tw123
+Nathan1123,9,unknown,,,,https://www.lesswrong.com/users/nathan1123
+kanad,9,unknown,,,,https://www.lesswrong.com/users/kanad
+PashaKamyshev,9,confirmed,Pasha Kamyshev,agent: Handle is a personal name written together.,,https://www.lesswrong.com/users/pashakamyshev
+NickGabs,9,confirmed,Nick Gabrieli,"agent: Own Substack @nickgabs shows name Nick Gabrieli, bio Grantmaker, matching the LW bio.",https://substack.com/@nickgabs,https://www.lesswrong.com/users/nickgabs
+jacquesthibs,9,confirmed,Jacques Thibodeau,full_name: LessWrong profile,,https://www.lesswrong.com/users/jacques-thibodeau
+chanind,9,confirmed,David Chanin,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/chanind
+loops,9,confirmed,Smitty van Bodegom,"agent: LW bio says ""I'm Smitty"" and links iter.ca, which states ""Hi, I'm Smitty van Bodegom"" and links LessWrong.",https://iter.ca,https://www.lesswrong.com/users/loops
+draganover,9,confirmed,Andrew Draganov,full_name: LessWrong profile,,https://www.lesswrong.com/users/draganover
+mfatt,9,probable,,,,https://www.lesswrong.com/users/mfatt
+djbinder,9,confirmed,Damon Binder,full_name: LessWrong profile,,https://www.lesswrong.com/users/djbinder
+ChrisHallquist,8,confirmed,Chris Hallquist,agent: Handle is a personal name written together.,,https://www.lesswrong.com/users/chrishallquist
+plex,8,pseudonym,,,,https://www.lesswrong.com/users/ete
+tom4everitt,8,confirmed,Tom Everitt,full_name: LessWrong profile,,https://www.lesswrong.com/users/tom4everitt
+zhukeepa,8,confirmed,Alex Zhu,full_name: LessWrong profile,,https://www.lesswrong.com/users/zhukeepa
+Gurkenglas,8,pseudonym,,,,https://www.lesswrong.com/users/gurkenglas
+RobertKirk,8,confirmed,Robert Kirk,full_name: LessWrong profile,,https://www.lesswrong.com/users/robertkirk
+Cullen,8,confirmed,Cullen O'Keefe,alias_file: already merged in data/corpus/author_aliases.json,,https://www.lesswrong.com/users/cullen_okeefe
+lsusr,8,pseudonym,,,,https://www.lesswrong.com/users/lsusr
+Jan,8,confirmed,Jan Hendrik Kirchner,full_name: LessWrong profile,,https://www.lesswrong.com/users/jan-2
+FinalFormal2,8,unknown,,,,https://www.lesswrong.com/users/finalformal2
+janus,8,pseudonym,,,,https://www.lesswrong.com/users/janus-1
+Prometheus,8,unknown,,,,https://www.lesswrong.com/users/prometheus
+jenny,8,confirmed,Jenny Nitishinskaya,full_name: LessWrong profile,,https://www.lesswrong.com/users/jenny
+Liron,8,confirmed,Liron Shapira,full_name: LessWrong profile,,https://www.lesswrong.com/users/liron
+titotal,8,pseudonym,,,,https://www.lesswrong.com/users/titotal
+ThomasCederborg,8,confirmed,Thomas Cederborg,agent: Handle is a personal name written together.,,https://www.lesswrong.com/users/thomascederborg
+sweenesm,8,confirmed,Sean Sweeney,full_name: LessWrong profile,,https://www.lesswrong.com/users/sweenesm
+eggsyntax,8,confirmed,Egg Syntax,full_name: LessWrong profile,,https://www.lesswrong.com/users/eggsyntax
+Kvee,8,confirmed,Judd Rosenblatt,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/judd
+Cam,8,confirmed,Cam Tice,full_name: LessWrong profile,,https://www.lesswrong.com/users/cam-tice
+nesiacel,8,unknown,,,,https://www.lesswrong.com/users/nesiacel
+Nisan,7,confirmed,Nisan Stiennon,alias_file: already merged in data/corpus/author_aliases.json,,https://www.lesswrong.com/users/nisan
+ozziegooen,7,confirmed,Ozzie Gooen,full_name: LessWrong profile,,https://www.lesswrong.com/users/ozziegooen
+DaemonicSigil,7,confirmed,Phillip Bement,full_name: LessWrong profile,,https://www.lesswrong.com/users/daemonicsigil
+PabloAMC,7,confirmed,Pablo Antonio Moreno Casares,full_name: LessWrong profile,,https://www.lesswrong.com/users/pabloamc
+niplav,7,pseudonym,,,,https://www.lesswrong.com/users/niplav
+ojorgensen,7,confirmed,Ole Jorgensen,"agent: LW bio links his website ojorgensen.github.io, which is titled Ole Jorgensen.",https://ojorgensen.github.io,https://www.lesswrong.com/users/ojorgensen
+Can,7,confirmed,Can Rager,"agent: SAEBench post lists author Can and its byline reads ""Can Rager*"".",https://www.lesswrong.com/posts/jGG24BzLdYvi9dugm/saebench-a-comprehensive-benchmark-for-sparse-autoencoders,https://www.lesswrong.com/users/can
+ank,7,unknown,,,,https://www.lesswrong.com/users/ank
+williawa,7,unknown,,,,https://www.lesswrong.com/users/williawa
+Anurag ,7,unknown,,,,https://www.lesswrong.com/users/anurag-1
+yix,7,confirmed,Yixiong Hao,full_name: LessWrong profile,,https://www.lesswrong.com/users/yix
+jimrandomh,6,confirmed,Jim Babcock,full_name: LessWrong profile,,https://www.lesswrong.com/users/jimrandomh
+JoshuaFox,6,confirmed,Joshua Fox,full_name: LessWrong profile,,https://www.lesswrong.com/users/joshuafox
+chaosmage,6,confirmed,Daniel Böttger,full_name: LessWrong profile,,https://www.lesswrong.com/users/chaosmage
+riceissa,6,confirmed,Issa Rice,full_name: LessWrong profile,,https://www.lesswrong.com/users/riceissa
+scottviteri,6,confirmed,Scott Viteri,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/scottviteri
+zeshen,6,confirmed,Chin Ze Shen,full_name: LessWrong profile,,https://www.lesswrong.com/users/zeshen
+George3d6,6,unknown,,,,https://www.lesswrong.com/users/george3d6
+geoffreymiller,6,confirmed,Geoffrey Miller,full_name: LessWrong profile,,https://www.lesswrong.com/users/geoffreymiller
+ChristianKl,6,confirmed,Christian Kleineidam,full_name: LessWrong profile,,https://www.lesswrong.com/users/christiankl
+jdp,6,confirmed,John David Pressman,full_name: LessWrong profile,,https://www.lesswrong.com/users/jdp
+peligrietzer,6,confirmed,Peli Grietzer,name_shaped: equals a corpus author's name,,https://www.lesswrong.com/users/peligrietzer
+jasoncrawford,6,confirmed,Jason Crawford,full_name: LessWrong profile,,https://www.lesswrong.com/users/jasoncrawford
+TheManxLoiner,6,unknown,,,,https://www.lesswrong.com/users/themanxloiner
+Lizka,6,confirmed,Lizka Vaintrob,agent: LW bio says researcher at Forethought; Forethought staff page lists Lizka Vaintrob.,https://www.forethought.org/people/lizka-vaintrob,https://www.lesswrong.com/users/lizka
+megasilverfist,6,pseudonym,,,,https://www.lesswrong.com/users/megasilverfist
+Shi,6,confirmed,Shi Feng,full_name: LessWrong profile,,https://www.lesswrong.com/users/shi
+Puria,6,confirmed,Puria Radmard,agent: LW bio links puriaradmard.substack.com and says he helps build geodesicresearch.ai.,https://puriaradmard.substack.com,https://www.lesswrong.com/users/puria
+lennie,6,unknown,,,,https://www.lesswrong.com/users/lennie
+brendanhalstead,6,confirmed,Brendan Halstead,"agent: Handle is a personal name; AI Futures Project about page lists Brendan Halstead, and Substack @brendanhalstead matches.",https://www.aifutures.org/about,https://www.lesswrong.com/users/brendanhalstead
+TerryJCZhang,6,confirmed,Terry J. C. Zhang,full_name: LessWrong profile,,https://www.lesswrong.com/users/terryjczhang
+Realmbird,6,unknown,,,,https://www.lesswrong.com/users/realmbird
+OscarGilg,6,confirmed,Oscar Gilg,name_shaped: equals a corpus author's name,,https://www.lesswrong.com/users/oscargilg
+RobinHa,6,confirmed,Robin Haselhorst,agent: Own LW post links code at github.com/RobinHaselhorst/activation-matched-finetuning.,https://www.lesswrong.com/posts/7ucB3RFYE3QBDKhuF/you-can-catch-sleeper-agents-by-teaching-another-model-to,https://www.lesswrong.com/users/robinha
+Fernand0,6,probable,,,,https://www.lesswrong.com/users/fernand0
+Eigenbraid,6,unknown,,,,https://www.lesswrong.com/users/eigenbraid
+star2vec,6,confirmed,Ecaterina Ștefănescu,full_name: LessWrong profile,,https://www.lesswrong.com/users/star2vec
+AnnaSalamon,5,confirmed,Anna Salamon,agent: Handle is a personal name written together.,https://www.lesswrong.com/users/annasalamon,https://www.lesswrong.com/users/annasalamon
+snarles,5,probable,,,,https://www.lesswrong.com/users/snarles
+gwern,5,confirmed,Gwern Branwen,alias_file: already merged in data/corpus/author_aliases.json,,https://www.lesswrong.com/users/gwern
+agilecaveman,5,confirmed,Pasha Kamyshev,full_name: LessWrong profile,,https://www.lesswrong.com/users/agilecaveman
+janleike,5,confirmed,Jan Leike,full_name: LessWrong profile,,https://www.lesswrong.com/users/janleike
+Nandi,5,unknown,,,,https://www.lesswrong.com/users/nandi
+interstice,5,pseudonym,,,,https://www.lesswrong.com/users/interstice
+rmoehn,5,confirmed,Richard Möhn,full_name: LessWrong profile,,https://www.lesswrong.com/users/rmoehn
+Ruby,5,confirmed,Ruben Bloom,full_name: LessWrong profile,,https://www.lesswrong.com/users/ruby
+abergal,5,confirmed,Asya Bergal,alias_file: already merged in data/corpus/author_aliases.json,,https://www.lesswrong.com/users/abergal
+Koen.Holtman,5,confirmed,Koen Holtman,full_name: LessWrong profile,,https://www.lesswrong.com/users/koen-holtman
+MichaelA,5,probable,,,,https://www.lesswrong.com/users/michaela
+JanB,5,probable,,,,https://www.lesswrong.com/users/janb
+kwiat.dev,5,confirmed,Ariel Kwiatkowski,full_name: LessWrong profile,,https://www.lesswrong.com/users/kwiat-dev
+leni,5,confirmed,Leni Shor,full_name: LessWrong profile,,https://www.lesswrong.com/users/leni-1
+Chantiel,5,unknown,,,,https://www.lesswrong.com/users/chantiel
+DirectedEvolution,5,unknown,,,,https://www.lesswrong.com/users/directedevolution
+TekhneMakre,5,pseudonym,,,,https://www.lesswrong.com/users/tekhnemakre
+lennart,5,confirmed,Lennart Heim,agent: Post text of the co-written info-security post names Jeffrey Ladish and Lennart Heim as the authors.,https://www.lesswrong.com/posts/2oAxpRuadyjN2ERhe/information-security-considerations-for-ai-and-the-long-term,https://www.lesswrong.com/users/lennart
+Guive,5,confirmed,Guive Assadi,agent: LW bio links x.com/GuiveAssadi and email [email],https://www.lesswrong.com/users/guive,https://www.lesswrong.com/users/guive
+shawnghu,5,unknown,,,,https://www.lesswrong.com/users/shawnghu
+sudo,5,unknown,,,,https://www.lesswrong.com/users/sudo
+kcwoolverton,5,confirmed,Kate Woolverton,full_name: LessWrong profile,,https://www.lesswrong.com/users/kcwoolverton
+Avery,5,confirmed,Avery Griffin,agent: Post text lists Avery Griffin among Apollo collaborators; paper 2405.10928 includes Avery Griffin.,https://www.lesswrong.com/posts/bchjSwxBTxZBFXBXs/the-local-interaction-basis-identifying-computationally,https://www.lesswrong.com/users/avery-2
+JamesH,5,unknown,,,,https://www.lesswrong.com/users/atlasofcharts
+Valentin2026,5,unknown,,,,https://www.lesswrong.com/users/valentin2026
+A.H.,5,unknown,,,,https://www.lesswrong.com/users/a-h
+AdamGleave,5,confirmed,Adam Gleave,name_shaped: equals a corpus author's name,,https://www.lesswrong.com/users/adamgleave
+flandry19,5,unknown,,,,https://www.lesswrong.com/users/flandry19
+mishka,5,unknown,,,,https://www.lesswrong.com/users/mishka
+RussellThor,5,probable,,,,https://www.lesswrong.com/users/russellthor
+RGRGRG,5,confirmed,Rick Goldstein,agent: Co-posted LW post names Rick Goldstein as mentor alongside the only listed authors Zephaniah Roe (mentee) and RGRGRG.,https://www.lesswrong.com/posts/pCJXa3DbEfGjcZAgZ/alternative-models-of-superposition,https://www.lesswrong.com/users/rgrgrg
+TristanTrim,5,confirmed,Tristan Trim,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/tristantrim
+snewman,5,confirmed,Steve Newman,full_name: LessWrong profile,,https://www.lesswrong.com/users/snewman
+Sodium,5,pseudonym,,,,https://www.lesswrong.com/users/sodium
+Ryo ,5,unknown,,,,https://www.lesswrong.com/users/flewrint-ophiuni
+Writer,5,unknown,,,,https://www.lesswrong.com/users/writer
+kaivu,5,probable,,,,https://www.lesswrong.com/users/kaivu
+Ouro,5,pseudonym,,,,https://www.lesswrong.com/users/ouro
+neverix,5,unknown,,,,https://www.lesswrong.com/users/neverix
+Shivam,5,confirmed,Shivam Arora,full_name: LessWrong profile,,https://www.lesswrong.com/users/shivam-1
+KvmanThinking,5,unknown,,,,https://www.lesswrong.com/users/kvmanthinking
+cloud,5,unknown,,,,https://www.lesswrong.com/users/cloud-1
+atharva,5,unknown,,,,https://www.lesswrong.com/users/atharva
+sjadler,5,confirmed,Steven Adler,"agent: LW bio links stevenadler.substack.com and LinkedIn sjgadler, where he writes as Steven Adler, ex-OpenAI.",https://stevenadler.substack.com/about,https://www.lesswrong.com/users/sjadler
+Expertium,5,pseudonym,,,,https://www.lesswrong.com/users/expertium
+soycarts,5,confirmed,Carter Crouch,agent: His site carter.md lists @soycarts and links his LessWrong posts under the name Carter Crouch.,https://carter.md,https://www.lesswrong.com/users/soycarts
+emanuelr,5,confirmed,Emanuel Ruzak,full_name: LessWrong profile,,https://www.lesswrong.com/users/emanuelr
+gersonkroiz,5,confirmed,Gerson Kroiz,name_shaped: equals a corpus author's name,,https://www.lesswrong.com/users/gersonkroiz
+nielsrolf,5,confirmed,Niels Warncke,full_name: LessWrong profile,,https://www.lesswrong.com/users/nielsrolf
+vgel,5,confirmed,Theia Vogel,full_name: LessWrong profile,,https://www.lesswrong.com/users/vgel
+ceselder,5,confirmed,Celeste De Schamphelaere,"agent: arXiv version of Building Better Activation Oracles lists Jan Bauer, Celeste De Schamphelaere, Adam Karvonen, Niclas Luick, Neel Nanda; LW post lists all but one of these plus ceselder, whose GitHub name is Celeste.",https://www.lesswrong.com/posts/heXwuDRfbQQgB5JLP/building-better-activation-oracles,https://www.lesswrong.com/users/ceselder
+egan,5,unknown,,,,https://www.lesswrong.com/users/egan
+peralice,5,unknown,,,,https://www.lesswrong.com/users/peralice
+ethanelasky,5,confirmed,Ethan Elasky,name_shaped: equals a corpus author's name,,https://www.lesswrong.com/users/ethanelasky
+dan.parshall,5,confirmed,Dan Parshall,name_shaped: equals a corpus author's name,,https://www.lesswrong.com/users/dan-parshall
+romeo,5,confirmed,Romeo Dean,full_name: LessWrong profile,,https://www.lesswrong.com/users/romeo
+Skye,5,confirmed,Skye Gunasekaran,"agent: Personal site skyegunasekaran.github.io, linked from the LW bio, shows name and links to LessWrong.",https://skyegunasekaran.github.io/,https://www.lesswrong.com/users/skye-2
+NancyLebovitz,4,confirmed,Nancy Lebovitz,agent: Handle is a personal name written together.,,https://www.lesswrong.com/users/nancylebovitz
+JonahS,4,confirmed,Jonah Sinick,"agent: LessWrong account slug is jonahsinick (display JonahS), a personal name written together.",https://www.greaterwrong.com/users/jonahsinick,https://www.lesswrong.com/users/jonahsinick
+itaibn0,4,unknown,,,,https://www.lesswrong.com/users/itaibn0
+jefftk,4,confirmed,Jeff Kaufman,full_name: LessWrong profile,,https://www.lesswrong.com/users/jkaufman
+IAFF-User-111,4,unknown,,,,https://www.lesswrong.com/users/IAFF-User-111
+stuhlmueller,4,confirmed,Andreas Stuhlmüller,full_name: LessWrong profile,,https://www.lesswrong.com/users/stuhlmueller
+Bunthut,4,pseudonym,,,,https://www.lesswrong.com/users/bunthut
+jbkjr,4,confirmed,Jack Koch,full_name: LessWrong profile,,https://www.lesswrong.com/users/jbkjr
+Harlan,4,probable,,,,https://www.lesswrong.com/users/harlan
+Hastings,4,probable,,,,https://www.lesswrong.com/users/hastings-greer
+elandgre,4,confirmed,Eric Landgrebe,"agent: Post text says the project was done by Marius Hobbhahn and Eric Landgrebe; listed authors are Hobbhahn, elandgre, Barnes.",https://www.lesswrong.com/posts/XyBWkoaqfnuEyNWXi/reflection-mechanisms-as-an-alignment-target-a-survey-1,https://www.lesswrong.com/users/elandgre
+particlemania,4,unknown,,,,https://www.lesswrong.com/users/particlemania
+Ocracoke,4,unknown,,,,https://www.lesswrong.com/users/ocracoke
+qbolec,4,unknown,,,,https://www.lesswrong.com/users/qbolec
+mishajw,4,probable,,,,https://www.lesswrong.com/users/mishajw
+peterslattery,4,confirmed,Peter Slattery,full_name: LessWrong profile,,https://www.lesswrong.com/users/peterslattery
+Xodarap,4,probable,,,,https://www.lesswrong.com/users/xodarap
+anithite,4,confirmed,Richard Thiessen,full_name: LessWrong profile,,https://www.lesswrong.com/users/anithite
+EuanMcLean,4,confirmed,Euan McLean,name_shaped: equals a corpus author's name,,https://www.lesswrong.com/users/euanmclean
+ProgramCrafter,4,confirmed,Ender Ting,full_name: LessWrong profile,,https://www.lesswrong.com/users/programcrafter
+lisathiergart,4,confirmed,Lisa Thiergart,name_shaped: equals a corpus author's name,,https://www.lesswrong.com/users/lisathiergart
+wassname,4,confirmed,Michael J Clark,full_name: LessWrong profile,,https://www.lesswrong.com/users/wassname
+_will_,4,confirmed,Will Aldred,full_name: LessWrong profile,,https://www.lesswrong.com/users/_will_
+cdkg,4,confirmed,Cameron Domenico Kirk-Giannini,full_name: LessWrong profile,,https://www.lesswrong.com/users/cdkg
+Iknownothing,4,confirmed,Kabir Kumar,full_name: LessWrong profile,,https://www.lesswrong.com/users/iknownothing-1
+martinkunev,4,confirmed,Martin Kunev,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/martinkunev
+Dalcy,4,unknown,,,,https://www.lesswrong.com/users/dalcy
+Justausername,4,unknown,,,,https://www.lesswrong.com/users/justausername
+Lorxus,4,confirmed,Paul Rapoport,"agent: GitHub user Lorxus is named Paul ""Lorxus"" Rapoport, math PhD, matching LW bio.",https://github.com/Lorxus,https://www.lesswrong.com/users/lorxus
+technicalities,4,confirmed,Gavin Leech,agent: ActAdd post authors map to paper authors leaving Gavin Leech; Pacing paper author list also includes Gavin Leech with technicalities as co-poster.,https://www.lesswrong.com/posts/HWxLQvzJGeXoLPJWd/actadd-steering-language-models-without-optimization,https://www.lesswrong.com/users/technicalities
+markov,4,unknown,,,,https://www.lesswrong.com/users/markovial
+Annah,4,unknown,,,,https://www.lesswrong.com/users/annah
+jrincayc,4,probable,,,,https://www.lesswrong.com/users/nerd_gatherer
+LAThomson,4,confirmed,Louis Thomson,full_name: LessWrong profile,,https://www.lesswrong.com/users/lathomson
+Heramb,4,probable,,,,https://www.lesswrong.com/users/heramb
+kromem,4,pseudonym,,,,https://www.lesswrong.com/users/kromem
+abhayesian,4,confirmed,Abhay Sheshadri,full_name: LessWrong profile,,https://www.lesswrong.com/users/abhayesian
+Lorec,4,confirmed,Mack Gallagher,"agent: LessWrong bio states ""My government name is Mack Gallagher"".",https://www.lesswrong.com/users/lorec,https://www.lesswrong.com/users/lorec
+hrdkbhatnagar,4,confirmed,Hardik Bhatnagar,full_name: LessWrong profile,,https://www.lesswrong.com/users/hrdkbhatnagar
+7vik,4,confirmed,Satvik Golechha,full_name: LessWrong profile,,https://www.lesswrong.com/users/7vik
+JoseFaustino,4,confirmed,Jose Faustino,name_shaped: equals a corpus author's name,,https://www.lesswrong.com/users/josefaustino
+NelsonDP,4,unknown,,,,https://www.lesswrong.com/users/nelsondp
+sdeture,4,confirmed,Skylar Deture,full_name: LessWrong profile,,https://www.lesswrong.com/users/sdeture
+zef,4,confirmed,Uzay Girit,"agent: LW bio links uzpg.me, whose site says ""I'm Uzay"", links github Uzay-G, and lists papers with author Uzay Girit.",https://uzpg.me,https://www.lesswrong.com/users/uzpg
+Baybar,4,unknown,,,,https://www.lesswrong.com/users/baybar-1
+Oscar,4,confirmed,Oscar Delaney,"agent: Post says colleagues and I released IAPS CoT monitorability paper by Oscar Delaney, Oliver Guest, Renan Araujo.",https://www.iaps.ai/research/policy-options-for-preserving-cot-monitorability,https://www.lesswrong.com/users/oscard
+MKodama,4,confirmed,Miles Kodama,own_paper: arXiv 2511.05526 linked from their post,,https://www.lesswrong.com/users/mkodama
+kapedalex,4,probable,,,,https://www.lesswrong.com/users/kapedalex
+Linch,4,confirmed,Linch Zhang,"agent: LessWrong bio links linch.substack.com, whose About page names Linch Zhang.",https://linch.substack.com/about,https://www.lesswrong.com/users/linch
+burnssa,4,probable,,,,https://www.lesswrong.com/users/burnssa
+clickyquack,4,confirmed,Kai Steel,agent: Own site clickyquack.github.io says 'I'm Kai Steel' and lists Discord clickyquack; handle's LW bio links it.,https://clickyquack.github.io/,https://www.lesswrong.com/users/clickyquack
+IgorPereverzevDev,4,confirmed,Igor Pereverzev,agent: Handle is a personal name plus Dev.,,https://www.lesswrong.com/users/igorpereverzevdev
+TheVinci,4,probable,,,,https://www.lesswrong.com/users/thevinci
+ashesfall,4,confirmed,Michael Murray,full_name: LessWrong profile,,https://www.lesswrong.com/users/ashesfall
+frmsaul,4,confirmed,Saul Fuhrmann,"agent: LW bio links frmsaul.com, which is titled Saul Fuhrmann; GitHub frmsaul is Saul Fuhrmann.",https://frmsaul.com,https://www.lesswrong.com/users/frmsaul
+multifoliaterose,3,unknown,,,,https://www.lesswrong.com/users/multifoliaterose
+Alexei,3,confirmed,Alexei Andreev,full_name: LessWrong profile,,https://www.lesswrong.com/users/alexei
+bentarm,3,unknown,,,,https://www.lesswrong.com/users/bentarm
+Karl,3,unknown,,,,https://www.lesswrong.com/users/karl
+CronoDAS,3,unknown,,,,https://www.lesswrong.com/users/cronodas
+drnickbone,3,unknown,,,,https://www.lesswrong.com/users/drnickbone
+Anja,3,confirmed,Anja Heinisch,"agent: Her own LW post begins ""I'm Anja Heinisch, the new visiting fellow at SI"".",,https://www.lesswrong.com/users/anja
+leplen,3,unknown,,,,https://www.lesswrong.com/users/leplen
+Houshalter,3,pseudonym,,,,https://www.lesswrong.com/users/houshalter
+IAFF-User-4,3,pseudonym,,,,https://www.lesswrong.com/users/IAFF-User-4
+ExCeph,3,confirmed,Extradimensional Cephalopod,full_name: LessWrong profile,,https://www.lesswrong.com/users/exceph
+Dacyn,3,confirmed,David Simmons,full_name: LessWrong profile,,https://www.lesswrong.com/users/dacyn
+ioannes,3,unknown,,,,https://www.lesswrong.com/users/ioannes_shade
+apc,3,unknown,,,,https://www.lesswrong.com/users/apc
+NunoSempere,3,confirmed,Nuno Sempere,full_name: LessWrong profile,,https://www.lesswrong.com/users/nunosempere
+meanderingmoose,3,unknown,,,,https://www.lesswrong.com/users/meanderingmoose
+hippke,3,probable,,,,https://www.lesswrong.com/users/hippke
+iamthouthouarti,3,unknown,,,,https://www.lesswrong.com/users/iamthouthouarti
+aaguirre,3,confirmed,Anthony Aguirre,full_name: LessWrong profile,,https://www.lesswrong.com/users/aaguirre
+Morpheus,3,confirmed,Tassilo Neubauer,full_name: LessWrong profile,,https://www.lesswrong.com/users/morpheus
+magfrump,3,unknown,,,,https://www.lesswrong.com/users/magfrump
+midco,3,confirmed,Jacob Stavrianos,full_name: LessWrong profile,,https://www.lesswrong.com/users/midco
+CarlShulman,3,confirmed,Carl Shulman,agent: Handle is a personal name written together; co-post text names Carl Shulman.,,https://www.lesswrong.com/users/carlshulman
+dmz,3,probable,,,,https://www.lesswrong.com/users/dmz
+CharlesD,3,confirmed,Charles Dillon,full_name: LessWrong profile,,https://www.lesswrong.com/users/charlesd
+isaduan,3,unknown,,,,https://www.lesswrong.com/users/isaduan
+Robbo,3,confirmed,Robert Long,"agent: LessWrong bio says ""I'm Rob Long"" with robertlong.online; linked paper lists Robert Long.",https://www.lesswrong.com/users/robbo,https://www.lesswrong.com/users/robbo
+aphyer,3,confirmed,Andrew Hyer,full_name: LessWrong profile,,https://www.lesswrong.com/users/aphyer
+JoshuaOSHickman,3,confirmed,Joshua Hickman,agent: Handle is a personal name written together (Joshua O S Hickman); GitHub Josh Hickman consistent.,https://www.lesswrong.com/users/joshuaoshickman,https://www.lesswrong.com/users/joshuaoshickman
+anson.ho,3,confirmed,Anson Ho,full_name: LessWrong profile,,https://www.lesswrong.com/users/anson-ho
+ViktoriaMalyasova,3,confirmed,Viktoria Malyasova,agent: Handle is a personal name written together.,,https://www.lesswrong.com/users/viktoriamalyasova
+LintzA,3,probable,,,,https://www.lesswrong.com/users/lintza
+remember,3,unknown,,,,https://www.lesswrong.com/users/remember
+Catnee,3,unknown,,,,https://www.lesswrong.com/users/catnee
+catubc,3,unknown,,,,https://www.lesswrong.com/users/catubc
+SMK,3,unknown,,,,https://www.lesswrong.com/users/sylvester-kollin
+p.b.,3,unknown,,,,https://www.lesswrong.com/users/p-b-1
+simonsdsuo,3,confirmed,Simon Suo,full_name: LessWrong profile,,https://www.lesswrong.com/users/simonsdsuo
+RowanWang,3,confirmed,Rowan Wang,full_name: LessWrong profile,,https://www.lesswrong.com/users/rowanwang
+nahoj,3,unknown,,,,https://www.lesswrong.com/users/nahoj
+rgorman,3,confirmed,R Gorman,full_name: LessWrong profile,,https://www.lesswrong.com/users/rgorman
+benwr,3,confirmed,Ben Weinstein-Raun,full_name: LessWrong profile,,https://www.lesswrong.com/users/benwr
+No77e,3,unknown,,,,https://www.lesswrong.com/users/no77e-noi
+philosophybear,3,pseudonym,,,,https://www.lesswrong.com/users/philosophybear
+Tapatakt,3,unknown,,,,https://www.lesswrong.com/users/tapatakt
+gjm,3,confirmed,Gareth McCaughan,"agent: LW bio says ""I'm Gareth McCaughan"" and links his site.",https://www.lesswrong.com/users/gjm,https://www.lesswrong.com/users/gjm
+cuchullain,3,unknown,,,,https://www.lesswrong.com/users/cuchullain
+rpglover64,3,unknown,,,,https://www.lesswrong.com/users/alex-rozenshteyn
+DavidW,3,unknown,,,,https://www.lesswrong.com/users/davidw
+Sherrinford,3,unknown,,,,https://www.lesswrong.com/users/sherrinford
+MrThink,3,unknown,,,,https://www.lesswrong.com/users/mrthink
+twkaiser,3,unknown,,,,https://www.lesswrong.com/users/twkaiser
+Giulio,3,confirmed,Giulio Starace,full_name: LessWrong profile,,https://www.lesswrong.com/users/thesofakillers
+tchauvin,3,confirmed,Timothée Chauvin,full_name: LessWrong profile,,https://www.lesswrong.com/users/tchauvin
+tcelferact,3,unknown,,,,https://www.lesswrong.com/users/tcelferact
+Neil ,3,confirmed,Neil Warren-Bancquart,full_name: LessWrong profile,,https://www.lesswrong.com/users/neil-warren
+Util,3,unknown,,,,https://www.lesswrong.com/users/util
+wesg,3,confirmed,Wes Gurnee,full_name: LessWrong profile,,https://www.lesswrong.com/users/wes-gurnee
+Yi-Yang,3,confirmed,Yi Yang,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/yiyang
+Onid,3,pseudonym,,,,https://www.lesswrong.com/users/onid
+YonatanK,3,probable,,,,https://www.lesswrong.com/users/yonatank
+RP,3,unknown,,,,https://www.lesswrong.com/users/rp-1
+brook,3,unknown,,,,https://www.lesswrong.com/users/brook
+gasteigerjo,3,confirmed,Johannes Gasteiger,full_name: LessWrong profile,,https://www.lesswrong.com/users/gasteigerjo
+mikes,3,confirmed,Michael Sklar,"agent: Post cross-posts arXiv 2402.01702 (Thompson, Straznickas, Sklar); post authors tbenthompson, Zygi Straznickas, mikes leave Michael Sklar.",https://www.lesswrong.com/posts/yrP2H8beNoXghg2Gp/fluent-dreaming-for-language-models-ai-interpretability,https://www.lesswrong.com/users/mikes
+Morphism,3,pseudonym,,,,https://www.lesswrong.com/users/morphism
+jwfiredragon,3,unknown,,,,https://www.lesswrong.com/users/jwfiredragon
+rajashree,3,confirmed,Rajashree Agrawal,"agent: Co-posted write-up of paper 2406.11779 (Gross, Agrawal, ..., Chan); post authors map leaving Rajashree Agrawal.",https://arxiv.org/abs/2406.11779,https://www.lesswrong.com/users/rajashree
+JaimeRV,3,probable,,,,https://www.lesswrong.com/users/jaimerv
+hamishtodd1,3,confirmed,Hamish Todd,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/hamishtodd1
+TomasD,3,probable,,,,https://www.lesswrong.com/users/tomasd
+nlpet,3,confirmed,Nora Petrova,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/nlpet
+Claude+,3,pseudonym,,,,https://www.lesswrong.com/users/claude
+edgecase64,3,pseudonym,,,,https://www.lesswrong.com/users/edgecase64
+dereshev,3,confirmed,Dmitry Dereshev,agent: Own post links GitHub project under dmitry-dereshev; handle is the surname.,https://github.com/dmitry-dereshev,https://www.lesswrong.com/users/dereshev
+MattAlexander,3,confirmed,Matt Alexander,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/mattalexander
+UnofficialLinkpostBot,3,pseudonym,,,,https://www.lesswrong.com/users/unofficiallinkpostbot
+TFD,3,unknown,,,,https://www.lesswrong.com/users/tfd
+jordinne,3,unknown,,,,https://www.lesswrong.com/users/jordinne
+MarkelKori,3,unknown,,,,https://www.lesswrong.com/users/markelkori
+Yuxiao,3,unknown,,,,https://www.lesswrong.com/users/yuxiao
+Patrick0d,3,unknown,,,,https://www.lesswrong.com/users/patrick0d
+GideonF,3,confirmed,Gideon Futerman,agent: Handle is Gideon F(uterman); his linked paper 2501.14749 is by Corin Katzke and Gideon Futerman.,https://arxiv.org/abs/2501.14749,https://www.lesswrong.com/users/gideonf
+GradientDissenter,3,unknown,,,,https://www.lesswrong.com/users/gradientdissenter
+jcksanderson,3,confirmed,Jack Sanderson,"agent: His co-posted UChicago XLab post lists Zephaniah Roe, Jack Sanderson and others, with authors Zephaniah Roe and jcksanderson.",https://www.lesswrong.com/users/jcksanderson,https://www.lesswrong.com/users/jcksanderson
+michaelwaves,3,probable,,,,https://www.lesswrong.com/users/michaelwaves
+LorenzoPacchiardi,3,confirmed,Lorenzo Pacchiardi,name_shaped: equals a corpus author's name,,https://www.lesswrong.com/users/lorenzopacchiardi
+Ariel_,3,unknown,,,,https://www.lesswrong.com/users/ariel_
+tobypullan,3,confirmed,Toby Pullan,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/tobypullan
+myyycroft,3,unknown,,,,https://www.lesswrong.com/users/myyycroft
+LennardZ,3,unknown,,,,https://www.lesswrong.com/users/lennardz
+franklin,3,probable,,,,https://www.lesswrong.com/users/franklin-1
+fin,3,confirmed,Fin Moorhouse,full_name: LessWrong profile,,https://www.lesswrong.com/users/fin
+laudiacay,3,probable,,,,https://www.lesswrong.com/users/laudiacay
+Vardhan,3,unknown,,,,https://www.lesswrong.com/users/vardhan
+rohuang,3,unknown,,,,https://www.lesswrong.com/users/rohuang
+MilesTS,3,unknown,,,,https://www.lesswrong.com/users/milests
+enricobottazzi,3,confirmed,Enrico Bottazzi,agent: Handle is a personal name; bio site leku.ink is listed on the Enrico Bottazzi profile.,https://leku.ink,https://www.lesswrong.com/users/enricobottazzi
+CarolusRenniusVitellius,3,confirmed,Charles Renshaw-Whitman,full_name: LessWrong profile,,https://www.lesswrong.com/users/carolusrenniusvitellius
+oakhu,3,confirmed,Oak Hu,agent: LW bio homepage 0ak.hu is Oak Hu's personal site.,https://0ak.hu,https://www.lesswrong.com/users/oakhu
+arav-dhoot,3,confirmed,Arav Dhoot,name_shaped: equals a corpus author's name,,https://www.lesswrong.com/users/arav-dhoot
+camilablank,3,confirmed,Camila Blank,name_shaped: equals a corpus author's name,,https://www.lesswrong.com/users/camilablank
+Burny,3,confirmed,Libor Burian,full_name: LessWrong profile,,https://www.lesswrong.com/users/burny
+hadad,3,confirmed,Benjamin Hadad,full_name: LessWrong profile,,https://www.lesswrong.com/users/hadad
+Xenomirant,3,confirmed,Sergei Kudriashov,full_name: LessWrong profile,,https://www.lesswrong.com/users/xenomirant
+GabrielKS,3,confirmed,Gabriel Konar-Steenberg,full_name: LessWrong profile,,https://www.lesswrong.com/users/gabrielks
+alkjash,3,confirmed,Xiaoyu He,agent: His blog radimentary.wordpress.com (linked from LW profile) says Welcome to the website of Xiaoyu He and links lesswrong.com/users/alkjash.,https://radimentary.wordpress.com/about/,https://www.lesswrong.com/users/alkjash
+fluxxrider,3,unknown,,,,https://www.lesswrong.com/users/fluxxrider
+TomTaylor,3,confirmed,Tom Taylor,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/tomtaylor
+jonathanbreitg,3,confirmed,Jonathan Breitgand,full_name: LessWrong profile,,https://www.lesswrong.com/users/jonathanbreitg
+Magmappie,3,unknown,,,,https://www.lesswrong.com/users/magmappie
+hronir,3,unknown,,,,https://www.lesswrong.com/users/hronir
+jacobhaimes,3,confirmed,Jacob Haimes,name_shaped: equals a corpus author's name,,https://www.lesswrong.com/users/jacobhaimes
+denisbider,2,confirmed,denis bider,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/denisbider
+mwaser,2,confirmed,Mark Waser,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/mwaser
+Kevin,2,confirmed,Kevin Fischer,full_name: LessWrong profile,,https://www.lesswrong.com/users/kevin
+hairyfigment,2,pseudonym,,,,https://www.lesswrong.com/users/hairyfigment
+h-H,2,unknown,,,,https://www.lesswrong.com/users/h-h
+gRR,2,unknown,,,,https://www.lesswrong.com/users/grr
+Dolores1984,2,unknown,,,,https://www.lesswrong.com/users/dolores1984
+lincolnquirk,2,confirmed,Lincoln Quirk,agent: Handle is a plainly written personal name (lincoln quirk).,,https://www.lesswrong.com/users/lincolnquirk
+nigerweiss,2,unknown,,,,https://www.lesswrong.com/users/nigerweiss
+ancientcampus,2,unknown,,,,https://www.lesswrong.com/users/ancientcampus
+OrphanWilde,2,unknown,,,,https://www.lesswrong.com/users/orphanwilde
+WrongBot,2,unknown,,,,https://www.lesswrong.com/users/wrongbot
+DataPacRat,2,pseudonym,,,,https://www.lesswrong.com/users/datapacrat
+bokov,2,unknown,,,,https://www.lesswrong.com/users/bokov
+VipulNaik,2,confirmed,Vipul Naik,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/vipulnaik
+Slider,2,unknown,,,,https://www.lesswrong.com/users/slider
+joaolkf,2,confirmed,Joao Fabiano,full_name: LessWrong profile,,https://www.lesswrong.com/users/joaolkf
+SamEisenstat,2,confirmed,Sam Eisenstat,full_name: LessWrong profile,,https://www.lesswrong.com/users/sameisenstat
+danieldewey,2,confirmed,Daniel Dewey,full_name: LessWrong profile,,https://www.lesswrong.com/users/danieldewey
+SquirrelInHell,2,pseudonym,,,,https://www.lesswrong.com/users/squirrelinhell
+ignoranceprior,2,unknown,,,,https://www.lesswrong.com/users/ignoranceprior
+Darklight,2,confirmed,Joseph Lin Chu,full_name: LessWrong profile,,https://www.lesswrong.com/users/darklight
+madhatter,2,unknown,,,,https://www.lesswrong.com/users/madhatter
+zulupineapple,2,unknown,,,,https://www.lesswrong.com/users/zulupineapple
+Ofer,2,unknown,,,,https://www.lesswrong.com/users/ofer
+X4vier,2,unknown,,,,https://www.lesswrong.com/users/x4vier
+komponisto,2,unknown,,,,https://www.lesswrong.com/users/komponisto
+moridinamael,2,confirmed,Matt Freeman,full_name: LessWrong profile,,https://www.lesswrong.com/users/moridinamael
+thomascolthurst,2,confirmed,Thomas Colthurst,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/thomascolthurst
+SebastianG ,2,unknown,,,,https://www.lesswrong.com/users/johnburidan
+JakeH,2,unknown,,,,https://www.lesswrong.com/users/jakeh
+DavidHolmes,2,confirmed,David Holmes,full_name: LessWrong profile,,https://www.lesswrong.com/users/davidholmes
+JohnCDraper,2,confirmed,John C Draper,agent: Handle is a personal name written together.,,https://www.lesswrong.com/users/johncdraper
+emmab,2,unknown,,,,https://www.lesswrong.com/users/emmab
+Anirandis,2,unknown,,,,https://www.lesswrong.com/users/anirandis
+FactorialCode,2,unknown,,,,https://www.lesswrong.com/users/factorialcode
+Razied,2,unknown,,,,https://www.lesswrong.com/users/razied
+xuan,2,confirmed,Xuan (Tan Zhi Xuan),full_name: LessWrong profile,,https://www.lesswrong.com/users/xuan
+sxae,2,unknown,,,,https://www.lesswrong.com/users/sxae
+Gyrodiot,2,confirmed,Jérémy Perret,full_name: LessWrong profile,,https://www.lesswrong.com/users/gyrodiot
+Jsevillamol,2,confirmed,Jaime Sevilla,full_name: LessWrong profile,,https://www.lesswrong.com/users/jsevillamol
+Rossin,2,unknown,,,,https://www.lesswrong.com/users/rossin
+Jay95,2,unknown,,,,https://www.lesswrong.com/users/jay95
+delton137,2,confirmed,Daniel C. Elton,own_paper: arXiv 2002.05149 linked from their post,,https://www.lesswrong.com/users/delton137
+MichaelStJules,2,confirmed,Michael St. Jules,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/michaelstjules
+dominicq,2,unknown,,,,https://www.lesswrong.com/users/dominicq
+dkirmani,2,confirmed,Daniel Kirmani,full_name: LessWrong profile,,https://www.lesswrong.com/users/dkirmani
+blake8086,2,unknown,,,,https://www.lesswrong.com/users/blake8086
+k64,2,unknown,,,,https://www.lesswrong.com/users/k64
+tilmanr,2,confirmed,Tilman Räuker,agent: LW bio links raeuker.com (Tilman Räuker); co-post text says written by Tilman Räuker.,https://raeuker.com,https://www.lesswrong.com/users/tilmanr
+Tamay,2,confirmed,Tamay Besiroglu,full_name: LessWrong profile,,https://www.lesswrong.com/users/tamay
+Capybasilisk,2,unknown,,,,https://www.lesswrong.com/users/capybasilisk
+johnlawrenceaspden,2,confirmed,John Lawrence Aspden,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/johnlawrenceaspden
+lbThingrb,2,unknown,,,,https://www.lesswrong.com/users/lbthingrb
+Dagon,2,pseudonym,,,,https://www.lesswrong.com/users/dagon
+HunterJay,2,confirmed,Hunter Jay,agent: Handle is a personal name written together; bio says founded and was CEO of Ripe Robotics.,,https://www.lesswrong.com/users/hunterjay
+aak,2,unknown,,,,https://www.lesswrong.com/users/aak
+naterush,2,confirmed,Nate Rush,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/naterush
+mukashi,2,confirmed,Adri A,full_name: LessWrong profile,,https://www.lesswrong.com/users/mukashi
+MaxRa,2,unknown,,,,https://www.lesswrong.com/users/maxra
+apollonianblues,2,confirmed,Ella Markianos,full_name: LessWrong profile,,https://www.lesswrong.com/users/apollonianblues
+Double,2,unknown,,,,https://www.lesswrong.com/users/double
+PavleMiha,2,confirmed,Pavle Mihajlovic,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/pavlemiha
+aray,2,unknown,,,,https://www.lesswrong.com/users/alex-ray
+mxbutterfree,2,unknown,,,,https://www.lesswrong.com/users/mxbutterfree
+merizian,2,confirmed,Jacob Merizian,agent: Polytope Lens post author list maps to paper authors; Jacob Merizian is the one left for merizian.,https://www.lesswrong.com/users/merizian,https://www.lesswrong.com/users/merizian
+KatSpartz,2,confirmed,Kat Woods,"agent: LW bio: ""Previously Kat Woods and Katherine Savoie.""",,https://www.lesswrong.com/users/ea247
+AmberDawn,2,unknown,,,,https://www.lesswrong.com/users/amberdawn
+423175,2,pseudonym,,,,https://www.lesswrong.com/users/423175
+Emrik,2,pseudonym,,,,https://www.lesswrong.com/users/emrik-1
+sstich,2,unknown,,,,https://www.lesswrong.com/users/sstich
+AnthonyRepetto,2,unknown,,,,https://www.lesswrong.com/users/anthonyrepetto
+c.trout,2,confirmed,Cristian Trout,full_name: LessWrong profile,,https://www.lesswrong.com/users/ctrout
+sisyphus,2,unknown,,,,https://www.lesswrong.com/users/benj
+Dave92F1,2,unknown,,,,https://www.lesswrong.com/users/dave92f1
+Collin,2,unknown,,,,https://www.lesswrong.com/users/collin-burns
+RationalSieve,2,unknown,,,,https://www.lesswrong.com/users/rationalsieve
+tavurth,2,unknown,,,,https://www.lesswrong.com/users/tavurth
+basil.halperin,2,confirmed,Basil Halperin,agent: Handle is a personal name and bio lists basilhalperin.com.,https://basilhalperin.com,https://www.lesswrong.com/users/bhalperin
+tmychow,2,confirmed,Trevor Chow,"agent: Post byline Trevor Chow links tmychow.com, same as LW bio.",https://tmychow.com,https://www.lesswrong.com/users/tmychow
+jacek,2,unknown,,,,https://www.lesswrong.com/users/jacek
+elspood,2,unknown,,,,https://www.lesswrong.com/users/elspood
+G,2,unknown,,,,https://www.lesswrong.com/users/g-1
+arisAlexis,2,confirmed,aris alexis,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/arisalexis
+YafahEdelman,2,confirmed,Yafah Edelman,full_name: LessWrong profile,,https://www.lesswrong.com/users/yafahedelman
+marcusarvan,2,confirmed,Marcus Arvan,agent: Post text is bylined 'By Marcus Arvan' linking marcusarvan.net.,https://www.lesswrong.com/posts/EKc4gz7nPCkntwEwg/are-ai-developers-playing-with-fire,https://www.lesswrong.com/users/marcusarvan
+RedFishBlueFish,2,pseudonym,,,,https://www.lesswrong.com/users/redfishbluefish
+ozb,2,unknown,,,,https://www.lesswrong.com/users/ozb
+leopold,2,probable,,,,https://www.lesswrong.com/users/leopold
+installgentoo,2,probable,,,,https://www.lesswrong.com/users/installgentoo
+Audere,2,unknown,,,,https://www.lesswrong.com/users/ozzalus
+hamandcheese,2,confirmed,Samuel Hammond,full_name: LessWrong profile,,https://www.lesswrong.com/users/hamandcheese
+Dalmert,2,unknown,,,,https://www.lesswrong.com/users/dalmert
+phelps-sg,2,confirmed,Steve Phelps,full_name: LessWrong profile,,https://www.lesswrong.com/users/phelps-sg
+rusheb,2,probable,,,,https://www.lesswrong.com/users/rusheb
+mivanitskiy,2,confirmed,Michael Ivanitskiy,full_name: LessWrong profile,,https://www.lesswrong.com/users/mivanitskiy
+JonathanErhardt,2,confirmed,Jonathan Erhardt,agent: Handle is a personal name (given name + surname) written together.,,https://www.lesswrong.com/users/jonathanerhardt
+mesaoptimizer,2,pseudonym,,,,https://www.lesswrong.com/users/mesaoptimizer
+harfe,2,unknown,,,,https://www.lesswrong.com/users/harfe
+DuncanFowler,2,confirmed,Duncan Fowler,agent: Handle is a personal name written together.,,https://www.lesswrong.com/users/duncanfowler
+Aditya,2,confirmed,Aditya Prasad,full_name: LessWrong profile,,https://www.lesswrong.com/users/aditya-prasad
+AlexFromSafeTransition,2,unknown,,,,https://www.lesswrong.com/users/alexfromsafetransition
+lukemarks,2,confirmed,Luke Marks,name_shaped: equals a corpus author's name,,https://www.lesswrong.com/users/lukemarks
+Yegreg,2,probable,,,,https://www.lesswrong.com/users/yegreg
+silentbob,2,unknown,,,,https://www.lesswrong.com/users/silentbob
+cozyfractal,2,confirmed,Diego Dorn,full_name: LessWrong profile,,https://www.lesswrong.com/users/cozyfractal
+Jeffs,2,unknown,,,,https://www.lesswrong.com/users/jeffs
+yrimon,2,confirmed,Yehonatan Rimon,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/yehuda-rimon
+ChengCheng,2,confirmed,Cheng Cheng,name_shaped: equals a corpus author's name,,https://www.lesswrong.com/users/chengcheng
+Singularian2501,2,confirmed,Maik Zywitza,full_name: LessWrong profile,,https://www.lesswrong.com/users/singularian2501
+shash42,2,confirmed,Shashwat Goel,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/shash42
+hugofry,2,confirmed,Hugo Fry,agent: Handle is a personal name written together.,,https://www.lesswrong.com/users/hugofry
+Zane,2,unknown,,,,https://www.lesswrong.com/users/zane
+RationalDino,2,unknown,,,,https://www.lesswrong.com/users/rationaldino
+cmathw,2,unknown,,,,https://www.lesswrong.com/users/cmathw
+domenicrosati,2,confirmed,Domenic Rosati,full_name: LessWrong profile,,https://www.lesswrong.com/users/domenicrosati
+kmenou,2,unknown,,,,https://www.lesswrong.com/users/kmenou
+TruePath,2,probable,,,,https://www.lesswrong.com/users/truepath
+slavachalnev,2,confirmed,Slava Chalnev,name_shaped: equals a corpus author's name,,https://www.lesswrong.com/users/slavachalnev
+tbenthompson,2,confirmed,Ben Thompson,full_name: LessWrong profile,,https://www.lesswrong.com/users/tbenthompson
+sevdeawesome,2,probable,,,,https://www.lesswrong.com/users/sevdeawesome
+CatGoddess,2,unknown,,,,https://www.lesswrong.com/users/catgoddess
+charlieoneill,2,confirmed,Charlie O'Neill,full_name: LessWrong profile,,https://www.lesswrong.com/users/charlieoneill
+SrGonao,2,probable,,,,https://www.lesswrong.com/users/srgonao
+JustisMills,2,confirmed,Justis Mills,agent: Handle is a plainly written personal name.,,https://www.lesswrong.com/users/justismills
+schroederdewitt,2,confirmed,Christian Schroeder de Witt,agent: Co-authored post byline names Christian Schroeder de Witt; handle is his name.,,https://www.lesswrong.com/users/schroederdewitt
+crispweed,2,unknown,,,,https://www.lesswrong.com/users/crispweed
+fbarez,2,confirmed,Fazl Barez,agent: GitHub account fbarez has homepage fbarez.github.io and Twitter FazlBarez (Oxford).,https://github.com/fbarez,https://www.lesswrong.com/users/fbarez
+phgubbins,2,unknown,,,,https://www.lesswrong.com/users/phgubbins
+alex,2,confirmed,Alexander Dean Foster,full_name: LessWrong profile,,https://www.lesswrong.com/users/alex-4
+ProfessorFalken,2,unknown,,,,https://www.lesswrong.com/users/professorfalken
+Arturs,2,confirmed,Arturs Kanepajs,full_name: LessWrong profile,,https://www.lesswrong.com/users/arturs
+Sahil,2,unknown,,,,https://www.lesswrong.com/users/sahil-1
+Larks,2,unknown,,,,https://www.lesswrong.com/users/larks
+artemiocobb,2,pseudonym,,,,https://www.lesswrong.com/users/artemiocobb
+tdooms,2,confirmed,Thomas Dooms,own_paper: arXiv 2410.08417 linked from their post,,https://www.lesswrong.com/users/tdooms
+JacksonKaunismaa,2,confirmed,Jackson Kaunismaa,name_shaped: equals a corpus author's name,,https://www.lesswrong.com/users/jacksonkaunismaa
+williamsae,2,probable,,,,https://www.lesswrong.com/users/williamsae
+Micurie,2,confirmed,Jasmina Urdshals,full_name: LessWrong profile,,https://www.lesswrong.com/users/micurie
+Chatrik,2,confirmed,Chatrik Singh Mangat,agent: LASR post authors map to arXiv 2409.17113 (six authors); Chatrik Singh Mangat is the one left for this handle.,https://arxiv.org/abs/2409.17113,https://www.lesswrong.com/users/chatrik
+alma.liezenga,2,confirmed,Alma Liezenga,agent: Handle is a personal name written together.,,https://www.lesswrong.com/users/alma-liezenga
+submarat,2,confirmed,Marat Subkhankulov,full_name: LessWrong profile,,https://www.lesswrong.com/users/submarat
+davekasten,2,confirmed,Dave Kasten,agent: Handle is a personal name written together.,,https://www.lesswrong.com/users/davekasten
+Sinem,2,confirmed,Sinem Erisken,full_name: LessWrong profile,,https://www.lesswrong.com/users/sinem
+AtillaYasar,2,confirmed,Atilla Yasar,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/atillayasar
+anaguma,2,unknown,,,,https://www.lesswrong.com/users/anaguma
+LucaRighetti,2,confirmed,Luca Righetti,full_name: LessWrong profile,,https://www.lesswrong.com/users/lucarighetti
+YanLyutnev,2,confirmed,Yan Lyutnev,agent: Handle is a personal name; LW bio links his own blog and YouTube channel yan_lyutnev.,,https://www.lesswrong.com/users/yanlyutnev
+dil-leik-og,2,unknown,,,,https://www.lesswrong.com/users/dil-leik-og
+Narmeen,2,unknown,,,,https://www.lesswrong.com/users/narmeen
+alytose,2,confirmed,Soumyadeep Bose,full_name: LessWrong profile,,https://www.lesswrong.com/users/alytose
+hal2k,2,unknown,,,,https://www.lesswrong.com/users/hal2k
+aelwood,2,confirmed,Adam Elwood,full_name: LessWrong profile,,https://www.lesswrong.com/users/aelwood
+EQ,2,confirmed,Eli Qian,"agent: LW bio links eliqian.xyz, the personal site of Eli Qian.",https://eliqian.xyz,https://www.lesswrong.com/users/eq-1
+CorrigibleAgent,2,unknown,,,,https://www.lesswrong.com/users/corrigibleagent
+Giles,2,confirmed,Giles Edkins,full_name: LessWrong profile,,https://www.lesswrong.com/users/giles
+viemccoy,2,confirmed,vie mccoy,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/viemccoy
+annajs,2,confirmed,Anna Soligo,full_name: LessWrong profile,,https://www.lesswrong.com/users/annajs
+yams,2,unknown,,,,https://www.lesswrong.com/users/yams
+LTM,2,unknown,,,,https://www.lesswrong.com/users/ltm
+JeaniceK,2,unknown,,,,https://www.lesswrong.com/users/jeanicek
+Jack,2,confirmed,Jonathan Eicher,full_name: LessWrong profile,,https://www.lesswrong.com/users/jack-3
+thenoviceoof,2,probable,,,,https://www.lesswrong.com/users/thenoviceoof
+Gauraventh,2,confirmed,Gaurav Yadav,full_name: LessWrong profile,,https://www.lesswrong.com/users/gauraventh
+mikko,2,unknown,,,,https://www.lesswrong.com/users/morrel
+mhdempsey,2,confirmed,Michael Dempsey,agent: LW bio 'Managing Partner at Compound' matches Compound team page for Michael Dempsey; GitHub name also Michael Dempsey.,https://compound.vc/team/michaeldempsey,https://www.lesswrong.com/users/mhdempsey
+daria,2,unknown,,,,https://www.lesswrong.com/users/daria-2
+shanzson,2,unknown,,,,https://www.lesswrong.com/users/shanzson
+Andersehen,2,unknown,,,,https://www.lesswrong.com/users/andersehen
+lilysun004,2,confirmed,lily sun,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/lilysun004
+richbc,2,confirmed,Rich Barton-Cooper,full_name: LessWrong profile,,https://www.lesswrong.com/users/richbc
+Coil,2,unknown,,,,https://www.lesswrong.com/users/coil
+RunjinChen,2,confirmed,Runjin Chen,name_shaped: equals a corpus author's name,,https://www.lesswrong.com/users/runjinchen
+antonghawthorne,2,confirmed,Anton Gonzalvez Hawthorne,"agent: Post is the write-up of arXiv 2509.10625 whose author list contains Anton Gonzalvez Hawthorne, matching the handle.",https://arxiv.org/abs/2509.10625,https://www.lesswrong.com/users/antonghawthorne
+Ishual,2,confirmed,Samuel Buteau,agent: Post text: Co-written by Mateusz Baginski and Samuel Buteau (Ishual).,https://www.lesswrong.com/posts/,https://www.lesswrong.com/users/ishual
+ZachParent,2,confirmed,Zach Parent,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/zachparent
+Yotam,2,unknown,,,,https://www.lesswrong.com/users/yotam
+dwmd,2,confirmed,Matt Duffy,full_name: LessWrong profile,,https://www.lesswrong.com/users/dwmd
+koanchuk,2,unknown,,,,https://www.lesswrong.com/users/koanchuk
+KAP,2,unknown,,,,https://www.lesswrong.com/users/kap
+invertedpassion,2,confirmed,Paras Chopra,"agent: Post is a crosspost from invertedpassion.com, whose About page says 'I'm Paras Chopra'.",https://invertedpassion.com/about/,https://www.lesswrong.com/users/invertedpassion
+Mikewins,2,probable,,,,https://www.lesswrong.com/users/mikewins
+tbs,2,probable,,,,https://www.lesswrong.com/users/tbs
+micahcarroll,2,confirmed,Micah Carroll,full_name: LessWrong profile,,https://www.lesswrong.com/users/micahcarroll
+maddi,2,unknown,,,,https://www.lesswrong.com/users/maddi
+ihatenumbersinusernames7,2,pseudonym,,,,https://www.lesswrong.com/users/ihatenumbersinusernames7
+aryaj,2,confirmed,Arya Jakkli,full_name: LessWrong profile,,https://www.lesswrong.com/users/aryaj
+henryc,2,confirmed,Henry C.,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/henryc
+CharlesL,2,unknown,,,,https://www.lesswrong.com/users/charlesl
+Corm,2,confirmed,Cormac Slade Byrd,agent: Bio says Cormac with sladebyrd.com; Pacing paper author Cormac Slade Byrd.,https://sladebyrd.com,https://www.lesswrong.com/users/corm
+weberr13,2,probable,,,,https://www.lesswrong.com/users/weberr13
+lbernick,2,confirmed,Lee Bernick,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/lbernick
+Harjas,2,confirmed,Harjas Sandhu,full_name: LessWrong profile,,https://www.lesswrong.com/users/harjas
+Mflena,2,confirmed,Maria Federica Martino Lena,full_name: LessWrong profile,,https://www.lesswrong.com/users/mflena
+caiitlinm,2,probable,,,,https://www.lesswrong.com/users/caiitlinm
+carissacullen,2,confirmed,Carissa Cullen,name_shaped: equals a corpus author's name,,https://www.lesswrong.com/users/carissacullen
+ChristopherT,2,confirmed,Viet Anh Ta,full_name: LessWrong profile,,https://www.lesswrong.com/users/christophert
+Sturb,2,confirmed,Benjamin Sturgeon,full_name: LessWrong profile,,https://www.lesswrong.com/users/sturb
+berns,2,confirmed,Anson Berns,full_name: LessWrong profile,,https://www.lesswrong.com/users/berns
+skunnavakkam,2,confirmed,Sudarsh Kunnavakkam,full_name: LessWrong profile,,https://www.lesswrong.com/users/skunnavakkam
+lumpenspace,2,unknown,,,,https://www.lesswrong.com/users/lumpenspace
+aKaDemic,2,unknown,,,,https://www.lesswrong.com/users/akademic
+zw5,2,unknown,,,,https://www.lesswrong.com/users/zw5
+mikaelacankosyan,2,confirmed,Mikaela Cankosyan,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/mikaelacankosyan
+Cipolla,2,unknown,,,,https://www.lesswrong.com/users/cipolla
+Failfinder70,2,unknown,,,,https://www.lesswrong.com/users/failfinder70
+callumzc,2,unknown,,,,https://www.lesswrong.com/users/callumzc
+vigji,2,confirmed,Luigi Petrucco,"agent: His post links vigji.github.io, the GitHub Pages site of GitHub user vigji (Luigi Petrucco).",https://github.com/vigji,https://www.lesswrong.com/users/vigji
+Pinball,2,unknown,,,,https://www.lesswrong.com/users/pinball
+JulesRoussel01,2,confirmed,Jules Roussel,agent: Handle is a personal name written together plus a digit suffix.,,https://www.lesswrong.com/users/julesroussel01
+papetoast,2,confirmed,Savio Mak,full_name: LessWrong profile,,https://www.lesswrong.com/users/papetoast
+Ramya,2,unknown,,,,https://www.lesswrong.com/users/ramya-1
+agastyasridharan,2,confirmed,Agastya Sridharan,full_name: LessWrong profile,,https://www.lesswrong.com/users/agastyasridharan
+sahilraut,2,confirmed,Sahil Raut,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/sahilraut
+Tetraspace,2,pseudonym,,,,https://www.lesswrong.com/users/tetraspace-grouping
+absenteewarlord,2,unknown,,,,https://www.lesswrong.com/users/absenteewarlord
+fastfedora,2,confirmed,Trevor Lohrbeer,full_name: LessWrong profile,,https://www.lesswrong.com/users/fastfedora
+neilchowdhury,2,confirmed,Neil Chowdhury,name_shaped: equals a corpus author's name,,https://www.lesswrong.com/users/neilchowdhury
+morio,2,confirmed,Morio Hamada,"agent: Post ""Toward scalable capability evaluations"" matches paper 2610.20667 author list (Morio Hamada, Jehyeok Yeon, Migliarini, Olive).",https://www.lesswrong.com/posts/ki6RuP7vptjqf6QQ7/toward-scalable-capability-evaluations,https://www.lesswrong.com/users/morio
+ronbodkin,2,confirmed,Ron Bodkin,agent: Handle is a personal name written together.,,https://www.lesswrong.com/users/ronbodkin
+mihir,2,confirmed,Mihir Sachin Sahasrabudhe,full_name: LessWrong profile,,https://www.lesswrong.com/users/mihir-2
+Shunk,2,unknown,,,,https://www.lesswrong.com/users/shunk
+ilovewalruses,2,confirmed,Jollen Dai,full_name: LessWrong profile,,https://www.lesswrong.com/users/ilovewalruses
+hillz,2,confirmed,Hillary Sanders,full_name: LessWrong profile,,https://www.lesswrong.com/users/hillz
+dactyl,2,unknown,,,,https://www.lesswrong.com/users/dactyl
+Asvin,2,confirmed,Asvin Gothandaraman,"agent: LW bio points to asving.com, which says ""I am Asvin G (G = Gothandaraman)"" and lists his LW posts.",https://asving.com,https://www.lesswrong.com/users/asvin
+IanWS,2,confirmed,Ian Walker-Sperber,full_name: LessWrong profile,,https://www.lesswrong.com/users/ianws
+martinveron,2,confirmed,Martin Veron,agent: Handle is a personal name written together.,,https://www.lesswrong.com/users/martinveron
+jacob,2,confirmed,Jacob Tate,full_name: LessWrong profile,,https://www.lesswrong.com/users/jacob-5
+derelict5432,2,unknown,,,,https://www.lesswrong.com/users/derelict5432
+mahi-pas,2,confirmed,Mahi Pasarkar,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/mahi-pas
+RedMan,2,unknown,,,,https://www.lesswrong.com/users/redman
+aashish,2,unknown,,,,https://www.lesswrong.com/users/aashish
+conti,2,unknown,,,,https://www.lesswrong.com/users/conti
+ShivamR,2,probable,,,,https://www.lesswrong.com/users/shivamr
+jain18ayush,2,probable,,,,https://www.lesswrong.com/users/jain18ayush
+johnyan,2,unknown,,,,https://www.lesswrong.com/users/johnyan
+13ryanC,2,confirmed,Bryan Chan,"agent: LW bio links 13ryanc.github.io, which is titled Bryan Chan.",https://13ryanc.github.io,https://www.lesswrong.com/users/13ryanc
+cheema,2,unknown,,,,https://www.lesswrong.com/users/cheema
+nuppal,2,unknown,,,,https://www.lesswrong.com/users/nuppal
+emmakrentz,2,confirmed,Emma Krentz,full_name: LessWrong profile,,https://www.lesswrong.com/users/emmakrentz
+Eam,2,unknown,,,,https://www.lesswrong.com/users/eam
+mischief,2,confirmed,Jadon Mensah,full_name: LessWrong profile,,https://www.lesswrong.com/users/mischief
+L3moncak3,2,unknown,,,,https://www.lesswrong.com/users/l3moncak3
+datawitch,2,pseudonym,,,,https://www.lesswrong.com/users/datawitch
+davidg,2,unknown,,,,https://www.lesswrong.com/users/davidg-1
+eli.boardman,2,confirmed,Eli Boardman,full_name: LessWrong profile,,https://www.lesswrong.com/users/eli-boardman
+clement-hongler,2,confirmed,Clement Hongler,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/clement-hongler
+garrison,2,unknown,,,,https://www.lesswrong.com/users/garrison
+RobinHanson,2,confirmed,Robin Hanson,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/robinhanson
+DanielLC,2,unknown,,,,https://www.lesswrong.com/users/daniellc
+kokotajlod,2,confirmed,Daniel Kokotajlo,agent: His own EA Forum profile for kokotajlod says his main content is on LessWrong under daniel-kokotajlo.,https://forum.effectivealtruism.org/users/kokotajlod,https://www.lesswrong.com/users/kokotajlod
+Benquo,2,confirmed,Benjamin Ross Hoffman,"agent: LW posts cross-post from benjaminrosshoffman.com, the author's own site.",https://benjaminrosshoffman.com,https://www.lesswrong.com/users/benquo
+Krantz,2,unknown,,,,https://www.lesswrong.com/users/krantz
+sudo-nym,2,pseudonym,,,,https://www.lesswrong.com/users/sudo-nym
+Clare,2,unknown,,,,https://www.lesswrong.com/users/clare
+lukedrago,2,confirmed,Luke Drago,"agent: Handle is a personal name; co-author of The Intelligence Curse essay series, MATS mentor page lists Luke Drago as its co-author.",https://matsprogram.org/zh/mentor/drago,https://www.lesswrong.com/users/lukedrago
+sjay8,2,unknown,,,,https://www.lesswrong.com/users/sjay8
+atlasaligned,2,unknown,,,,https://www.lesswrong.com/users/atlasaligned
+becausecurious,2,pseudonym,,,,https://www.lesswrong.com/users/becausecurious
+pwno,1,unknown,,,,https://www.lesswrong.com/users/pwno
+Psy-Kosh,1,unknown,,,,https://www.lesswrong.com/users/psy-kosh
+Johnicholas,1,probable,,,,https://www.lesswrong.com/users/johnicholas
+inklesspen,1,probable,,,,https://www.lesswrong.com/users/inklesspen
+JGWeissman,1,unknown,,,,https://www.lesswrong.com/users/jgweissman
+apophenia,1,probable,,,,https://www.lesswrong.com/users/apophenia
+Drahflow,1,confirmed,Jens-Wolfhard Schicke-Uffmann,agent: GitHub profile Drahflow with blog drahflow.name shows this name,https://github.com/Drahflow,https://www.lesswrong.com/users/drahflow
+AlephNeil,1,unknown,,,,https://www.lesswrong.com/users/alephneil
+lukstafi,1,confirmed,Lukasz Stafiniak,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/lukstafi
+red75,1,unknown,,,,https://www.lesswrong.com/users/red75
+Jonii,1,unknown,,,,https://www.lesswrong.com/users/jonii
+Desrtopa,1,unknown,,,,https://www.lesswrong.com/users/desrtopa
+Perplexed,1,unknown,,,,https://www.lesswrong.com/users/perplexed
+Timwi,1,unknown,,,,https://www.lesswrong.com/users/timwi
+Skatche,1,unknown,,,,https://www.lesswrong.com/users/skatche
+Oligopsony,1,unknown,,,,https://www.lesswrong.com/users/oligopsony
+Tiiba,1,unknown,,,,https://www.lesswrong.com/users/tiiba
+curiousepic,1,probable,,,,https://www.lesswrong.com/users/curiousepic
+TimFreeman,1,confirmed,Tim Freeman,agent: Handle is a personal name written together.,,https://www.lesswrong.com/users/timfreeman
+PlaidX,1,unknown,,,,https://www.lesswrong.com/users/plaidx
+Prismattic,1,unknown,,,,https://www.lesswrong.com/users/prismattic
+wiresnips,1,probable,,,,https://www.lesswrong.com/users/wiresnips
+asr,1,probable,,,,https://www.lesswrong.com/users/asr
+anotheruser,1,unknown,,,,https://www.lesswrong.com/users/anotheruser
+Friendly-HI,1,unknown,,,,https://www.lesswrong.com/users/friendly-hi
+dripgrind,1,pseudonym,,,,https://www.lesswrong.com/users/dripgrind
+lessdazed,1,pseudonym,,,,https://www.lesswrong.com/users/lessdazed
+RolfAndreassen,1,confirmed,Rolf Andreassen,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/rolfandreassen
+jacobt,1,probable,,,,https://www.lesswrong.com/users/jacobt
+Swimmy,1,unknown,,,,https://www.lesswrong.com/users/swimmy
+utilitymonster,1,probable,,,,https://www.lesswrong.com/users/utilitymonster
+Clippy,1,pseudonym,,,,https://www.lesswrong.com/users/clippy
+Kyre,1,unknown,,,,https://www.lesswrong.com/users/kyre
+Alerus,1,unknown,,,,https://www.lesswrong.com/users/alerus
+asparisi,1,unknown,,,,https://www.lesswrong.com/users/asparisi
+yttrium,1,unknown,,,,https://www.lesswrong.com/users/yttrium
+Jost,1,unknown,,,,https://www.lesswrong.com/users/jost
+royf,1,unknown,,,,https://www.lesswrong.com/users/royf
+Epiphany,1,unknown,,,,https://www.lesswrong.com/users/epiphany
+snowball,1,unknown,,,,https://www.lesswrong.com/users/snowball
+ryjm,1,unknown,,,,https://www.lesswrong.com/users/ryjm
+JaySwartz,1,confirmed,Jay Swartz,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/jayswartz
+Louie,1,unknown,,,,https://www.lesswrong.com/users/louie
+Pablo,1,confirmed,Pablo Stafforini,full_name: LessWrong profile,,https://www.lesswrong.com/users/pablo_stafforini
+Elithrion,1,unknown,,,,https://www.lesswrong.com/users/elithrion
+JonatasMueller,1,confirmed,Jonatas Mueller,agent: Handle is a personal name written together,,https://www.lesswrong.com/users/jonatasmueller
+Ghatanathoah,1,unknown,,,,https://www.lesswrong.com/users/ghatanathoah
+ArisKatsaris,1,confirmed,Aris Katsaris,agent: Handle is a personal name written together.,,https://www.lesswrong.com/users/ariskatsaris
+ygert,1,unknown,,,,https://www.lesswrong.com/users/ygert
+ColonelMustard,1,unknown,,,,https://www.lesswrong.com/users/colonelmustard
+Punoxysm,1,unknown,,,,https://www.lesswrong.com/users/punoxysm
+Gavin,1,unknown,,,,https://www.lesswrong.com/users/gavin
+BenjaminFox,1,confirmed,Benjamin Fox,agent: Handle is a personal name; GitHub name Ben Fox.,,https://www.lesswrong.com/users/benjaminfox
+aberglas,1,probable,,,,https://www.lesswrong.com/users/aberglas
+the-citizen,1,unknown,,,,https://www.lesswrong.com/users/the-citizen
+dougclow,1,confirmed,Doug Clow,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/dougclow
+Unknowns,1,unknown,,,,https://www.lesswrong.com/users/unknowns
+27chaos,1,unknown,,,,https://www.lesswrong.com/users/27chaos
+Val,1,unknown,,,,https://www.lesswrong.com/users/val
+IAFF-User-48,1,pseudonym,,,,https://www.lesswrong.com/users/IAFF-User-48
+tog,1,unknown,,,,https://www.lesswrong.com/users/tog
+johnsonmx,1,probable,,,,https://www.lesswrong.com/users/johnsonmx
+pinkgothic,1,unknown,,,,https://www.lesswrong.com/users/pinkgothic
+ZoltanBerrigomo,1,confirmed,Zoltan Berrigomo,agent: Handle is a personal name written together.,,https://www.lesswrong.com/users/zoltanberrigomo
+Raiden,1,unknown,,,,https://www.lesswrong.com/users/raiden
+ZachWeems,1,confirmed,Zachary Weems,full_name: LessWrong profile,,https://www.lesswrong.com/users/zachweems
+crmflynn,1,unknown,,,,https://www.lesswrong.com/users/crmflynn
+IAFF-User-211,1,unknown,,,,https://www.lesswrong.com/users/IAFF-User-211
+IAFF-User-228,1,unknown,,,,https://www.lesswrong.com/users/IAFF-User-228
+contravariant,1,unknown,,,,https://www.lesswrong.com/users/contravariant
+philosophytorres,1,confirmed,Émile P. Torres,agent: Handle is the author's own public philosophy handle; post links their own document.,,https://www.lesswrong.com/users/philosophytorres
+somni,1,unknown,,,,https://www.lesswrong.com/users/somni
+bryjnar,1,confirmed,Michael Peyton Jones,"agent: LW profile links michaelpj.com, personal site",http://www.michaelpj.com,https://www.lesswrong.com/users/bryjnar
+MrRobot,1,unknown,,,,https://www.lesswrong.com/users/mrrobot
+syllogism,1,unknown,,,,https://www.lesswrong.com/users/syllogism
+SilentCal,1,unknown,,,,https://www.lesswrong.com/users/silentcal
+tristanm,1,probable,,,,https://www.lesswrong.com/users/tristanm
+hnowak,1,unknown,,,,https://www.lesswrong.com/users/hnowak
+MikailKhan,1,confirmed,Mikail Khan,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/mikailkhan
+vedevazz,1,unknown,,,,https://www.lesswrong.com/users/vedevazz
+chillenb,1,confirmed,Christopher Hillenbrand,full_name: LessWrong profile,,https://www.lesswrong.com/users/chillenb-1
+theotherotheralex,1,probable,,,,https://www.lesswrong.com/users/theotherotheralex
+Rupert,1,probable,,,,https://www.lesswrong.com/users/rupert
+anon1,1,pseudonym,,,,https://www.lesswrong.com/users/anon1
+dranorter,1,unknown,,,,https://www.lesswrong.com/users/dranorter
+mlogan,1,confirmed,Mark Logan,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/mlogan
+Alicorn,1,pseudonym,,,,https://www.lesswrong.com/users/alicorn
+rk,1,unknown,,,,https://www.lesswrong.com/users/rk
+EulersApprentice,1,pseudonym,,,,https://www.lesswrong.com/users/eulersapprentice
+Loch,1,unknown,,,,https://www.lesswrong.com/users/loch
+Mathilde,1,unknown,,,,https://www.lesswrong.com/users/mathilde
+bommi,1,unknown,,,,https://www.lesswrong.com/users/bommi
+sayan,1,unknown,,,,https://www.lesswrong.com/users/sayan
+Hazard,1,pseudonym,,,,https://www.lesswrong.com/users/hazard
+Tofly,1,unknown,,,,https://www.lesswrong.com/users/tofly
+jaek,1,probable,,,,https://www.lesswrong.com/users/jaek
+loriphos,1,confirmed,Angelica Deibel,full_name: LessWrong profile,,https://www.lesswrong.com/users/loriphos
+romeostevensit,1,unknown,,,,https://www.lesswrong.com/users/romeostevensit
+MoritzG,1,unknown,,,,https://www.lesswrong.com/users/moritzg
+litten8,1,unknown,,,,https://www.lesswrong.com/users/litten8
+reavowed,1,confirmed,Iain M,full_name: LessWrong profile,,https://www.lesswrong.com/users/reavowed
+matthewp,1,probable,,,,https://www.lesswrong.com/users/matthewp
+kocmoca,1,unknown,,,,https://www.lesswrong.com/users/kocmoca
+jollybard,1,confirmed,Antoine Beaudet,full_name: LessWrong profile,,https://www.lesswrong.com/users/jollybard
+ai-crotes,1,unknown,,,,https://www.lesswrong.com/users/ai-crotes
+nealeratzlaff,1,confirmed,Neale Ratzlaff,name_shaped: equals a corpus author's name,,https://www.lesswrong.com/users/nealeratzlaff
+aiiixiii,1,unknown,,,,https://www.lesswrong.com/users/yamar69
+Sublation,1,unknown,,,,https://www.lesswrong.com/users/sublation
+KR,1,unknown,,,,https://www.lesswrong.com/users/kr
+JimBaler,1,confirmed,Jim Baler,agent: Handle is a personal name written together,,https://www.lesswrong.com/users/jimbaler
+HumaneAutomation,1,pseudonym,,,,https://www.lesswrong.com/users/humaneautomation
+mere,1,unknown,,,,https://www.lesswrong.com/users/mere
+monkaap,1,unknown,,,,https://www.lesswrong.com/users/monkaap
+tonyoconnor,1,confirmed,Tony O'Connor,full_name: LessWrong profile,,https://www.lesswrong.com/users/tonyoconnor
+farari7,1,probable,,,,https://www.lesswrong.com/users/farari7
+keti,1,unknown,,,,https://www.lesswrong.com/users/keti-1
+Waddington,1,probable,,,,https://www.lesswrong.com/users/waddington
+tgb,1,unknown,,,,https://www.lesswrong.com/users/tgb
+MACannon,1,unknown,,,,https://www.lesswrong.com/users/macannon
+arunraja-hub,1,confirmed,Arun Raja,agent: Handle is a personal name plus hub; GitHub name Arun Raja matches.,,https://www.lesswrong.com/users/arunraja-hub
+aysajan,1,confirmed,Aysajan Abidin,"agent: GitHub aysajan profile with own site shows name, KU Leuven",https://github.com/aysajan,https://www.lesswrong.com/users/aysajan
+EconomicModel,1,unknown,,,,https://www.lesswrong.com/users/economicmodel
+bengr,1,unknown,,,,https://www.lesswrong.com/users/bengr
+acgt,1,unknown,,,,https://www.lesswrong.com/users/acgt
+jaan,1,confirmed,Jaan Tallinn,"agent: Post title ""Soares, Tallinn, and Yudkowsky discuss AGI cognition"" lists jaan as author.",https://www.lesswrong.com/users/jaan,https://www.lesswrong.com/users/jaan
+maggiehayes,1,confirmed,Maggie Hayes,full_name: LessWrong profile,,https://www.lesswrong.com/users/maggiehayes
+lhc,1,unknown,,,,https://www.lesswrong.com/users/lhc
+Sun,1,unknown,,,,https://www.lesswrong.com/users/sun
+Hickey,1,probable,,,,https://www.lesswrong.com/users/hickey
+jpyykko,1,unknown,,,,https://www.lesswrong.com/users/jpyykko
+Legionnaire,1,unknown,,,,https://www.lesswrong.com/users/legionnaire
+gugu,1,unknown,,,,https://www.lesswrong.com/users/gugu
+Veedrac,1,probable,,,,https://www.lesswrong.com/users/veedrac
+jungofthewon,1,probable,,,,https://www.lesswrong.com/users/jungofthewon
+MrPointy,1,unknown,,,,https://www.lesswrong.com/users/mrpointy
+homunq,1,unknown,,,,https://www.lesswrong.com/users/homunq
+LukeOnline,1,unknown,,,,https://www.lesswrong.com/users/lukeonline
+CitizenTen,1,probable,,,,https://www.lesswrong.com/users/citizenten
+rwallace,1,unknown,,,,https://www.lesswrong.com/users/rwallace
+Aiyen,1,unknown,,,,https://www.lesswrong.com/users/aiyen
+Ericf,1,unknown,,,,https://www.lesswrong.com/users/ericf
+Flaglandbase,1,unknown,,,,https://www.lesswrong.com/users/flaglandbase
+Shay,1,unknown,,,,https://www.lesswrong.com/users/shay
+pranomostro,1,unknown,,,,https://www.lesswrong.com/users/pranomostro
+Jayjay,1,confirmed,Jay Schreiber,full_name: LessWrong profile,,https://www.lesswrong.com/users/jay-schreiber
+GMM,1,unknown,,,,https://www.lesswrong.com/users/gmm
+Moebius314,1,unknown,,,,https://www.lesswrong.com/users/moebius314
+ceru23,1,confirmed,Claudio Ceruti,full_name: LessWrong profile,,https://www.lesswrong.com/users/ceru23
+Epirito,1,unknown,,,,https://www.lesswrong.com/users/epirito
+Darmani,1,unknown,,,,https://www.lesswrong.com/users/darmani
+nsokolsky,1,confirmed,Nikita Sokolsky,full_name: LessWrong profile,,https://www.lesswrong.com/users/nsokolsky
+alyssavance,1,confirmed,Alyssa Vance,full_name: LessWrong profile,,https://www.lesswrong.com/users/alyssavance
+bmg,1,unknown,,,,https://www.lesswrong.com/users/bmg
+fiso64,1,unknown,,,,https://www.lesswrong.com/users/fiso64
+theflowerpot,1,unknown,,,,https://www.lesswrong.com/users/theflowerpot
+MSRayne,1,unknown,,,,https://www.lesswrong.com/users/msrayne
+dbasch,1,confirmed,Diego Basch,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/dbasch
+Crissman,1,probable,,,,https://www.lesswrong.com/users/crissman
+JasperGeh,1,confirmed,Jasper Götting,agent: GitHub gist profile under the identical handle JasperGeh is labeled Jasper Götting.,https://gist.github.com/JasperGeh,https://www.lesswrong.com/users/jaspergeh
+kman,1,unknown,,,,https://www.lesswrong.com/users/kman
+jem-mosig,1,confirmed,Johannes E. M. Mosig,full_name: LessWrong profile,,https://www.lesswrong.com/users/jem-mosig
+Sable,1,unknown,,,,https://www.lesswrong.com/users/sable
+tamera,1,confirmed,Tamera Lanham,agent: LW bio gives email tamera.lanham and Facebook name Tamera Lanham,https://www.lesswrong.com/users/tamera,https://www.lesswrong.com/users/tamera
+BrainFrog,1,probable,,,,https://www.lesswrong.com/users/brainfrog
+Artaxerxes,1,pseudonym,,,,https://www.lesswrong.com/users/artaxerxes
+randomstring,1,unknown,,,,https://www.lesswrong.com/users/randomstring
+Letti,1,unknown,,,,https://www.lesswrong.com/users/letti
+Netcentrica,1,probable,,,,https://www.lesswrong.com/users/netcentrica
+visiax,1,unknown,,,,https://www.lesswrong.com/users/visiax
+wilm,1,unknown,,,,https://www.lesswrong.com/users/wilm
+Luk27182,1,unknown,,,,https://www.lesswrong.com/users/luk27182
+Am8ryllis,1,unknown,,,,https://www.lesswrong.com/users/am8ryllis
+JonathanRystroem,1,confirmed,Jonathan Rystroem,agent: Handle is a personal name written together,,https://www.lesswrong.com/users/jonathanrystroem
+Steinthal,1,unknown,,,,https://www.lesswrong.com/users/steinthal
+eSpencer,1,probable,,,,https://www.lesswrong.com/users/espencer
+CRG,1,confirmed,Carlos Ramón Guevara,agent: Post byline lists Carlos Ramón Guevara among Conjecture authors; the only unmatched author for handle CRG.,,https://www.lesswrong.com/users/carlos-ramon-guevara
+Aorou,1,unknown,,,,https://www.lesswrong.com/users/adnll
+yieldthought,1,confirmed,Mark O'Connor,agent: GitHub yieldthought links own blog yieldthought.com and shows name,https://github.com/yieldthought,https://www.lesswrong.com/users/yieldthought
+Carn,1,unknown,,,,https://www.lesswrong.com/users/carn
+DialecticEel,1,unknown,,,,https://www.lesswrong.com/users/dialecticeel
+Kerry,1,unknown,,,,https://www.lesswrong.com/users/kerry
+Tehdastehdas,1,confirmed,Harri K. Hiltunen,full_name: LessWrong profile,,https://www.lesswrong.com/users/tehdastehdas
+squek,1,unknown,,,,https://www.lesswrong.com/users/squek
+eva_,1,unknown,,,,https://www.lesswrong.com/users/eva_
+myren,1,unknown,,,,https://www.lesswrong.com/users/myren
+benedelman,1,confirmed,Ben Edelman,agent: Handle is a personal name; post co-listed with Boaz Barak.,,https://www.lesswrong.com/users/benedelman
+mk54,1,unknown,,,,https://www.lesswrong.com/users/mk54
+awenonian,1,unknown,,,,https://www.lesswrong.com/users/awenonian
+Beeblebrox,1,unknown,,,,https://www.lesswrong.com/users/beeblebrox
+weverka,1,unknown,,,,https://www.lesswrong.com/users/weverka
+ErgoEcho,1,unknown,,,,https://www.lesswrong.com/users/ergoecho
+ajc586,1,unknown,,,,https://www.lesswrong.com/users/ajc586
+LacrimalBird,1,unknown,,,,https://www.lesswrong.com/users/lacrimalbird
+Vestozia,1,unknown,,,,https://www.lesswrong.com/users/vestozia
+worried-techno-optimist,1,unknown,,,,https://www.lesswrong.com/users/worried-techno-optimist
+sen,1,unknown,,,,https://www.lesswrong.com/users/sen
+TinkerBird,1,unknown,,,,https://www.lesswrong.com/users/tinkerbird
+PonPonPon,1,unknown,,,,https://www.lesswrong.com/users/ponponpon
+ssadler,1,confirmed,Scott Sadler,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/ssadler
+jonmenaster,1,confirmed,Jon Menaster,agent: Handle is a personal name written together,,https://www.lesswrong.com/users/jonmenaster
+Deruwyn,1,confirmed,Deruwyn Arnor,full_name: LessWrong profile,,https://www.lesswrong.com/users/deruwyn
+dmcs,1,unknown,,,,https://www.lesswrong.com/users/dmcs
+judson,1,confirmed,Andrew Judson,full_name: LessWrong profile,,https://www.lesswrong.com/users/judson
+jbash,1,unknown,,,,https://www.lesswrong.com/users/jbash
+GeneSmith,1,confirmed,Gene Smith,full_name: LessWrong profile,,https://www.lesswrong.com/users/genesmith
+Phil3,1,unknown,,,,https://www.lesswrong.com/users/phil3
+tony,1,unknown,,,,https://www.lesswrong.com/users/tony-1
+Slimepriestess,1,confirmed,Octavia Nouzen,full_name: LessWrong profile,,https://www.lesswrong.com/users/hivewired
+JohnGreer,1,confirmed,John Greer,agent: LW bio links johncgreer.com; handle is a personal name,https://www.johncgreer.com/,https://www.lesswrong.com/users/johngreer
+kornai,1,confirmed,Andras Kornai,full_name: LessWrong profile,,https://www.lesswrong.com/users/kornai
+DavidLeoVeksler@gmail.com,1,confirmed,David Veksler,full_name: LessWrong profile,,https://www.lesswrong.com/users/davidleoveksler-gmail-com
+GaPa,1,unknown,,,,https://www.lesswrong.com/users/gapa
+Decaeneus,1,unknown,,,,https://www.lesswrong.com/users/decaeneus
+Omid,1,unknown,,,,https://www.lesswrong.com/users/omid
+WitchBOT,1,unknown,,,,https://www.lesswrong.com/users/witchbot
+JerkyTreats,1,unknown,,,,https://www.lesswrong.com/users/jerkytreats
+JenniferRM,1,unknown,,,,https://www.lesswrong.com/users/jenniferrm
+Anomalous,1,pseudonym,,,,https://www.lesswrong.com/users/anomalous
+Blaine,1,confirmed,Blaine William Rogers,full_name: LessWrong profile,,https://www.lesswrong.com/users/blaine
+laserfiche,1,unknown,,,,https://www.lesswrong.com/users/laserfiche
+rgould,1,confirmed,Rhys Gould,full_name: LessWrong profile,,https://www.lesswrong.com/users/rgould
+Denreik,1,unknown,,,,https://www.lesswrong.com/users/denreik
+portr.,1,unknown,,,,https://www.lesswrong.com/users/ryepooh
+simon,1,unknown,,,,https://www.lesswrong.com/users/simon
+Foyle,1,unknown,,,,https://www.lesswrong.com/users/foyle
+Gabin,1,confirmed,Gabin Kolly,"agent: Post text says ""Gabin Kolly and Charbel-Raphael Segerie contributed equally""; the post is by Charbel-Raphael and Gabin.",,https://www.lesswrong.com/users/gabin-kolly
+Carson,1,probable,,,,https://www.lesswrong.com/users/carson-1
+JakubK,1,probable,,,,https://www.lesswrong.com/users/jakubk
+Muyyd,1,unknown,,,,https://www.lesswrong.com/users/muyyd
+dankrad,1,probable,,,,https://www.lesswrong.com/users/dankrad
+mespa,1,confirmed,Manuel España,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/mespa
+rime,1,unknown,,,,https://www.lesswrong.com/users/rime
+rainy,1,unknown,,,,https://www.lesswrong.com/users/rainy
+irving,1,unknown,,,,https://www.lesswrong.com/users/irving
+austinsilveria,1,confirmed,Austin Silveria,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/austinsilveria
+jmh,1,unknown,,,,https://www.lesswrong.com/users/jmh
+alenoach,1,unknown,,,,https://www.lesswrong.com/users/alenoach
+Valdes,1,unknown,,,,https://www.lesswrong.com/users/cossontvaldes
+afspies,1,confirmed,Alex Spies,full_name: LessWrong profile,,https://www.lesswrong.com/users/afspies
+Kinrany,1,probable,,,,https://www.lesswrong.com/users/kinrany-1
+tjaffee,1,unknown,,,,https://www.lesswrong.com/users/tjaffee
+__RicG__,1,unknown,,,,https://www.lesswrong.com/users/__ricg__
+machinebiology,1,unknown,,,,https://www.lesswrong.com/users/machinebiology
+AidanGoth,1,confirmed,Aidan Goth,agent: Handle is a personal name written together.,,https://www.lesswrong.com/users/aidangoth
+petersalib,1,confirmed,Peter Salib,agent: Handle is a personal name written together.,,https://www.lesswrong.com/users/petersalib
+the8thbit,1,unknown,,,,https://www.lesswrong.com/users/the8thbit-1
+ArisC,1,unknown,,,,https://www.lesswrong.com/users/arisc
+APaleBlueDot,1,unknown,,,,https://www.lesswrong.com/users/apalebluedot
+snerx,1,unknown,,,,https://www.lesswrong.com/users/snerx
+Snorkelfarsan,1,confirmed,Philip Skogsberg,full_name: LessWrong profile,,https://www.lesswrong.com/users/snorkelfarsan
+Bastumannen,1,confirmed,Sven Karl Fredrik Rökaeus,full_name: LessWrong profile,,https://www.lesswrong.com/users/bastumannen
+Phosphorous,1,unknown,,,,https://www.lesswrong.com/users/phosphorous
+JuliaHP,1,confirmed,Julia Persson,agent: Post text: work done by Tamsin Leake and Julia Persson; listed authors are those two,https://www.lesswrong.com/posts/,https://www.lesswrong.com/users/juliahp
+AronT,1,unknown,,,,https://www.lesswrong.com/users/aront
+fsh,1,unknown,,,,https://www.lesswrong.com/users/fsh
+nickasaf,1,probable,,,,https://www.lesswrong.com/users/nickasaf
+ntran,1,confirmed,Nguyen Tran,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/ntran
+MichaelEinhorn,1,confirmed,Michael Einhorn,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/michaeleinhorn
+SimonBiggs,1,confirmed,Simon Biggs,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/simonbiggs
+archeon,1,unknown,,,,https://www.lesswrong.com/users/archeon
+benjaminko,1,confirmed,Benjamin Ko,agent: Handle is a personal name written together,,https://www.lesswrong.com/users/benjamink
+jazcarretao,1,confirmed,Juan Azcarreta Ortiz,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/jazcarretao
+DFNaiff,1,confirmed,Danilo Naiff,full_name: LessWrong profile,,https://www.lesswrong.com/users/danilo-naiff
+momom2,1,confirmed,Amaury LORIN,full_name: LessWrong profile,,https://www.lesswrong.com/users/momom2
+vicchain,1,unknown,,,,https://www.lesswrong.com/users/vicchain
+Calecute,1,unknown,,,,https://www.lesswrong.com/users/calecute
+Peterpiper,1,confirmed,Peter PiPer,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/peterpiper
+dp,1,unknown,,,,https://www.lesswrong.com/users/dp
+MichaelDennis,1,confirmed,Michael Dennis,full_name: LessWrong profile,,https://www.lesswrong.com/users/michaeldennis
+Clairstan,1,unknown,,,,https://www.lesswrong.com/users/clairstan
+JNS,1,confirmed,Jesper Nørregaard Sørensen,full_name: LessWrong profile,,https://www.lesswrong.com/users/jns
+utilon,1,confirmed,Utilon Maximus,full_name: LessWrong profile,,https://www.lesswrong.com/users/utilon
+GravitasGradient,1,unknown,,,,https://www.lesswrong.com/users/gravitasgradient
+SelonNerias,1,unknown,,,,https://www.lesswrong.com/users/selonnerias
+gcmac,1,confirmed,Graham McAlister,full_name: LessWrong profile,,https://www.lesswrong.com/users/gcmac
+Nathan,1,unknown,,,,https://www.lesswrong.com/users/nathan
+mephistopheles,1,unknown,,,,https://www.lesswrong.com/users/mephistopheles-1
+PatrickL,1,unknown,,,,https://www.lesswrong.com/users/patrickl
+SCP,1,unknown,,,,https://www.lesswrong.com/users/scp
+alex.herwix,1,unknown,,,,https://www.lesswrong.com/users/alex-herwix
+MPotter,1,unknown,,,,https://www.lesswrong.com/users/mpotter
+johnhalstead,1,confirmed,John Halstead,agent: Handle is a personal name written together.,,https://www.lesswrong.com/users/johnhalstead
+omegastick,1,probable,,,,https://www.lesswrong.com/users/omegastick
+AI-doom,1,unknown,,,,https://www.lesswrong.com/users/ai-doom
+fibonaccho,1,confirmed,Connor Pancoast,full_name: LessWrong profile,,https://www.lesswrong.com/users/fibonaccho
+ImmortalityOrDeathByAGI,1,unknown,,,,https://www.lesswrong.com/users/immortalityordeathbyagi
+EllenaR,1,unknown,,,,https://www.lesswrong.com/users/ellenar
+Ali,1,probable,,,,https://www.lesswrong.com/users/ali-1
+MrArrogant,1,unknown,,,,https://www.lesswrong.com/users/mrarrogant
+kgldeshapriya,1,unknown,,,,https://www.lesswrong.com/users/kgldeshapriya
+paulom,1,probable,,,,https://www.lesswrong.com/users/paulom
+307th,1,unknown,,,,https://www.lesswrong.com/users/307th
+pierlucadoro,1,confirmed,Pierluca D'Oro,name_shaped: equals a corpus author's name,,https://www.lesswrong.com/users/pierlucadoro
+i,1,unknown,,,,https://www.lesswrong.com/users/i
+Arenamontanus,1,unknown,,,,https://www.lesswrong.com/users/arenamontanus
+AdamYedidia,1,confirmed,Adam Yedidia,full_name: LessWrong profile,,https://www.lesswrong.com/users/adamyedidia
+HarrietW,1,probable,,,,https://www.lesswrong.com/users/harrietw
+acabodi,1,unknown,,,,https://www.lesswrong.com/users/acabodi
+ShayBenMoshe,1,confirmed,Shay Ben Moshe,full_name: LessWrong profile,,https://www.lesswrong.com/users/shaybenmoshe
+Junio,1,unknown,,,,https://www.lesswrong.com/users/junio
+Cago,1,unknown,,,,https://www.lesswrong.com/users/cago
+Juno,1,confirmed,Juno Woods,full_name: LessWrong profile,,https://www.lesswrong.com/users/juno
+Mlxa,1,unknown,,,,https://www.lesswrong.com/users/mlxa
+blallo,1,unknown,,,,https://www.lesswrong.com/users/blallo
+ACrackedPot,1,unknown,,,,https://www.lesswrong.com/users/acrackedpot
+claudia.biancotti,1,confirmed,Claudia Biancotti,name_shaped: equals a corpus author's name,,https://www.lesswrong.com/users/claudia-biancotti
+DawnLu,1,unknown,,,,https://www.lesswrong.com/users/dawnlu
+amayhew,1,confirmed,Alex Mayhew,"agent: Bio links the Western University profile alex_mayhew and his blog, handle amayhew.",,https://www.lesswrong.com/users/amayhew
+StellaAthena,1,confirmed,Stella Biderman,full_name: LessWrong profile,,https://www.lesswrong.com/users/stellaathena
+agg,1,confirmed,Andrew Gritsevskiy,full_name: LessWrong profile,,https://www.lesswrong.com/users/agg
+SCho,1,confirmed,Seong Hah Cho,full_name: LessWrong profile,,https://www.lesswrong.com/users/scho
+goodgravy,1,probable,,,,https://www.lesswrong.com/users/goodgravy
+AvitalM,1,unknown,,,,https://www.lesswrong.com/users/avitalm
+Molly,1,confirmed,Molly G Hickman,full_name: LessWrong profile,,https://www.lesswrong.com/users/molly
+TeaSea,1,unknown,,,,https://www.lesswrong.com/users/teasea
+PeteJ,1,confirmed,Pete J,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/petej
+gaspode,1,probable,,,,https://www.lesswrong.com/users/gaspode
+dschwarz,1,unknown,,,,https://www.lesswrong.com/users/dschwarz
+devrandom,1,confirmed,Dev Random,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/devrandom
+hmys,1,unknown,,,,https://www.lesswrong.com/users/hmys
+latterframe,1,unknown,,,,https://www.lesswrong.com/users/latterframe
+meemi,1,unknown,,,,https://www.lesswrong.com/users/meemi
+hannagabor,1,confirmed,Hanna Gabor,agent: Handle is a personal name; GitHub name Hanna Gabor.,,https://www.lesswrong.com/users/hannagabor
+debrevitatevitae,1,confirmed,Cindy Wu,full_name: LessWrong profile,,https://www.lesswrong.com/users/debrevitatevitae
+Morgan,1,unknown,,,,https://www.lesswrong.com/users/morgan-2
+Proica,1,unknown,,,,https://www.lesswrong.com/users/proica
+teraflipflop,1,unknown,,,,https://www.lesswrong.com/users/teraflipflop
+KlaRo,1,unknown,,,,https://www.lesswrong.com/users/klaro
+kcyras,1,confirmed,Kristijonas Cyras,agent: Handle is initial plus surname; GitHub name matches.,,https://www.lesswrong.com/users/kcyras
+IwanWilliams,1,confirmed,Iwan Williams,agent: Handle is a personal name written together.,,https://www.lesswrong.com/users/iwanwilliams
+eigenvalue,1,unknown,,,,https://www.lesswrong.com/users/eigenvalue
+davidconrad,1,confirmed,David Conrad,agent: Handle is a personal name written together,,https://www.lesswrong.com/users/davidconrad
+sijarvis,1,unknown,,,,https://www.lesswrong.com/users/sijarvis
+JackS,1,unknown,,,,https://www.lesswrong.com/users/jacks
+samarnesen,1,confirmed,Sam Arnesen,agent: Handle is a personal name written together.,,https://www.lesswrong.com/users/samarnesen
+zhaoweizhang,1,confirmed,Zhaowei Zhang,full_name: LessWrong profile,,https://www.lesswrong.com/users/zhaoweizhang
+nps29,1,probable,,,,https://www.lesswrong.com/users/nps29
+sammyboiz,1,unknown,,,,https://www.lesswrong.com/users/sammyboiz
+FVelde,1,unknown,,,,https://www.lesswrong.com/users/fvelde
+taufeeque,1,unknown,,,,https://www.lesswrong.com/users/taufeeque
+verbalshadow,1,probable,,,,https://www.lesswrong.com/users/verbalshadow
+kaler,1,unknown,,,,https://www.lesswrong.com/users/kaler
+kh4dien,1,probable,,,,https://www.lesswrong.com/users/kh4dien
+danwil,1,unknown,,,,https://www.lesswrong.com/users/danwil
+htlou,1,confirmed,Hantao Lou,full_name: LessWrong profile,,https://www.lesswrong.com/users/htlou
+doomyeser,1,pseudonym,,,,https://www.lesswrong.com/users/doomyeser
+gb,1,unknown,,,,https://www.lesswrong.com/users/gb
+OwenChen,1,confirmed,Owen Chen,agent: Handle is a personal name written together.,,https://www.lesswrong.com/users/owenchen
+octavo,1,unknown,,,,https://www.lesswrong.com/users/octavo
+aksh-n,1,confirmed,Akshat Naik,full_name: LessWrong profile,,https://www.lesswrong.com/users/aksh-n
+iwis,1,confirmed,Dariusz Daćko,full_name: LessWrong profile,,https://www.lesswrong.com/users/iwis
+25Hour,1,unknown,,,,https://www.lesswrong.com/users/aaron-kaufman
+Tolga,1,confirmed,Tolga Bilge,full_name: LessWrong profile,,https://www.lesswrong.com/users/tolga
+Farhan,1,confirmed,Farhan Shafiq,full_name: LessWrong profile,,https://www.lesswrong.com/users/farhan
+phdead,1,confirmed,Aniruddha Nrusimha,full_name: LessWrong profile,,https://www.lesswrong.com/users/phdead
+bensenberner,1,confirmed,Benjamin Lerner,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/bensenberner
+danibalcells,1,confirmed,Daniel Balcells,own_paper: arXiv 2410.08869 linked from their post,,https://www.lesswrong.com/users/danibalcells
+moonlightmaze,1,confirmed,Byron Tomes,full_name: LessWrong profile,,https://www.lesswrong.com/users/moonlightmaze
+Tahp,1,unknown,,,,https://www.lesswrong.com/users/tahp
+Snowyiu,1,unknown,,,,https://www.lesswrong.com/users/snowyiu
+cash,1,unknown,,,,https://www.lesswrong.com/users/cash
+jeremtti,1,unknown,,,,https://www.lesswrong.com/users/jeremtti
+ryan.lowe,1,confirmed,Ryan Lowe,name_shaped: equals a corpus author's name,,https://www.lesswrong.com/users/ryan-lowe
+zoop,1,unknown,,,,https://www.lesswrong.com/users/zoop
+sej2020,1,unknown,,,,https://www.lesswrong.com/users/sej2020
+alexandraabbas,1,confirmed,Alexandra Abbas,name_shaped: equals a corpus author's name,,https://www.lesswrong.com/users/alexandraabbas
+rrenaud,1,unknown,,,,https://www.lesswrong.com/users/rrenaud
+nsage,1,unknown,,,,https://www.lesswrong.com/users/nsage
+bfitzgerald3132,1,confirmed,Ben Fitzgerald,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/bfitzgerald3132
+themis,1,unknown,,,,https://www.lesswrong.com/users/themis-1
+uhbif19,1,unknown,,,,https://www.lesswrong.com/users/uhbif19
+rife,1,unknown,,,,https://www.lesswrong.com/users/rife
+CalebMaresca,1,confirmed,Caleb Maresca,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/calebmaresca
+winstonBosan,1,unknown,,,,https://www.lesswrong.com/users/winstonbosan
+rvnnt,1,unknown,,,,https://www.lesswrong.com/users/rvnnt
+jacquesallen,1,confirmed,Jacques Allen,agent: Handle is a personal name written together,,https://www.lesswrong.com/users/jacquesallen
+andrejfsantos,1,unknown,,,,https://www.lesswrong.com/users/andrejfsantos
+Rudaiba,1,unknown,,,,https://www.lesswrong.com/users/rudaiba
+rotatingpaguro,1,pseudonym,,,,https://www.lesswrong.com/users/rotatingpaguro
+st3rlxx,1,unknown,,,,https://www.lesswrong.com/users/st3rlxx
+kyjohnso,1,confirmed,Kyle Matthew Johnson,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/kyjohnso
+Archimedes,1,unknown,,,,https://www.lesswrong.com/users/archimedes
+mgfcatherall,1,unknown,,,,https://www.lesswrong.com/users/mgfcatherall
+pandelis,1,confirmed,Pandelis Mouratoglou,full_name: LessWrong profile,,https://www.lesswrong.com/users/pandelis
+dlaptev,1,confirmed,Daniil Laptev,full_name: LessWrong profile,,https://www.lesswrong.com/users/dlaptev
+denisemester,1,unknown,,,,https://www.lesswrong.com/users/denisemester
+DieSab,1,confirmed,Diego Sabajo,full_name: LessWrong profile,,https://www.lesswrong.com/users/diesab
+tlevin,1,confirmed,Trevor L,full_name: LessWrong profile,,https://www.lesswrong.com/users/tlevin
+aludert,1,confirmed,Alejandro Ludert,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/aludert
+Luck,1,unknown,,,,https://www.lesswrong.com/users/luck-1
+fidgetsinner,1,unknown,,,,https://www.lesswrong.com/users/fidgetsinner
+johncrox,1,confirmed,John Crox,agent: Handle is a personal name written together,,https://www.lesswrong.com/users/johncrox
+Annapurna,1,unknown,,,,https://www.lesswrong.com/users/annapurna
+mxTheo,1,confirmed,Michael Xavier Theodore,full_name: LessWrong profile,,https://www.lesswrong.com/users/mxtheo
+guitchounts,1,confirmed,Grigori Guitchounts,full_name: LessWrong profile,,https://www.lesswrong.com/users/guitchounts
+jfernando,1,confirmed,Jesseba Fernando,full_name: LessWrong profile,,https://www.lesswrong.com/users/jfernando
+hive,1,unknown,,,,https://www.lesswrong.com/users/hive
+mkualquiera,1,unknown,,,,https://www.lesswrong.com/users/mkualquiera
+welfvh,1,confirmed,Welf von Hören,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/welfvh
+vitaliya,1,unknown,,,,https://www.lesswrong.com/users/vitaliya
+noise-field,1,confirmed,Vladislav Tushkanov,full_name: LessWrong profile,,https://www.lesswrong.com/users/a-p-1
+glauberdebona,1,confirmed,Glauber De Bona,full_name: LessWrong profile,,https://www.lesswrong.com/users/glauberdebona
+NoahCWilson,1,confirmed,Noah C. Wilson,agent: Handle is a personal name with middle initial,,https://www.lesswrong.com/users/noahcwilson
+G~,1,unknown,,,,https://www.lesswrong.com/users/gal-1
+TerriLeaf,1,unknown,,,,https://www.lesswrong.com/users/terrileaf
+kaime,1,confirmed,khalid ali,full_name: LessWrong profile,,https://www.lesswrong.com/users/kaime
+dmanningcoe,1,unknown,,,,https://www.lesswrong.com/users/dmanningcoe
+A2z,1,confirmed,Allen Schmaltz,agent: LW bio links allenschmaltz.github.io and the linked paper has Allen Schmaltz as sole author.,https://allenschmaltz.github.io/,https://www.lesswrong.com/users/a2z-1
+tomdekan,1,confirmed,Tom Dekan,full_name: LessWrong profile,,https://www.lesswrong.com/users/tomd-hey-com
+humnrdble,1,probable,,,,https://www.lesswrong.com/users/humnrdble
+phenomanon,1,unknown,,,,https://www.lesswrong.com/users/phenomanon
+erik,1,unknown,,,,https://www.lesswrong.com/users/erik-3
+4gate,1,confirmed,Adriano Hernandez,"agent: Post byline Emile Delcourt, David Baek, Adriano Hernandez, Erik Nordby; the only unmatched author is Adriano.",,https://www.lesswrong.com/users/4gate
+alexisbellot,1,confirmed,Alexis Bellot,full_name: LessWrong profile,,https://www.lesswrong.com/users/alexisbellot
+Randaly,1,unknown,,,,https://www.lesswrong.com/users/randaly
+Sliqz,1,unknown,,,,https://www.lesswrong.com/users/sliqz
+lauriewired,1,unknown,,,,https://www.lesswrong.com/users/lauriewired
+sunchipsster,1,confirmed,Chen Sun,full_name: LessWrong profile,,https://www.lesswrong.com/users/sunchipsster
+RobT,1,unknown,,,,https://www.lesswrong.com/users/robt
+Yoav,1,confirmed,Yoav Tzfati,full_name: LessWrong profile,,https://www.lesswrong.com/users/yoav
+julianjm,1,confirmed,Julian J. M.,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/julianjm
+Adriaan,1,unknown,,,,https://www.lesswrong.com/users/adriaan
+abstractapplic,1,unknown,,,,https://www.lesswrong.com/users/abstractapplic
+ayoakin,1,unknown,,,,https://www.lesswrong.com/users/ayoakin
+tz3r0n4r,1,confirmed,Murshed Al Amin,full_name: LessWrong profile,,https://www.lesswrong.com/users/tz3r0n4r
+EmilyinAI,1,unknown,,,,https://www.lesswrong.com/users/emilyinai
+alapmi,1,unknown,,,,https://www.lesswrong.com/users/alapmi
+extinction-bounties,1,confirmed,Extinction Bounties,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/extinction-bounties
+henryj,1,confirmed,Henry J,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/henryj
+akarlin,1,confirmed,Anatoly Karlin,full_name: LessWrong profile,,https://www.lesswrong.com/users/akarlin
+tylermjohn ,1,unknown,,,,https://www.lesswrong.com/users/tylermjohn
+Dentosal,1,confirmed,Hannes Karppila,full_name: LessWrong profile,,https://www.lesswrong.com/users/dentosal
+HenriLemoine,1,confirmed,Henri Lemoine,full_name: LessWrong profile,,https://www.lesswrong.com/users/henrilemoine
+_mp_,1,unknown,,,,https://www.lesswrong.com/users/_mp_
+aggliu,1,confirmed,Allen Liu,agent: Own post text says the primary scriptwriter was Allen Liu (the author),https://www.lesswrong.com/users/aggliu,https://www.lesswrong.com/users/aggliu
+AndresCampero,1,unknown,,,,https://www.lesswrong.com/users/andrescampero
+KFinn,1,confirmed,Kevin Finn,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/kfinn
+prue,1,unknown,,,,https://www.lesswrong.com/users/prue
+tuphs,1,unknown,,,,https://www.lesswrong.com/users/tuphs
+alex-kazda,1,confirmed,Alexandr Kazda,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/alex-kazda
+denkenberger,1,confirmed,David Denkenberger,full_name: LessWrong profile,,https://www.lesswrong.com/users/denkenberger
+woog,1,confirmed,Alice Rigg,full_name: LessWrong profile,,https://www.lesswrong.com/users/woog
+pradyuprasad,1,confirmed,Pradyumna Prasad,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/pradyuprasad
+aswani,1,unknown,,,,https://www.lesswrong.com/users/aswani
+lovagrus,1,unknown,,,,https://www.lesswrong.com/users/lovagrus
+Jada42,1,unknown,,,,https://www.lesswrong.com/users/jada42
+LizaT,1,unknown,,,,https://www.lesswrong.com/users/lizat
+JasperTimm,1,confirmed,Jasper Timm,name_shaped: equals a corpus author's name,,https://www.lesswrong.com/users/jaspertimm
+KevinWei,1,confirmed,Kevin Wei,name_shaped: equals a corpus author's name,,https://www.lesswrong.com/users/kevinwei
+muggleschoolbus,1,unknown,,,,https://www.lesswrong.com/users/muggleschoolbus
+hassandawy,1,unknown,,,,https://www.lesswrong.com/users/hassandawy
+vasusharma55,1,confirmed,Vasu Sharma,name_shaped: equals a corpus author's name,,https://www.lesswrong.com/users/vasusharma55
+Davey,1,probable,,,,https://www.lesswrong.com/users/davey
+smallsilo,1,confirmed,Siao Si,full_name: LessWrong profile,,https://www.lesswrong.com/users/monstrologies
+JeremySchlatter,1,confirmed,Jeremy Schlatter,name_shaped: equals a corpus author's name,,https://www.lesswrong.com/users/jeremyschlatter
+oskarkraak,1,confirmed,Oskar Kraak,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/oskarkraak
+Wayne,1,confirmed,Wayne Tee,full_name: LessWrong profile,,https://www.lesswrong.com/users/wayne
+alexdzm,1,probable,,,,https://www.lesswrong.com/users/alexdzm
+jacoba,1,unknown,,,,https://www.lesswrong.com/users/jacoba-1
+yaumeng,1,confirmed,Yau-Meng Wong,"agent: Post says work by Daria Ivanova, Yau-Meng Wong, Nicholas Chen, Vishnu Vardhan; handle matches Yau-Meng.",,https://www.lesswrong.com/users/yaumeng
+eleventhsavi0r,1,unknown,,,,https://www.lesswrong.com/users/eleventhsavi0r
+CC4CI,1,unknown,,,,https://www.lesswrong.com/users/cc4ci
+awu,1,probable,,,,https://www.lesswrong.com/users/awu
+aryopg,1,confirmed,Aryo Pradipta Gema,full_name: LessWrong profile,,https://www.lesswrong.com/users/aryopg
+galvsk,1,confirmed,Galvin Khara,full_name: LessWrong profile,,https://www.lesswrong.com/users/galvsk
+lccqqqqq,1,probable,,,,https://www.lesswrong.com/users/lccqqqqq
+Zabor,1,unknown,,,,https://www.lesswrong.com/users/zabor
+hrbigelow,1,confirmed,Henry R. Bigelow,own_paper: arXiv 2505.18373 linked from their post,,https://www.lesswrong.com/users/hrbigelow
+mntss,1,unknown,,,,https://www.lesswrong.com/users/mntss
+Mackam,1,unknown,,,,https://www.lesswrong.com/users/mackam
+JakeArgent,1,unknown,,,,https://www.lesswrong.com/users/jakeargent
+leonidas1712,1,confirmed,Leonidas Raghav,full_name: LessWrong profile,,https://www.lesswrong.com/users/leonidas1712
+tanagrabeast,1,confirmed,Mitchell Howe,full_name: LessWrong profile,,https://www.lesswrong.com/users/tanagrabeast
+zfying,1,confirmed,Zhuofan (Josh) Ying,full_name: LessWrong profile,,https://www.lesswrong.com/users/zfying
+raphael,1,confirmed,Raphael Sarfati,full_name: LessWrong profile,,https://www.lesswrong.com/users/raphael-2
+ollie,1,unknown,,,,https://www.lesswrong.com/users/ollie-1
+oliverfm,1,confirmed,Oliver Makins,full_name: LessWrong profile,,https://www.lesswrong.com/users/oliverfm
+andrq,1,confirmed,Andrew Qin,"agent: Post text lists ""Authors: Andrew Qin*, Tim Hua*, ..."" matching the post authors.",,https://www.lesswrong.com/users/andrq
+dawnstrata,1,unknown,,,,https://www.lesswrong.com/users/dawnstrata
+axiomatic,1,unknown,,,,https://www.lesswrong.com/users/axiomatic-1
+Jkreindler,1,confirmed,Jonathan Kreindler,full_name: LessWrong profile,,https://www.lesswrong.com/users/jkreindler
+Tahmatem,1,unknown,,,,https://www.lesswrong.com/users/tahmatem
+DAL,1,unknown,,,,https://www.lesswrong.com/users/dal
+ivanvmoreno,1,confirmed,Iván Vicente Moreno Cencerrado,"agent: Post is the write-up of a paper whose author list maps to the post authors, leaving this name.",,https://www.lesswrong.com/users/ivanvmoreno
+jakob.stenseke@gmail.com,1,confirmed,Jakob Stenseke,full_name: LessWrong profile,,https://www.lesswrong.com/users/jakob-stenseke-gmail-com
+Helen.ix,1,unknown,,,,https://www.lesswrong.com/users/helen-ix
+harrymayne,1,confirmed,Harry Mayne,name_shaped: equals a corpus author's name,,https://www.lesswrong.com/users/harrymayne
+ryanothnielkearns,1,confirmed,Ryan Othniel Kearns,full_name: LessWrong profile,,https://www.lesswrong.com/users/ryanothnielkearns
+Maloew,1,unknown,,,,https://www.lesswrong.com/users/maloew
+TAG,1,confirmed,The Ancient Geek,full_name: LessWrong profile,,https://www.lesswrong.com/users/tag
+dsj,1,confirmed,David Schneider-Joseph,full_name: LessWrong profile,,https://www.lesswrong.com/users/dsj
+d4hines,1,confirmed,Daniel Hines,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/d4hines
+bgradowhite,1,unknown,,,,https://www.lesswrong.com/users/bgradowhite
+entirelyalive,1,confirmed,James Bleckley,full_name: LessWrong profile,,https://www.lesswrong.com/users/entirelyalive
+Malmesbury,1,confirmed,Elmer of Malmesbury,full_name: LessWrong profile,,https://www.lesswrong.com/users/elmer-of-malmesbury
+pataphor,1,confirmed,AI Rights Institute,full_name: LessWrong profile,,https://www.lesswrong.com/users/pataphor
+jchan,1,unknown,,,,https://www.lesswrong.com/users/jchan
+bodry,1,unknown,,,,https://www.lesswrong.com/users/bodry
+sig,1,unknown,,,,https://www.lesswrong.com/users/sig
+Tom938,1,unknown,,,,https://www.lesswrong.com/users/tom938
+bira,1,unknown,,,,https://www.lesswrong.com/users/bira
+Seira,1,unknown,,,,https://www.lesswrong.com/users/seira
+avichal,1,confirmed,Avichal Goel,"agent: Post presents ""our recent paper"" (Goel et al.) with GitHub repo Aviously; handle avichal matches first author Goel.",,https://www.lesswrong.com/users/avichal
+NotAWiz4rd,1,confirmed,Max Werner,full_name: LessWrong profile,,https://www.lesswrong.com/users/notawiz4rd
+hughvd,1,confirmed,Hugh Van Deventer,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/hughvd
+sarun0,1,unknown,,,,https://www.lesswrong.com/users/sarun0
+13580,1,unknown,,,,https://www.lesswrong.com/users/13580
+jleibowich,1,confirmed,Jared Leibowich,full_name: LessWrong profile,,https://www.lesswrong.com/users/jleibowich
+homosapien97,1,confirmed,Currently Pseudonymous,full_name: LessWrong profile,,https://www.lesswrong.com/users/homosapien97
+wolverdude,1,confirmed,Jon Wolverton,full_name: LessWrong profile,,https://www.lesswrong.com/users/wolverdude
+mtaran,1,confirmed,Maksym Taran,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/mtaran
+ohdearohdear,1,unknown,,,,https://www.lesswrong.com/users/ohdearohdear
+ZuiderveldTimJ,1,unknown,,,,https://www.lesswrong.com/users/zuiderveldtimj
+markacochran,1,probable,,,,https://www.lesswrong.com/users/markacochran
+jayterwahl,1,confirmed,Jay Terwahl,agent: Handle is a personal name written together.,,https://www.lesswrong.com/users/jayterwahl
+Tachikoma,1,probable,,,,https://www.lesswrong.com/users/tachikoma
+vedant-badoni,1,unknown,,,,https://www.lesswrong.com/users/vedant-badoni
+The-Turtle,1,probable,,,,https://www.lesswrong.com/users/the-turtle
+cluebbers,1,unknown,,,,https://www.lesswrong.com/users/cluebbers
+Broyojo,1,confirmed,David Andrews,full_name: LessWrong profile,,https://www.lesswrong.com/users/broyojo
+OhadA,1,unknown,,,,https://www.lesswrong.com/users/ohada
+steveld,1,unknown,,,,https://www.lesswrong.com/users/steveld
+speck1447,1,unknown,,,,https://www.lesswrong.com/users/speck1447
+edoinni,1,unknown,,,,https://www.lesswrong.com/users/edoinni
+andreasrobinson,1,confirmed,Andreas Robinson,full_name: LessWrong profile,,https://www.lesswrong.com/users/andreasrobinson
+TheSigillite,1,confirmed,Shayan Shakeri,full_name: LessWrong profile,,https://www.lesswrong.com/users/thesigillite
+yupanqui,1,confirmed,luis yupanqui,full_name: LessWrong profile,,https://www.lesswrong.com/users/yupanqui
+Monketo,1,confirmed,Ihor Protsenko,full_name: LessWrong profile,,https://www.lesswrong.com/users/monketo
+savant,1,unknown,,,,https://www.lesswrong.com/users/savant-1
+fortytwo,1,unknown,,,,https://www.lesswrong.com/users/fortytwo
+Toheed,1,confirmed,Toheed Akhtar,full_name: LessWrong profile,,https://www.lesswrong.com/users/toheed
+CuoreDiVetro,1,unknown,,,,https://www.lesswrong.com/users/cuoredivetro
+SethW,1,confirmed,Seth Wynes,full_name: LessWrong profile,,https://www.lesswrong.com/users/sethw
+Rationalist11235,1,unknown,,,,https://www.lesswrong.com/users/rationalist11235
+ZhanRocks,1,unknown,,,,https://www.lesswrong.com/users/zhanrocks
+Margot,1,confirmed,Margot Stakenborg,full_name: LessWrong profile,,https://www.lesswrong.com/users/margot
+KanHar,1,probable,,,,https://www.lesswrong.com/users/kanhar
+eekay,1,unknown,,,,https://www.lesswrong.com/users/eekay
+niceminus19,1,unknown,,,,https://www.lesswrong.com/users/niceminus19
+mremre,1,unknown,,,,https://www.lesswrong.com/users/mremre
+agrippa,1,probable,,,,https://www.lesswrong.com/users/agrippa
+ivan-gentile,1,confirmed,Ivan Gentile,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/ivan-gentile
+IvanC,1,confirmed,Ivan Cao,full_name: LessWrong profile,,https://www.lesswrong.com/users/ivanc
+ndalton,1,confirmed,Niall Dalton,full_name: LessWrong profile,,https://www.lesswrong.com/users/ndalton
+dillonkn,1,unknown,,,,https://www.lesswrong.com/users/dillonkn
+yeedrag,1,unknown,,,,https://www.lesswrong.com/users/yeedrag
+alexsouly,1,confirmed,Alexandra Souly,own_paper: arXiv 2606.12747 linked from their post,,https://www.lesswrong.com/users/alexsouly
+jameselmore,1,confirmed,James Elmore,agent: Handle is a personal name written together,,https://www.lesswrong.com/users/jameselmore
+PranavG,1,unknown,,,,https://www.lesswrong.com/users/pranavg
+Arush ,1,confirmed,Arush Tagade,full_name: LessWrong profile,,https://www.lesswrong.com/users/arush
+dspeyer,1,confirmed,Daniel Speyer,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/dspeyer
+YQVW,1,unknown,,,,https://www.lesswrong.com/users/yqvw
+janvi,1,probable,,,,https://www.lesswrong.com/users/janvi
+ZachMaas,1,confirmed,Zach Maas,full_name: LessWrong profile,,https://www.lesswrong.com/users/zachmaas
+aaronrose227,1,confirmed,Aaron Rose,name_shaped: equals a corpus author's name,,https://www.lesswrong.com/users/aaronrose227
+seanmagee,1,confirmed,Sean Magee,agent: Handle is a personal name written together.,,https://www.lesswrong.com/users/seanmagee
+makataomu,1,confirmed,Tair Ospanov,full_name: LessWrong profile,,https://www.lesswrong.com/users/makataomu
+0xA,1,unknown,,,,https://www.lesswrong.com/users/0xa
+Methuselah,1,unknown,,,,https://www.lesswrong.com/users/methuselah
+gynoidgearhead,1,pseudonym,,,,https://www.lesswrong.com/users/gynoidgearhead
+lcarbonell,1,confirmed,Lee Carbonell,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/lcarbonell
+TReltgen,1,unknown,,,,https://www.lesswrong.com/users/treltgen
+lj,1,unknown,,,,https://www.lesswrong.com/users/lj
+Smaug123,1,confirmed,Patrick Stevens,agent: GitHub Smaug123 links patrickstevens.co.uk and shows name,https://github.com/Smaug123,https://www.lesswrong.com/users/smaug123
+hauspost,1,confirmed,Johannes Haus,full_name: LessWrong profile,,https://www.lesswrong.com/users/hauspost
+reinthal,1,confirmed,Alexander Reinthal,full_name: LessWrong profile,,https://www.lesswrong.com/users/reinthal
+Lun,1,unknown,,,,https://www.lesswrong.com/users/lun
+TylerH,1,probable,,,,https://www.lesswrong.com/users/tylerh
+evans-tim,1,probable,,,,https://www.lesswrong.com/users/evans-tim
+ksena,1,unknown,,,,https://www.lesswrong.com/users/ksena-1
+AlliedToasters,1,unknown,,,,https://www.lesswrong.com/users/alliedtoasters
+deep,1,unknown,,,,https://www.lesswrong.com/users/deep
+Viliam,1,unknown,,,,https://www.lesswrong.com/users/viliam
+kitft,1,probable,,,,https://www.lesswrong.com/users/kitft
+Hisku,1,unknown,,,,https://www.lesswrong.com/users/hisku
+bpomo,1,confirmed,Ben Pomeranz,full_name: LessWrong profile,,https://www.lesswrong.com/users/bpomo
+Agarfal,1,unknown,,,,https://www.lesswrong.com/users/agarfal
+lisunshiny,1,probable,,,,https://www.lesswrong.com/users/lisunshiny
+yudhister,1,unknown,,,,https://www.lesswrong.com/users/randomwalks
+sassanb,1,confirmed,Sassan Bhanji,full_name: LessWrong profile,,https://www.lesswrong.com/users/sassanb
+makiba,1,unknown,,,,https://www.lesswrong.com/users/makiba
+keivnc,1,unknown,,,,https://www.lesswrong.com/users/keivnc
+rohantohab,1,probable,,,,https://www.lesswrong.com/users/rohantohab
+JackYoung27,1,unknown,,,,https://www.lesswrong.com/users/jackyoung27
+malcolmmurray,1,confirmed,Malcolm Murray,name_shaped: equals a corpus author's name,,https://www.lesswrong.com/users/malcolmmurray
+dwk,1,confirmed,David Williams-King,full_name: LessWrong profile,,https://www.lesswrong.com/users/dwk
+tr5tn,1,confirmed,Tristan Watkins,full_name: LessWrong profile,,https://www.lesswrong.com/users/tr5tn
+AdeOlu,1,unknown,,,,https://www.lesswrong.com/users/adeolu
+lwen2027,1,unknown,,,,https://www.lesswrong.com/users/lwen2027
+jamaklycheva,1,unknown,,,,https://www.lesswrong.com/users/jamaklycheva
+zekem,1,unknown,,,,https://www.lesswrong.com/users/zekem
+EliasSchlie,1,confirmed,Elias Schlie,full_name: LessWrong profile,,https://www.lesswrong.com/users/eliasschlie
+fzaffino,1,unknown,,,,https://www.lesswrong.com/users/fzaffino
+Pjain,1,confirmed,Lou Aino Pfau,full_name: LessWrong profile,,https://www.lesswrong.com/users/pjain
+Rustem,1,confirmed,Rustem Turtayev,full_name: LessWrong profile,,https://www.lesswrong.com/users/rustem
+CandidLind,1,confirmed,Lindsay Donaldson,full_name: LessWrong profile,,https://www.lesswrong.com/users/candidlind
+Jannis,1,probable,,,,https://www.lesswrong.com/users/jannis
+christian-mc,1,unknown,,,,https://www.lesswrong.com/users/christian-mc
+ppal,1,unknown,,,,https://www.lesswrong.com/users/ppal
+sidbaines,1,confirmed,Sid Baines,name_shaped: equals a corpus author's name,,https://www.lesswrong.com/users/sidbaines
+Haru,1,unknown,,,,https://www.lesswrong.com/users/haru-kim
+agulaya24,1,confirmed,Aarik Gulaya,own_paper: arXiv 2605.28969 linked from their post,,https://www.lesswrong.com/users/agulaya24
+WilliamKiely,1,confirmed,William Kiely,agent: Handle is a personal name written together.,,https://www.lesswrong.com/users/williamkiely
+Advik,1,unknown,,,,https://www.lesswrong.com/users/advik
+pithospothos,1,unknown,,,,https://www.lesswrong.com/users/pithospothos
+Donovan,1,probable,,,,https://www.lesswrong.com/users/donovan
+ZZZZZZ,1,confirmed,ZZZ ZZZ,full_name: LessWrong profile,,https://www.lesswrong.com/users/zzzzzz
+AugustMurr,1,confirmed,Muhammed Moharrami,full_name: LessWrong profile,,https://www.lesswrong.com/users/augustmurr
+joanv,1,confirmed,Joan Velja,full_name: LessWrong profile,,https://www.lesswrong.com/users/joanv
+eric-z,1,unknown,,,,https://www.lesswrong.com/users/eric-z
+ofpetro,1,probable,,,,https://www.lesswrong.com/users/ofpetro
+darshanav,1,confirmed,Darshana Venkatadasan,full_name: LessWrong profile,,https://www.lesswrong.com/users/darshanav
+SakshamSingh,1,unknown,,,,https://www.lesswrong.com/users/sakshamsingh
+Hawrani,1,unknown,,,,https://www.lesswrong.com/users/hawrani
+michaelzhang,1,confirmed,Michael Zhang,name_shaped: equals a corpus author's name,,https://www.lesswrong.com/users/michaelzhang
+asmith,1,confirmed,Adam Smith,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/asmith
+lucius,1,unknown,,,,https://www.lesswrong.com/users/lucius
+ishinshah,1,probable,,,,https://www.lesswrong.com/users/ishinshah
+hdhurve,1,unknown,,,,https://www.lesswrong.com/users/hdhurve
+JohnWittle,1,unknown,,,,https://www.lesswrong.com/users/johnwittle
+atryt0ne,1,confirmed,Aniruddh Pramod,full_name: LessWrong profile,,https://www.lesswrong.com/users/atryt0ne
+perduta,1,probable,,,,https://www.lesswrong.com/users/perduta
+edpaulino,1,confirmed,Edward Paulino,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/edpaulino
+skn8733,1,unknown,,,,https://www.lesswrong.com/users/skn8733
+hannahTao,1,confirmed,Hannah Tao,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/hannahtao
+lwroe,1,unknown,,,,https://www.lesswrong.com/users/lwroe
+groblegark,1,unknown,,,,https://www.lesswrong.com/users/groblegark
+Deixis,1,unknown,,,,https://www.lesswrong.com/users/deixis
+kavitak128,1,unknown,,,,https://www.lesswrong.com/users/kavitak128
+elenaajayi,1,confirmed,Elena Ajayi,name_shaped: equals a corpus author's name,,https://www.lesswrong.com/users/elenaajayi
+ifeoluwajayeola,1,unknown,,,,https://www.lesswrong.com/users/ifeoluwajayeola
+onyinyeokoli,1,probable,,,,https://www.lesswrong.com/users/onyinyeokoli
+anaghalate,1,unknown,,,,https://www.lesswrong.com/users/anaghalate
+philh,1,confirmed,Phil Hazelden,"agent: Handle links to philh.net, whose owner is Phil Hazelden.",http://philh.net,https://www.lesswrong.com/users/philh
+gabeorosan,1,probable,,,,https://www.lesswrong.com/users/gabeorosan
+Poynting,1,probable,,,,https://www.lesswrong.com/users/poynting
+nofa,1,unknown,,,,https://www.lesswrong.com/users/nofa
+keshavs,1,confirmed,Keshav Shenoy,full_name: LessWrong profile,,https://www.lesswrong.com/users/keshavs
+Bhalewow,1,confirmed,Ritesh Bhalerao,full_name: LessWrong profile,,https://www.lesswrong.com/users/bhalewow
+Ben,1,confirmed,Ben Lang,full_name: LessWrong profile,,https://www.lesswrong.com/users/ben-lang
+snaz,1,unknown,,,,https://www.lesswrong.com/users/snaz
+PratyushRT,1,confirmed,Pratyush Ranjan Tiwari,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/pratyushrt
+casimirwypyski,1,unknown,,,,https://www.lesswrong.com/users/casimirwypyski
+PurviChaurasia,1,confirmed,Purvi Chaurasia,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/purvichaurasia
+mehnoor,1,unknown,,,,https://www.lesswrong.com/users/mehnoor
+theodorepjs,1,unknown,,,,https://www.lesswrong.com/users/theodorepjs
+sfereido,1,confirmed,Sonia Fereidooni,full_name: LessWrong profile,,https://www.lesswrong.com/users/sfereido
+davids,1,probable,,,,https://www.lesswrong.com/users/davids-1
+dubinsschwarz,1,unknown,,,,https://www.lesswrong.com/users/dubinsschwarz
+anwenh,1,confirmed,Anwen Hao,full_name: LessWrong profile,,https://www.lesswrong.com/users/anwenh
+jasmine.ren,1,unknown,,,,https://www.lesswrong.com/users/jasmine-ren
+cguth7,1,confirmed,Charlie Guthmann,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/cguth7
+arradiat,1,unknown,,,,https://www.lesswrong.com/users/arradiat
+irgolic,1,unknown,,,,https://www.lesswrong.com/users/irgolic
+MerlinS,1,unknown,,,,https://www.lesswrong.com/users/merlins
+ClaireZabel,1,confirmed,Claire Zabel,agent: Handle is a personal name written together.,,https://www.lesswrong.com/users/clairezabel
+therootof3,1,confirmed,Andrzej Szablewski,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/therootof3
+doomistJP,1,pseudonym,,,,https://www.lesswrong.com/users/doomistjp
+haileyjoren,1,confirmed,Hailey Joren,full_name: LessWrong profile,,https://www.lesswrong.com/users/haileyjoren
+AdriansSkapars,1,confirmed,Adrians Skapars,name_shaped: equals a corpus author's name,,https://www.lesswrong.com/users/adriansskapars
+CamilleBerger,1,confirmed,Camille Berger,agent: Handle is a personal name written together.,,https://www.lesswrong.com/users/camilleberger
+dh,1,unknown,,,,https://www.lesswrong.com/users/dh-2
+benjaminalt,1,confirmed,Benjamin Alt,name_shaped: equals a corpus author's name,,https://www.lesswrong.com/users/benjaminalt
+hyannakoudakis,1,unknown,,,,https://www.lesswrong.com/users/hyannakoudakis
+Hamzah,1,probable,,,,https://www.lesswrong.com/users/hamzah
+k3nt,1,unknown,,,,https://www.lesswrong.com/users/k3nt
+voikante,1,unknown,,,,https://www.lesswrong.com/users/voikante
+MBaert,1,unknown,,,,https://www.lesswrong.com/users/mbaert
+navraj,1,confirmed,Nav Raj Vinady,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/navraj
+BIBO,1,probable,,,,https://www.lesswrong.com/users/bibo-1
+jenny.benedict,1,unknown,,,,https://www.lesswrong.com/users/jenny-benedict
+Lucina,1,unknown,,,,https://www.lesswrong.com/users/lucina
+mpi,1,probable,,,,https://www.lesswrong.com/users/mpi-1
+PeacockOfJuno,1,confirmed,M Moran,full_name: LessWrong profile,,https://www.lesswrong.com/users/peacockofjuno
+ixotope,1,unknown,,,,https://www.lesswrong.com/users/ixotope
+jennyyhuang,1,confirmed,Jenny Y. Huang,name_shaped: equals a corpus author's name,,https://www.lesswrong.com/users/jennyyhuang
+jmfan,1,unknown,,,,https://www.lesswrong.com/users/jmfan
+maximillianc,1,probable,,,,https://www.lesswrong.com/users/maximillianc
+hongxianggu,1,confirmed,Hongxiang Gu,name_shaped: equals a corpus author's name,,https://www.lesswrong.com/users/hongxianggu
+emlynsg,1,confirmed,Emlyn Graham,full_name: LessWrong profile,,https://www.lesswrong.com/users/emlynsg
+StevenW,1,unknown,,,,https://www.lesswrong.com/users/stevenw
+Evie,1,confirmed,Evie Hu,full_name: LessWrong profile,,https://www.lesswrong.com/users/evie
+nanowell,1,unknown,,,,https://www.lesswrong.com/users/nanowell
+Czynski,1,pseudonym,,,,https://www.lesswrong.com/users/czynski
+joelm,1,unknown,,,,https://www.lesswrong.com/users/joelm
+jennz,1,unknown,,,,https://www.lesswrong.com/users/jennz
+gAltmann,1,unknown,,,,https://www.lesswrong.com/users/galtmann
+jcuhel,1,confirmed,Jan Cuhel,full_name: LessWrong profile,,https://www.lesswrong.com/users/jcuhel
+utilistrutil,1,unknown,,,,https://www.lesswrong.com/users/utilistrutil
+alexfeghhi,1,confirmed,Alex Feghhi,agent: Handle is a personal name written together.,,https://www.lesswrong.com/users/alexfeghhi
+Maxsimal,1,confirmed,Paul Boyle,full_name: LessWrong profile,,https://www.lesswrong.com/users/maxsimal
+SeanKessinger,1,confirmed,Sean Kessinger,full_name: LessWrong profile,,https://www.lesswrong.com/users/sean-4
+Outsider,1,unknown,,,,https://www.lesswrong.com/users/outsider
+rahulxyz,1,probable,,,,https://www.lesswrong.com/users/rahulxyz
+CAC,1,unknown,,,,https://www.lesswrong.com/users/cac
+wlanderson,1,confirmed,William Anderson,full_name: LessWrong profile,,https://www.lesswrong.com/users/wlanderson
+nomadsvagabonds,1,unknown,,,,https://www.lesswrong.com/users/nomadsvagabonds
+gregkirczenow,1,confirmed,Greg Kirczenow,agent: Handle is a personal name written together.,,https://www.lesswrong.com/users/gregkirczenow
+Skdk,1,unknown,,,,https://www.lesswrong.com/users/skdk
+aksara,1,unknown,,,,https://www.lesswrong.com/users/aksara
+sarahhw,1,unknown,,,,https://www.lesswrong.com/users/sarahhw
+CMLKevin,1,unknown,,,,https://www.lesswrong.com/users/cmlkevin
+jeffk,1,unknown,,,,https://www.lesswrong.com/users/jeffk
+fabricius,1,confirmed,Felix Fabricius,full_name: LessWrong profile,,https://www.lesswrong.com/users/fabricius
+p(mike),1,unknown,,,,https://www.lesswrong.com/users/p-mike
+Isaia,1,unknown,,,,https://www.lesswrong.com/users/isaia
+Steff,1,unknown,,,,https://www.lesswrong.com/users/steff
+Asdfer,1,unknown,,,,https://www.lesswrong.com/users/asdfer
+keltan,1,unknown,,,,https://www.lesswrong.com/users/keltan
+peterkirgis,1,confirmed,Peter Kirgis,name_shaped: equals a corpus author's name,,https://www.lesswrong.com/users/peterkirgis
+gelisam,1,confirmed,Samuel Gélineau,agent: GitHub gelisam links gelisam.com and shows name,https://github.com/gelisam,https://www.lesswrong.com/users/gelisam
+mofeien,1,unknown,,,,https://www.lesswrong.com/users/mofeien
+Ramaiz,1,unknown,,,,https://www.lesswrong.com/users/ramaiz
+zraix,1,unknown,,,,https://www.lesswrong.com/users/zraix
+jehyeoky,1,unknown,,,,https://www.lesswrong.com/users/jehyeoky
+afterless,1,probable,,,,https://www.lesswrong.com/users/afterless
+ModelMirror,1,unknown,,,,https://www.lesswrong.com/users/modelmirror
+ankurpandey42,1,confirmed,Ankur Pandey,full_name: LessWrong profile,,https://www.lesswrong.com/users/ankurpandey42
+Andrew,1,unknown,,,,https://www.lesswrong.com/users/andrew-4
+KevinOShaughnessy,1,confirmed,Kevin O'Shaughnessy,full_name: LessWrong profile,,https://www.lesswrong.com/users/kevinoshaughnessy
+AlexG,1,unknown,,,,https://www.lesswrong.com/users/alexg-1
+dinosaue,1,unknown,,,,https://www.lesswrong.com/users/dinosaue
+JF078,1,unknown,,,,https://www.lesswrong.com/users/jf078
+josefely,1,unknown,,,,https://www.lesswrong.com/users/josefely
+shoubidouwah,1,unknown,,,,https://www.lesswrong.com/users/shoubidouwah
+Arepo,1,pseudonym,,,,https://www.lesswrong.com/users/arepo
+AnandVishesh1301,1,unknown,,,,https://www.lesswrong.com/users/anandvishesh1301
+EJIKAGORAMEN,1,unknown,,,,https://www.lesswrong.com/users/ejikagoramen
+Mithindon,1,unknown,,,,https://www.lesswrong.com/users/mithindon
+actualvoid,1,pseudonym,,,,https://www.lesswrong.com/users/actualvoid
+astwei,1,confirmed,Anastasia Wei,"agent: Post text lists ""Anastasia Wei*, Jack Thompson*, Zephaniah Roe, and Yixiong"" for authors astwei, Jack Thompson, Zephaniah Roe, yix.",,https://www.lesswrong.com/users/astwei
+icarusfall,1,probable,,,,https://www.lesswrong.com/users/icarusfall
+florkowski,1,confirmed,Florian Lorkowski,full_name: LessWrong profile,,https://www.lesswrong.com/users/florkowski
+rqi,1,unknown,,,,https://www.lesswrong.com/users/rqi-1
+NinaZRdl,1,unknown,,,,https://www.lesswrong.com/users/ninazrdl
+Yooniel,1,confirmed,Daniel Yoo,full_name: LessWrong profile,,https://www.lesswrong.com/users/yooniel
+bald-cypress,1,unknown,,,,https://www.lesswrong.com/users/bald-cypress
+CCaptainX,1,unknown,,,,https://www.lesswrong.com/users/ccaptainx
+zomglings,1,probable,,,,https://www.lesswrong.com/users/zomglings
+Hyters,1,unknown,,,,https://www.lesswrong.com/users/hyters
+NotFromConcentrate,1,pseudonym,,,,https://www.lesswrong.com/users/notfromconcentrate
+cdt,1,unknown,,,,https://www.lesswrong.com/users/nc-1
+annawang,1,confirmed,Anna Wang,full_name: LessWrong profile,,https://www.lesswrong.com/users/annawang
+tvb,1,unknown,,,,https://www.lesswrong.com/users/tvb
+Zyan,1,unknown,,,,https://www.lesswrong.com/users/zyan
+Edimah,1,unknown,,,,https://www.lesswrong.com/users/edimah
+cameronjordan,1,confirmed,Cameron Jordan,"agent: LessWrong bio links cameronsjordan.com, a personal page headed Cameron Jordan with the same handle.",https://cameronsjordan.com,https://www.lesswrong.com/users/cameronjordan
+NP-Easy-Alignment,1,pseudonym,,,,https://www.lesswrong.com/users/np-easy-alignment
+LauraThoWal,1,unknown,,,,https://www.lesswrong.com/users/laurathowal
+HilaryTorn,1,confirmed,Hilary Torn,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/hilarytorn
+taziksh,1,confirmed,Tazik Shahjahan,full_name: LessWrong profile,,https://www.lesswrong.com/users/taziksh
+Godinho,1,probable,,,,https://www.lesswrong.com/users/godinho
+fitandfend,1,unknown,,,,https://www.lesswrong.com/users/fitandfend
+phuoc,1,unknown,,,,https://www.lesswrong.com/users/phuoc
+Kenzoheijman,1,confirmed,Kenzo Heijman,full_name: LessWrong profile,,https://www.lesswrong.com/users/kenzoheijman
+Netzer,1,unknown,,,,https://www.lesswrong.com/users/netzer
+A-Kemeklis,1,unknown,,,,https://www.lesswrong.com/users/a-kemeklis
+ptd,1,unknown,,,,https://www.lesswrong.com/users/ptd
+nine-fpv,1,unknown,,,,https://www.lesswrong.com/users/nine-fpv
+AprilSR,1,unknown,,,,https://www.lesswrong.com/users/aprilsr
+palkkerr,1,unknown,,,,https://www.lesswrong.com/users/palkkerr
+JohnMcAuliffeAI,1,confirmed,John McAuliffe,"agent: Bio gives CEO of Rising Media, Japan; handle is name plus AI.",,https://www.lesswrong.com/users/johnmcauliffeai
+paulkia,1,unknown,,,,https://www.lesswrong.com/users/paulkia
+danielms,1,confirmed,Daniel McCann-Sayles,full_name: LessWrong profile,,https://www.lesswrong.com/users/danielms
+QReyno,1,unknown,,,,https://www.lesswrong.com/users/qreyno
+yusufkundgol,1,confirmed,Yusuf Kundgol,name_shaped: equals a corpus author's name,,https://www.lesswrong.com/users/yusufkundgol
+nonplus,1,probable,,,,https://www.lesswrong.com/users/nonplus
+sjonany,1,confirmed,Stephen Joe Jonany,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/sjonany
+stefano-zuffi,1,confirmed,Stefano Zuffi,agent: Handle is a personal name written together.,,https://www.lesswrong.com/users/stefano-zuffi
+inneratom,1,unknown,,,,https://www.lesswrong.com/users/inneratom
+lottaFLOPS,1,unknown,,,,https://www.lesswrong.com/users/lottaflops
+tsogt,1,confirmed,Tsogt-ochir Enkhbayar,full_name: LessWrong profile,,https://www.lesswrong.com/users/tsogt
+ranreichman,1,confirmed,Ran Reichman,agent: Handle is a personal name written together,,https://www.lesswrong.com/users/ranreichman
+ErnestScribbler,1,unknown,,,,https://www.lesswrong.com/users/ernestscribbler
+CA23,1,unknown,,,,https://www.lesswrong.com/users/ca23
+wolajacy,1,unknown,,,,https://www.lesswrong.com/users/wolajacy
+luciaquirke,1,confirmed,Lucia Quirke,name_shaped: equals a corpus author's name,,https://www.lesswrong.com/users/luciaquirke
+zywilliamli,1,probable,,,,https://www.lesswrong.com/users/zywilliamli
+PlatypusNinja,1,unknown,,,,https://www.lesswrong.com/users/platypusninja
+Alexandros,1,unknown,,,,https://www.lesswrong.com/users/alexandros
+blogospheroid,1,unknown,,,,https://www.lesswrong.com/users/blogospheroid
+ArthurB,1,probable,,,,https://www.lesswrong.com/users/arthurb
+Morendil,1,probable,,,,https://www.lesswrong.com/users/morendil
+Curiouskid,1,unknown,,,,https://www.lesswrong.com/users/curiouskid
+TwistingFingers,1,unknown,,,,https://www.lesswrong.com/users/twistingfingers
+Solvent,1,probable,,,,https://www.lesswrong.com/users/solvent
+ialdabaoth,1,probable,,,,https://www.lesswrong.com/users/ialdabaoth
+MrMind,1,unknown,,,,https://www.lesswrong.com/users/mrmind
+Thrasymachus,1,unknown,,,,https://www.lesswrong.com/users/thrasymachus
+MugaSofer,1,unknown,,,,https://www.lesswrong.com/users/mugasofer
+topynate,1,unknown,,,,https://www.lesswrong.com/users/topynate
+Beluga,1,unknown,,,,https://www.lesswrong.com/users/beluga
+Fivehundred,1,unknown,,,,https://www.lesswrong.com/users/eitan_zohar
+SteveG,1,unknown,,,,https://www.lesswrong.com/users/steveg
+Irgy,1,unknown,,,,https://www.lesswrong.com/users/irgy
+pku,1,unknown,,,,https://www.lesswrong.com/users/pku
+AlexSadler,1,unknown,,,,https://www.lesswrong.com/users/alexsadler
+Alephywr,1,unknown,,,,https://www.lesswrong.com/users/alephywr
+Lookingforyourlogic,1,unknown,,,,https://www.lesswrong.com/users/lookingforyourlogic
+Jeevan,1,probable,,,,https://www.lesswrong.com/users/jeevan
+jeyoor,1,probable,,,,https://www.lesswrong.com/users/jeyoor
+Geropy,1,unknown,,,,https://www.lesswrong.com/users/geropy
+Academian,1,unknown,,,,https://www.lesswrong.com/users/academian
+Sniffnoy,1,confirmed,Harry Altman,agent: LW bio says 'I'm Harry Altman' and links own homepage,http://www-personal.umich.edu/~haltman/,https://www.lesswrong.com/users/sniffnoy
+Habby,1,unknown,,,,https://www.lesswrong.com/users/habby
+dmtea,1,unknown,,,,https://www.lesswrong.com/users/dmtea
+esweet,1,unknown,,,,https://www.lesswrong.com/users/esweet
+Jerdle,1,unknown,,,,https://www.lesswrong.com/users/daniel-amdurer
+kyleherndon,1,confirmed,Kyle Herndon,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/kyleherndon
+JonasMoss,1,confirmed,Jonas Moss,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/jonasmoss-1
+Massimog,1,probable,,,,https://www.lesswrong.com/users/massimog
+AlignmentMirror,1,unknown,,,,https://www.lesswrong.com/users/alignmentmirror
+AISafetyIsNotLongtermist,1,pseudonym,,,,https://www.lesswrong.com/users/aisafetyisnotlongtermist
+rjbg,1,unknown,,,,https://www.lesswrong.com/users/rjbg
+cubefox,1,unknown,,,,https://www.lesswrong.com/users/cubefox
+casualphysicsenjoyer,1,unknown,,,,https://www.lesswrong.com/users/casualphysicsenjoyer
+cveres,1,confirmed,Csaba Veres,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/cveres
+Jeremyy,1,unknown,,,,https://www.lesswrong.com/users/jeremyy
+TheKlaus,1,unknown,,,,https://www.lesswrong.com/users/theklaus
+stavros,1,probable,,,,https://www.lesswrong.com/users/stavros
+Dzoldzaya,1,unknown,,,,https://www.lesswrong.com/users/dzoldzaya
+askofa,1,unknown,,,,https://www.lesswrong.com/users/askofa
+Ratios,1,unknown,,,,https://www.lesswrong.com/users/ratios
+ymeskhout,1,unknown,,,,https://www.lesswrong.com/users/ymeskhout
+kaputmi,1,unknown,,,,https://www.lesswrong.com/users/kaputmi
+Bastiaan,1,unknown,,,,https://www.lesswrong.com/users/bastiaan
+Templarrr,1,confirmed,Mykhailo Odintsov,full_name: LessWrong profile,,https://www.lesswrong.com/users/templarrr
+phib,1,unknown,,,,https://www.lesswrong.com/users/phib
+Aurigena,1,unknown,,,,https://www.lesswrong.com/users/aurigena
+nicholashalden,1,unknown,,,,https://www.lesswrong.com/users/nicholashalden
+magic9mushroom,1,pseudonym,,,,https://www.lesswrong.com/users/magic9mushroom
+tangerine,1,unknown,,,,https://www.lesswrong.com/users/tangerine
+Jorterder,1,unknown,,,,https://www.lesswrong.com/users/jorterder
+moyamo,1,confirmed,Yaseen Mowzer,full_name: LessWrong profile,,https://www.lesswrong.com/users/moyamo
+idontagreewiththat,1,pseudonym,,,,https://www.lesswrong.com/users/idontagreewiththat
+KH,1,unknown,,,,https://www.lesswrong.com/users/kh-1
+mnvr,1,confirmed,Manav Rathi,full_name: LessWrong profile,,https://www.lesswrong.com/users/mnvr
+adekcz,1,confirmed,Michal Keda,full_name: LessWrong profile,,https://www.lesswrong.com/users/adekcz
+peterr,1,unknown,,,,https://www.lesswrong.com/users/peterr-1
+kave,1,unknown,,,,https://www.lesswrong.com/users/kave
+lorepieri,1,confirmed,Lorenzo Pieri,full_name: LessWrong profile,,https://www.lesswrong.com/users/lorepieri
+civilsociety,1,unknown,,,,https://www.lesswrong.com/users/civilsociety
+Xybermancer,1,unknown,,,,https://www.lesswrong.com/users/xybermancer
+Rosco-Hunter,1,confirmed,Rosco Hunter,agent: Handle is a personal name written together.,,https://www.lesswrong.com/users/rosco-hunter
+Damilo,1,probable,,,,https://www.lesswrong.com/users/damilo
+Wstewart,1,unknown,,,,https://www.lesswrong.com/users/wstewart
+l8c,1,unknown,,,,https://www.lesswrong.com/users/l8c
+ntt123,1,unknown,,,,https://www.lesswrong.com/users/ntt123
+GG10,1,unknown,,,,https://www.lesswrong.com/users/gg10
+ch271828n,1,unknown,,,,https://www.lesswrong.com/users/ch271828n
+SimonBaars,1,confirmed,Simon Baars,agent: Handle is a personal name written together.,,https://www.lesswrong.com/users/simonbaars
+catgirlsruletheworld,1,unknown,,,,https://www.lesswrong.com/users/catgirlsruletheworld
+akankshanc,1,confirmed,Akanksha Devkar,full_name: LessWrong profile,,https://www.lesswrong.com/users/akankshanc
+xizneb,1,unknown,,,,https://www.lesswrong.com/users/xizneb
+MountainPath,1,unknown,,,,https://www.lesswrong.com/users/mountainpath
+Gedankensprünge,1,unknown,,,,https://www.lesswrong.com/users/gedankenspruenge
+sloonz,1,probable,,,,https://www.lesswrong.com/users/sloonz
+Eleven,1,unknown,,,,https://www.lesswrong.com/users/eleven-1
+henry,1,unknown,,,,https://www.lesswrong.com/users/henry-bass
+Brit,1,unknown,,,,https://www.lesswrong.com/users/brit
+JMaar,1,unknown,,,,https://www.lesswrong.com/users/jmaar
+8e9,1,unknown,,,,https://www.lesswrong.com/users/8e9
+ggggg,1,unknown,,,,https://www.lesswrong.com/users/ggggg-1
+syh,1,unknown,,,,https://www.lesswrong.com/users/syh
+tenseisoham,1,probable,,,,https://www.lesswrong.com/users/tenseisoham
+sigalor,1,unknown,,,,https://www.lesswrong.com/users/sigalor
+theraven,1,probable,,,,https://www.lesswrong.com/users/theraven
+[deleted-by-moderator],1,unknown,,,,https://www.lesswrong.com/users/deleted-by-moderator
+Omnipheasant,1,unknown,,,,https://www.lesswrong.com/users/omnipheasant
+Hide,1,unknown,,,,https://www.lesswrong.com/users/hide
+CSDD,1,unknown,,,,https://www.lesswrong.com/users/csdd
+Malice,1,unknown,,,,https://www.lesswrong.com/users/malice
+kinsman,1,probable,,,,https://www.lesswrong.com/users/kinsman
+busssard,1,unknown,,,,https://www.lesswrong.com/users/busssard
+xen9,1,unknown,,,,https://www.lesswrong.com/users/xen9
+cadca,1,unknown,,,,https://www.lesswrong.com/users/cadca
+act65,1,unknown,,,,https://www.lesswrong.com/users/act65
+gammagurke,1,unknown,,,,https://www.lesswrong.com/users/gammagurke
+sapphire,1,confirmed,Sapphire Alysa Star,full_name: LessWrong profile,,https://www.lesswrong.com/users/deluks917
+Freddie,1,unknown,,,,https://www.lesswrong.com/users/freddie-1
+Leonid,1,probable,,,,https://www.lesswrong.com/users/leonid
+[deactivated],1,pseudonym,,,,https://www.lesswrong.com/users/deactivated
+AGoyet,1,unknown,,,,https://www.lesswrong.com/users/agoyet
+mrmoxon,1,confirmed,Oscar Moxon,full_name: LessWrong profile,,https://www.lesswrong.com/users/mrmoxon
+manueldelrio,1,confirmed,Manuel del Río Rodríguez,full_name: LessWrong profile,,https://www.lesswrong.com/users/manueldelrio
+Eriskii,1,unknown,,,,https://www.lesswrong.com/users/eriskii
+Mariven,1,pseudonym,,,,https://www.lesswrong.com/users/mariven
+MP,1,unknown,,,,https://www.lesswrong.com/users/matheus-popst
+corticalcircuitry,1,unknown,,,,https://www.lesswrong.com/users/corticalcircuitry
+lukasgebhard,1,confirmed,Lukas Gebhard,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/lukasgebhard
+joshlandes,1,unknown,,,,https://www.lesswrong.com/users/joshlandes
+ColeG,1,confirmed,Cole Gentry,full_name: LessWrong profile,,https://www.lesswrong.com/users/coleg
+Jadair,1,confirmed,Joe Adair,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/jadair
+sil,1,unknown,,,,https://www.lesswrong.com/users/sil
+elianadu,1,confirmed,Eliana Du,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/elianadu
+DanielW,1,probable,,,,https://www.lesswrong.com/users/danielw
+cantsaymuch,1,unknown,,,,https://www.lesswrong.com/users/cantsaymuch
+Hippocleides,1,unknown,,,,https://www.lesswrong.com/users/hippocleides
+clening,1,confirmed,Carey Lening,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/clening
+Zanni,1,unknown,,,,https://www.lesswrong.com/users/zanni
+warner,1,probable,,,,https://www.lesswrong.com/users/warner
+0Chris5R,1,unknown,,,,https://www.lesswrong.com/users/0chris5r
+emiliob,1,unknown,,,,https://www.lesswrong.com/users/emiliob
+Yilin1010,1,unknown,,,,https://www.lesswrong.com/users/yilin1010
+Pato,1,unknown,,,,https://www.lesswrong.com/users/pato-1
+DanB,1,unknown,,,,https://www.lesswrong.com/users/danb
+Spade,1,unknown,,,,https://www.lesswrong.com/users/spade
+Ololade117,1,unknown,,,,https://www.lesswrong.com/users/ololade117
+Saulius,1,probable,,,,https://www.lesswrong.com/users/saulius
+utkarshsingh,1,confirmed,Utkarsh Singh,name_shaped: equals a corpus author's name,,https://www.lesswrong.com/users/utkarshsingh
+sciarrino,1,unknown,,,,https://www.lesswrong.com/users/sciarrino
+TeaTieAndHat,1,unknown,,,,https://www.lesswrong.com/users/teatieandhat
+mcnairs,1,unknown,,,,https://www.lesswrong.com/users/mcnairs
+ScottWofford,1,confirmed,Scott Wofford,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/scottwofford
+crabbix,1,unknown,,,,https://www.lesswrong.com/users/crabbix
+osmarks,1,pseudonym,,,,https://www.lesswrong.com/users/osmarks
+NickTaylor,1,confirmed,Nick Taylor,github: profile name matches the handle or a linked paper,,https://www.lesswrong.com/users/nicktaylor
+themayadecline,1,confirmed,Maya Handa,full_name: LessWrong profile,,https://www.lesswrong.com/users/themayadecline
+Kuil,1,unknown,,,,https://www.lesswrong.com/users/kuil
+artifex0,1,unknown,,,,https://www.lesswrong.com/users/artifex0

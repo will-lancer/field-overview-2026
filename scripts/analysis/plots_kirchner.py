@@ -285,7 +285,7 @@ ax.set_xticks(x, [str(NUM[c]) for c in ORD])
 ax.set_xlabel("area")
 ax.set_ylabel("fraction")
 fig.legend(*ax.get_legend_handles_labels(), loc="upper left", bbox_to_anchor=(0.62, -0.04), ncol=2,
-           title="source (d)")
+           title="source")
 letter(ax, "d")
 ax = fig.add_subplot(gs[4])
 rng = np.random.default_rng(0)

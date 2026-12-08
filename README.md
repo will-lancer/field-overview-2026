@@ -53,7 +53,7 @@ df["year"] = df["date"].str[:4]
 print(df.groupby(["year", "area_name"]).size().unstack(fill_value=0).tail())
 ```
 
-The file has titles and links, not the text of the publications. The scraped text is in `data/raw/`, described
+The file has titles and links, not the text of the publications. The scraped text is on Hugging Face, described
 below. `scripts/corpus/make_dataset.py` rebuilds the file from the other data.
 
 ## How it works
@@ -83,8 +83,8 @@ To redraw one group of figures:
 uv run --with-requirements requirements.txt python scripts/analysis/plots_findings.py
 ```
 
-To recompute every statistic and redraw every figure (about seven minutes on a laptop; this needs the large
-files described below):
+To recompute every statistic and redraw every figure (about seven minutes on a laptop; this needs the files
+on Hugging Face described below):
 
 ```bash
 bash scripts/analysis/run_all_figures.sh
@@ -102,15 +102,20 @@ step 2 needs a Jev API key (set `JEV_API_KEY`, or put it in a `.env` file) and s
 
 | Folder | Contents |
 | --- | --- |
-| `data/raw/` | Everything we scraped, one folder per source. |
-| `data/jev/` | The classifier's score for every scraped item. |
-| `data/validation/`, `data/holdout/` | The checks of the classifier: 960 items labeled by Claude Opus, a small sample labeled by hand, and a list of landmark papers. |
+| `data/ai_safety_publications_2026.csv` | The dataset in one file (see above). |
 | `data/corpus/` | The final dataset. `union_slim.jsonl` has one row per publication: title, authors, date, source and link. |
-| `data/embeddings/` | Embeddings, 2D map coordinates and cluster labels. |
+| `data/jev/` | The classifier's score for every scraped item. |
+| `data/embeddings/` | 2D map coordinates and cluster labels. |
 | `data/clusters/` | The names of the nine areas. |
 | `data/stats/` | The numbers behind the figures and the text of the paper. |
+| `data/validation/`, `data/holdout/` | The checks of the classifier: 960 items labeled by Claude Opus, a small sample labeled by hand, and a list of landmark papers. |
+| `data/raw/` | Everything we scraped, one folder per source. On Hugging Face only. |
 
-Four files are too large for GitHub (over 100 MB each). They are on Hugging Face, at the same paths:
+Some files are working files we kept for transparency and are not needed to reproduce the paper: the labeling
+batches and HTML check pages in `data/validation/`, the author review tables in `data/corpus/`
+(`*_review.csv`, `fuzzy_candidates.jsonl`), and the HTML galleries in `figures/`.
+
+The scraped text and the embeddings are too large for GitHub. They are on Hugging Face, at the same paths:
 [huggingface.co/datasets/wlancer/ai-safety-research-2026](https://huggingface.co/datasets/wlancer/ai-safety-research-2026).
 To download them into your copy of the repository:
 
@@ -118,16 +123,16 @@ To download them into your copy of the repository:
 uvx --from huggingface_hub hf download wlancer/ai-safety-research-2026 --repo-type dataset --include "data/*" --local-dir .
 ```
 
-| File | What it is | Script that rebuilds it |
+| File or folder | What it is | Script that rebuilds it |
 | --- | --- | --- |
-| `data/raw/lesswrong/posts.jsonl` | every LessWrong post | `scripts/scrape/scrape_forum.py --site lw` |
-| `data/raw/arxiv_sweep/records.jsonl` | arXiv metadata for the four categories | `scripts/scrape/harvest_arxiv_oai.py` |
+| `data/raw/` | the scrape, one folder per source | `scripts/scrape/` |
 | `data/corpus/corpus.jsonl` | every scraped item with its text and score | `scripts/corpus/build_corpus.py` |
 | `data/embeddings/emb_jasper.npy` | the Jasper embeddings | `modal run scripts/embed/modal_gpu.py --stage embed` |
+| `data/embeddings/emb_specter.npy`, `emb_specter2.npy` | SPECTER and SPECTER2 embeddings (embedder comparison, 2022 replication) | `modal run scripts/embed/modal_gpu.py --stage embed` |
 
 Most of the analysis works without them. A few scripts need them and will stop with a "file not found"
 error until you download them: `plots.py`, `plots_kirchner.py`, `plot_fig1_kirchner_style.py`, `stats.py`, `then_now.py` and
-`explorer3d_k9.py`.
+`explorer3d_k9.py`. Rebuilding the corpus (`scripts/corpus/build_corpus.py`) needs `data/raw/`.
 
 ## Which script makes which figure
 
@@ -153,10 +158,31 @@ Each figure in the paper comes from one script in `scripts/analysis/`:
 After redrawing, `python scripts/analysis/copy_figures_to_paper.py` copies the paper's figures into
 `paper/figures/`.
 
+`scripts/analysis/cutoff_sweep.py` makes no figure. It recomputes the paper's main numbers with stricter
+classifier cutoffs (the robustness check in the paper's Verification section) and writes
+`data/stats/cutoff_sweep.json`.
+
+`scripts/analysis/lw_doubling_time.py` makes no figure. It computes the doubling time of AI safety posts on
+LessWrong alone and on the Alignment Forum alone, with the same method `stats.py` uses for the two together,
+and writes `data/stats/lw_doubling_time.json`. It needs `data/corpus/corpus.jsonl`.
+
+Forum usernames are matched to real names by three scripts in `scripts/corpus/`, run in this order:
+`resolve_handles.py` downloads each user's public LessWrong profile, `resolve_handles_evidence.py` decides which
+usernames have a name that the person gives themselves (the table with the evidence is
+`data/corpus/author_handles_resolved.csv`), and `merge_resolved_handles.py` adds the confirmed ones to
+`data/corpus/author_aliases.json`. About 150 rows of the table were
+found by language-model agents reading the person's own pages, and rerunning `resolve_handles_evidence.py`
+overwrites them, so keep a copy of the table before you do.
+
 ## License
 
-The code is released under the MIT license (see [`LICENSE`](LICENSE)). The scraped papers and posts in `data/raw/`
-belong to their authors and stay under their original terms.
+- **Code:** MIT (see [`LICENSE`](LICENSE)).
+- **Our annotations** (classifier scores, research areas, map positions, embeddings, statistics, figures):
+  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Use them for anything, and cite the paper.
+- **Scraped papers and posts:** they belong to their authors and stay under their original terms.
+
+If you are an author and want your text removed, [open an issue](https://github.com/will-lancer/field-overview-2026/issues)
+or write to the address in the paper, and we will remove it. The details are in [`LICENSE-DATA.md`](LICENSE-DATA.md).
 
 ## Citation
 

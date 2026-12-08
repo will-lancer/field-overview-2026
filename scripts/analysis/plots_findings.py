@@ -302,7 +302,7 @@ for i, (k, (a, b, c)) in enumerate(ov.items()):
     for v, col, lab in ((a, PAL[1], "LW/AF only"), (b, figstyle.FADE, "both"), (c, PAL[0], "arXiv only")):
         ax.barh(i, v, left=left, color=col, height=0.6, edgecolor="white", lw=1, label=lab if i == 0 else None)
         left += v
-    ax.text(left, i, f"  forum {a + b:,} · both {b:,} · arXiv {b + c:,}", va="center", fontsize=11, color=INK2)
+    ax.text(left, i, f"  LW/AF only {a:,} · both {b:,} · arXiv only {c:,}", va="center", fontsize=11, color=INK2)
 ax.set_yticks(range(3), list(ov))
 ax.invert_yaxis()
 ax.set_xlim(0, 52000)
