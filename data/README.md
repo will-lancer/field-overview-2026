@@ -248,6 +248,8 @@ and never used to build the corpus. We checked how many of them the method found
 - The 2026 works are recent, so calling them landmarks is a guess. Logical Induction (2016) is the only work
   from before 2022.
 - AI control, model organisms and governance have one work each.
+- The paper reports the 19 works that have an arXiv ID. The classifier accepts 17 of them. It rejects Logical
+  Induction and Toy Models of Superposition.
 
 ## Limitations
 
