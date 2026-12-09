@@ -4,10 +4,10 @@ Each slice holds every counted headline item published up to that half-year's en
 excluded); consecutive slices are tied item-to-item, so the map drifts smoothly as the field grows. Inputs are the
 Jasper embeddings reduced to 50 dims by PCA (fit on all headline items). Slices start once they hold min_n items.
 
-Usage (from field-overview-2026/):
-  uv run -q --with modal --with numpy --with scikit-learn modal run scripts/video/modal_aligned.py --frac 0.1   # test
-  uv run -q --with modal --with numpy --with scikit-learn modal run scripts/video/modal_aligned.py --frac 1.0   # full
-Output: data/video/aligned_{tag}.npz (per-slice 3D coordinates; item uids in date order; slice end dates).
+Usage:
+  uv run modal run scripts/video/modal_aligned.py --frac 0.1   # test
+  uv run modal run scripts/video/modal_aligned.py --frac 1.0   # full
+Output: data/intermediate/video/aligned_{tag}.npz (per-slice 3D coordinates; item uids in date order; slice end dates).
 """
 import io
 import json
@@ -44,10 +44,14 @@ def main(frac: float = 0.1, n_neighbors: int = 30, n_epochs: int = 200):
     import numpy as np
     from sklearn.decomposition import PCA
 
-    S = [json.loads(l) for l in open("data/corpus/union_slim.jsonl")]
-    EXC = json.load(open("data/corpus/count_exclude.json"))["in_jev"]
-    E = np.load("data/embeddings/emb_jasper.npy").astype(np.float32)
-    rows = [i for i, r in enumerate(S) if r.get("in_jev") and r["uid"] not in EXC and r.get("date")]
+    from field_overview.data import need
+    need("data/intermediate/corpus/embedded_items.jsonl", "data/intermediate/corpus/excluded_from_counts.json",
+         "data/intermediate/embeddings/emb_jasper.npy")
+
+    S = [json.loads(l) for l in open("data/intermediate/corpus/embedded_items.jsonl")]
+    EXC = json.load(open("data/intermediate/corpus/excluded_from_counts.json"))["in_main"]
+    E = np.load("data/intermediate/embeddings/emb_jasper.npy").astype(np.float32)
+    rows = [i for i, r in enumerate(S) if r.get("in_main") and r["uid"] not in EXC and r.get("date")]
     X50 = PCA(50, random_state=0).fit_transform(E[rows]).astype(np.float32)
     rng = np.random.default_rng(0)
     keep = np.sort(rng.choice(len(rows), int(round(len(rows) * frac)), replace=False)) if frac < 1 else np.arange(len(rows))
@@ -75,8 +79,8 @@ def main(frac: float = 0.1, n_neighbors: int = 30, n_epochs: int = 200):
     Z = np.load(io.BytesIO(out))
     emb = [Z[f"arr_{k}"] for k in range(len(ends))]
     tag = f"f{int(frac * 100)}"
-    pathlib.Path("data/video").mkdir(parents=True, exist_ok=True)
-    np.savez_compressed(f"data/video/aligned_{tag}.npz", ends=np.array(ends), labels=np.array(labels),
+    pathlib.Path("data/intermediate/video").mkdir(parents=True, exist_ok=True)
+    np.savez_compressed(f"data/intermediate/video/aligned_{tag}.npz", ends=np.array(ends), labels=np.array(labels),
                         uids=np.array([S[i]["uid"] for i in rows]), dates=dates,
                         **{f"s{k:02d}": e for k, e in enumerate(emb)})
-    print("wrote", f"data/video/aligned_{tag}.npz")
+    print("wrote", f"data/intermediate/video/aligned_{tag}.npz")

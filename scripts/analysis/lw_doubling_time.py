@@ -5,8 +5,8 @@ stats.py reports one doubling time for LessWrong and the Alignment Forum togethe
 (error-corrected counts per year from the validation sample, log-linear fit over 2020-2025, bootstrap of labels
 within strata for the 95% CI) but counts each forum separately. The validation strata are shared by the two forums,
 so both use the same P(in) per score band. The combined number is printed as a check against stats.py.
-Needs data/corpus/corpus.jsonl (not in git, see the README). Output: data/stats/lw_doubling_time.json.
-Usage (from field-overview-2026/): uv run --with numpy python scripts/analysis/lw_doubling_time.py
+Needs data/intermediate/corpus/corpus.jsonl (not in git, see the README). Output: data/output/stats/lw_doubling_time.json.
+Usage: uv run python scripts/analysis/lw_doubling_time.py
 """
 import collections
 import csv
@@ -14,6 +14,11 @@ import glob
 import json
 
 import numpy as np
+
+from field_overview.data import need
+
+need("data/intermediate/corpus/corpus.jsonl", "data/annotations/classifier_check/key.jsonl",
+     "data/annotations/classifier_check/labels_opus/")
 
 EDGES = [0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.65, 0.8, 0.9, 1.0001]
 BN = ["0.00-0.10", "0.10-0.20", "0.20-0.30", "0.30-0.40", "0.40-0.50", "0.50-0.65", "0.65-0.80", "0.80-0.90",
@@ -32,19 +37,19 @@ def stratum(p, year):
 
 # items per (stratum, year), for each forum
 bc = {"lw": collections.Counter(), "af": collections.Counter()}
-for l in open("data/corpus/corpus.jsonl"):
+for l in open("data/intermediate/corpus/corpus.jsonl"):
     r = json.loads(l)
     y = int(r.get("year") or 0)
     if (r.get("date") or "") > "2026-11-30":
         continue
-    if r["source"] in bc and not r.get("short") and r.get("jev_p_v1") is not None:
-        bc[r["source"]][(stratum(r["jev_p_v1"], y), y)] += 1
+    if r["source"] in bc and not r.get("short") and r.get("classifier_score_v1") is not None:
+        bc[r["source"]][(stratum(r["classifier_score_v1"], y), y)] += 1
 bc["lw+af"] = bc["lw"] + bc["af"]
 
 # validation labels per stratum
-key = {json.loads(l)["item"]: json.loads(l) for l in open("data/validation/key.jsonl")}
+key = {json.loads(l)["item"]: json.loads(l) for l in open("data/annotations/classifier_check/key.jsonl")}
 lab = {}
-for f in sorted(glob.glob("data/validation/labels_opus/batch_*.csv")):
+for f in sorted(glob.glob("data/annotations/classifier_check/labels_opus/batch_*.csv")):
     for r in csv.DictReader(open(f)):
         lab[r["item"]] = 1 if r["label"].strip() == "in" else 0
 SL = collections.defaultdict(list)
@@ -71,4 +76,4 @@ for name, counts in bc.items():
                                               round(np.percentile(dts, 97.5), 2)]}
     d = OUT[name]["doubling_years_2020_2025"]
     print(f"{name:6s} doubling time 2020-25: {d[0]} y (95% CI {d[1]}-{d[2]})")
-json.dump(OUT, open("data/stats/lw_doubling_time.json", "w"), indent=1)
+json.dump(OUT, open("data/output/stats/lw_doubling_time.json", "w"), indent=1)

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Blind human check of the Opus labels: 40 random items from the 960-item validation sample, shown without
-Jev scores or Opus labels. Writes data/validation/human_check.html (labels are saved in the browser and exported
-as CSV) and data/validation/human_check_items.json (which items were drawn).
+Jev scores or Opus labels. Writes data/annotations/classifier_check/human_check.html (labels are saved in the browser and exported
+as CSV) and data/annotations/classifier_check/human_check_items.json (which items were drawn).
 Usage: python3 scripts/classify/human_check_page.py            (the 40-item check)
        python3 scripts/classify/human_check_page.py recheck    (re-look at the disagreements, unsures and blanks of the first pass,
                                                        with the full item text; writes human_recheck.html)"""
@@ -11,9 +11,14 @@ import json
 import random
 import sys
 
-import jev  # noqa: E402
+from field_overview import jev  # noqa: E402
 
-V = "data/validation/"
+from field_overview.data import need
+
+need("data/annotations/classifier_check/key.jsonl", "data/annotations/classifier_check/batches/",
+     "data/annotations/classifier_check/labels_opus/")
+
+V = "data/annotations/classifier_check/"
 key = {k["item"]: k for k in map(json.loads, open(V + "key.jsonl"))}
 items = {}
 for f in sorted(glob.glob(V + "batches/*.jsonl")):

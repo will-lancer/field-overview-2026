@@ -18,6 +18,10 @@ import time
 import urllib.error
 import urllib.request
 
+from field_overview.data import need
+
+need()
+
 SITES = {
     "af": ("https://www.alignmentforum.org/graphql", "alignmentforum", True, dt.date(2014, 1, 1)),
     "lw": ("https://www.lesswrong.com/graphql", "lesswrong", False, dt.date(2006, 1, 1)),

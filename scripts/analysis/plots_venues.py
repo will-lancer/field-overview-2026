@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Venue figures: publish rate per venue, and which research goes where.
-Usage (from field-overview-2026/): uv run --with matplotlib --with numpy python scripts/analysis/plots_venues.py
-Inputs: as scripts/analysis/plots.py. First run builds data/corpus/jev_slim.jsonl and data/corpus/venue_month_totals.json
+Usage: uv run python scripts/analysis/plots_venues.py
+Inputs: as scripts/analysis/plots.py. First run builds data/intermediate/corpus/main_items.jsonl and data/intermediate/corpus/venue_month_totals.json
 (one pass over the 1 GB corpus); later runs reuse them.
 Output: figures/venues/*.png and figures/venues_gallery.html."""
 import collections
@@ -12,13 +12,20 @@ import pathlib
 import matplotlib
 import numpy as np
 
+from field_overview.data import need
+
+need("data/intermediate/corpus/main_items.jsonl", "data/intermediate/corpus/venue_month_totals.json",
+     "data/intermediate/embeddings/embed_input.jsonl.gz", "data/intermediate/embeddings/kmeans_labels_jasper.json",
+     "data/intermediate/embeddings/maps_main_jasper.json", "data/annotations/area_names.json",
+     "data/intermediate/corpus/excluded_from_counts.json")
+
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 from matplotlib.colors import LinearSegmentedColormap, TwoSlopeNorm  # noqa: E402
 
 OUT = pathlib.Path("figures/venues")
 OUT.mkdir(parents=True, exist_ok=True)
-import figstyle  # noqa: E402
+from field_overview import figstyle  # noqa: E402
 figstyle.apply()
 PAL = figstyle.PAL  # soft palette (no orange); Figs 1-2 keep the originals
 INK, INK2, GRID, AXIS = figstyle.INK, figstyle.INK2, figstyle.GRID, figstyle.HAIR
@@ -39,35 +46,35 @@ def save(fig, name, title, caption):
 
 
 # ---------------------------------------------------------------- data (slim cache)
-SLIM, TOT = pathlib.Path("data/corpus/jev_slim.jsonl"), pathlib.Path("data/corpus/venue_month_totals.json")
+SLIM, TOT = pathlib.Path("data/intermediate/corpus/main_items.jsonl"), pathlib.Path("data/intermediate/corpus/venue_month_totals.json")
 if not SLIM.exists() or not TOT.exists():
     tot = collections.Counter()
     with open(SLIM, "w") as f:
-        for l in open("data/corpus/corpus.jsonl"):
+        for l in open("data/intermediate/corpus/corpus.jsonl"):
             r = json.loads(l)
             if r["source"] in ("lw", "af") and not r.get("short") and r.get("date"):
                 tot[f'{r["source"]}|{r["date"][:7]}'] += 1
-            if r["in_jev"]:
+            if r["in_main"]:
                 f.write(json.dumps({k: r.get(k) for k in ("uid", "source", "date", "year", "title")}) + "\n")
     TOT.write_text(json.dumps(tot))
 rows = {r["uid"]: r for r in map(json.loads, open(SLIM))}
-order = [json.loads(l)["uid"] for l in gzip.open("data/embeddings/embed_input.jsonl.gz", "rt")]
+order = [json.loads(l)["uid"] for l in gzip.open("data/intermediate/embeddings/embed_input.jsonl.gz", "rt")]
 J = [u for u in order if u in rows]
 R = [rows[u] for u in J]
-KM = json.load(open("data/embeddings/kmeans_labels_jasper.json"))["in_jev"]
-M = json.load(open("data/embeddings/maps_in_jev_jasper.json"))
-LAB = json.load(open("data/clusters/labels_jev.json"))
+KM = json.load(open("data/intermediate/embeddings/kmeans_labels_jasper.json"))["in_main"]
+M = json.load(open("data/intermediate/embeddings/maps_main_jasper.json"))
+LAB = json.load(open("data/annotations/area_names.json"))
 k5, k9 = np.array(KM["5"]), np.array(KM["9"])
 H = np.array(M[LAB["hdbscan_key"]])
 LH = {int(k): v["label"] for k, v in LAB["hdbscan"].items()}
 L9 = {int(k): v["label"] for k, v in LAB["9"].items()}
 ven = np.array([VEN[r["source"]] for r in R])
 month = np.array([(r["date"] or "0000-00")[:7] for r in R])
-FD = json.load(open("data/corpus/count_exclude.json"))["in_jev"]  # forum write-ups of arXiv papers: on the map, not counted
+FD = json.load(open("data/intermediate/corpus/excluded_from_counts.json"))["in_main"]  # forum write-ups of arXiv papers: on the map, not counted
 CNT = np.array([u not in FD for u in J])
 ven = np.where(CNT, ven, "dup")
-# venue view: every venue a piece of work appears on (copies included; scripts/analysis/venue_copies.py)
-from venue_copies import exact_copies, NOTE as COPY_NOTE  # noqa: E402
+# venue view: every venue a piece of work appears on (copies included; src/field_overview/venue_copies.py)
+from field_overview.venue_copies import exact_copies, NOTE as COPY_NOTE  # noqa: E402
 UIDX = {u: i for i, u in enumerate(J)}
 _ec = [r for r in exact_copies() if r["dup_of"] in UIDX]
 ven_v = np.array([VEN[r["source"]] if FD.get(u) != "post_cutoff" else "dup" for r, u in zip(R, J)]
@@ -80,7 +87,7 @@ ORD5 = sorted(range(5), key=lambda c: -(k5 == c).sum())
 parent = {c: collections.Counter(k5[k9 == c]).most_common(1)[0][0] for c in range(9)}
 ORD9 = sorted(range(9), key=lambda c: (ORD5.index(parent[c]), -(k9 == c).sum()))
 NUM = {c: i + 1 for i, c in enumerate(ORD9)}
-from areas import COL  # noqa: E402  area colours shared by every figure
+from field_overview.areas import COL  # noqa: E402  area colours shared by every figure
 COL = figstyle.pastel_areas(COL)
 
 MONTHS = [f"{y}-{m:02d}" for y in range(2014, 2027) for m in range(1, 13) if f"{y}-{m:02d}" <= "2026-11"]
@@ -253,13 +260,13 @@ for ax, c in zip(axs.flat, ORD9):
     ax.spines["left"].set_visible(False)
     ax.tick_params(axis="y", length=0)
     ax.set_xticks([2016, 2018, 2020, 2022, 2024, 2026])
-json.dump(V6, open("data/stats/v6_venue_mix.json", "w"), indent=1)
+json.dump(V6, open("data/output/stats/venue_mix.json", "w"), indent=1)
 handles = [plt.Rectangle((0, 0), 1, 1, color=VCOL[g]) for g in VORD]
 fig.legend(handles, VORD, ncol=4, loc="lower left", bbox_to_anchor=(0.01, 0.925), handlelength=1.1, handleheight=1.1)
 save(fig, "v6_venue_mix_over_time", "Venue mix of each area over time",
      f"Share of each k = 9 area's items per year by venue, 2016–2026. Years with fewer than {MIN_N} items in "
      "the area are faded. Counts in "
-     "data/stats/v6_venue_mix.json. Copies of a piece of work take its area. " + COPY_NOTE)
+     "data/output/stats/venue_mix.json. Copies of a piece of work take its area. " + COPY_NOTE)
 
 # ---------------------------------------------------------------- gallery
 cards = "".join(f'<figure><h2>{t}</h2><img src="{f}" loading="lazy"><figcaption>{c}</figcaption></figure>'

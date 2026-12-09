@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Statistics: error-corrected growth, doubling times, and bootstrap CIs on Gini and area shares.
-Usage (from field-overview-2026/): uv run --with matplotlib --with numpy python scripts/analysis/stats.py
+Usage: uv run python scripts/analysis/stats.py
 Corrected growth: the 960-item validation sample is stratified by Jev v1 score band (and era above 0.65). Each band's
 share labelled "in" by the blind Opus labels, times the number of items in that band and year, estimates how many
 items each year are truly alignment research (whatever the classifier says). 95% CIs: bootstrap of labels within
 strata (1,000 draws). Below 0.65 the sample has no era split, so those bands assume the same P(in) in every era.
-Counts exclude exact and fuzzy duplicates (data/corpus/count_exclude.json).
-Outputs: data/stats/stats.json, figures/stats/*.png, figures/stats_gallery.html."""
+Counts exclude exact and fuzzy duplicates (data/intermediate/corpus/excluded_from_counts.json).
+Outputs: data/output/stats/stats.json, figures/stats/*.png, figures/stats_gallery.html."""
 import collections
 import csv
 import glob
@@ -19,14 +19,22 @@ import re
 import matplotlib
 import numpy as np
 
+from field_overview.data import need
+
+need("data/output/stats/band_counts.json", "data/output/stats/arxiv_category_counts.json",
+     "data/annotations/classifier_check/key.jsonl", "data/annotations/classifier_check/labels_opus/",
+     "data/intermediate/corpus/embedded_items.jsonl", "data/intermediate/corpus/excluded_from_counts.json",
+     "data/intermediate/embeddings/uids.json", "data/intermediate/embeddings/kmeans_labels_jasper.json",
+     "data/annotations/area_names.json", "data/intermediate/embeddings/embed_input.jsonl.gz")
+
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 
 OUT = pathlib.Path("figures/stats")
 OUT.mkdir(parents=True, exist_ok=True)
-pathlib.Path("data/stats").mkdir(parents=True, exist_ok=True)
-import figstyle  # noqa: E402
-from figstyle import INK, INK2, GRID, HAIR as AXIS  # noqa: E402
+pathlib.Path("data/output/stats").mkdir(parents=True, exist_ok=True)
+from field_overview import figstyle  # noqa: E402
+from field_overview.figstyle import INK, INK2, GRID, HAIR as AXIS  # noqa: E402
 figstyle.apply()
 PAL = figstyle.PAL  # soft palette (no orange); Figs 1-2 keep the originals
 plt.rcParams.update({"figure.dpi": 100})
@@ -71,25 +79,25 @@ def stratum(src, p, year):
     return f"{src}:{b}"
 
 
-BC = pathlib.Path("data/stats/band_counts.json")
+BC = pathlib.Path("data/output/stats/band_counts.json")
 if not BC.exists():
     bc = collections.Counter()
-    for l in open("data/corpus/corpus.jsonl"):
+    for l in open("data/intermediate/corpus/corpus.jsonl"):
         r = json.loads(l)
         y = int(r.get("year") or 0)
         if (r.get("date") or "") > "2026-11-30":
             continue
-        if r["source"] == "arxiv" and r.get("jev_p") is not None:
-            bc[f'{stratum("arxiv", r["jev_p"], y)}|{y}'] += 1
-        elif r["source"] in ("lw", "af") and not r.get("short") and r.get("jev_p_v1") is not None:
-            bc[f'{stratum("lesswrong", r["jev_p_v1"], y)}|{y}'] += 1
+        if r["source"] == "arxiv" and r.get("classifier_score") is not None:
+            bc[f'{stratum("arxiv", r["classifier_score"], y)}|{y}'] += 1
+        elif r["source"] in ("lw", "af") and not r.get("short") and r.get("classifier_score_v1") is not None:
+            bc[f'{stratum("lesswrong", r["classifier_score_v1"], y)}|{y}'] += 1
     BC.write_text(json.dumps(bc))
 bc = json.loads(BC.read_text())
 
 # ---------------------------------------------------------------- validation labels per stratum
-key = {json.loads(l)["item"]: json.loads(l) for l in open("data/validation/key.jsonl")}
+key = {json.loads(l)["item"]: json.loads(l) for l in open("data/annotations/classifier_check/key.jsonl")}
 lab = {}
-for f in sorted(glob.glob("data/validation/labels_opus/batch_*.csv")):
+for f in sorted(glob.glob("data/annotations/classifier_check/labels_opus/batch_*.csv")):
     for r in csv.DictReader(open(f)):
         lab[r["item"]] = 1 if r["label"].strip() == "in" else 0
 SL = collections.defaultdict(list)
@@ -119,10 +127,10 @@ def boot_true(src):
 
 
 # observed headline counts (deduped), from the slim union
-S = [json.loads(l) for l in open("data/corpus/union_slim.jsonl")]
-FD = json.load(open("data/corpus/count_exclude.json"))["in_jev"]
-order = json.load(open("data/embeddings/uids.json"))
-J = [i for i, r in enumerate(S) if r.get("in_jev")]
+S = [json.loads(l) for l in open("data/intermediate/corpus/embedded_items.jsonl")]
+FD = json.load(open("data/intermediate/corpus/excluded_from_counts.json"))["in_main"]
+order = json.load(open("data/intermediate/embeddings/uids.json"))
+J = [i for i, r in enumerate(S) if r.get("in_main")]
 R = [S[i] for i in J]
 CNT = np.array([r["uid"] not in FD for r in R])
 year = np.array([int(r.get("year") or 0) for r in R])
@@ -164,7 +172,7 @@ for ax, (src, sset, name, col) in zip(axs, (("arxiv", {"arxiv"}, "arXiv (cs.AI/L
 plt.close(fig)  # the per-source panels above only feed the numbers; the figure compares with other fields
 STATS["growth"] = growth
 # S1: growth of the field (classifier-corrected) next to established arXiv categories (scripts/analysis/arxiv_category_counts.py)
-REFC = json.load(open("data/stats/arxiv_category_counts.json"))
+REFC = json.load(open("data/output/stats/arxiv_category_counts.json"))
 m = (YEARS >= 2020) & (YEARS <= 2025)
 rate = lambda v: 2 ** np.polyfit(YEARS[m], np.log2(np.maximum(np.asarray(v, float)[m], 1)), 1)[0] - 1  # growth per year
 SER = [("AI safety on arXiv", np.array(growth["arxiv"]["est"]), PAL[0], "arxiv"),
@@ -272,17 +280,17 @@ TABLES.append(("Precision and recall by era (Jev v1 at the locked cutoffs; 95% b
                "LessWrong precision from 0.80 to 0.93 at the same recall on the validation test half.</p>"))
 
 # ---------------------------------------------------------------- areas, authors
-KM = json.load(open("data/embeddings/kmeans_labels_jasper.json"))["in_jev"]
+KM = json.load(open("data/intermediate/embeddings/kmeans_labels_jasper.json"))["in_main"]
 k5, k9 = np.array(KM["5"]), np.array(KM["9"])
-LAB = json.load(open("data/clusters/labels_jev.json"))
+LAB = json.load(open("data/annotations/area_names.json"))
 L9 = {int(k): v["label"] for k, v in LAB["9"].items()}
 ORD5 = sorted(range(5), key=lambda c: -(k5 == c).sum())
 parent = {c: collections.Counter(k5[k9 == c]).most_common(1)[0][0] for c in range(9)}
 ORD9 = sorted(range(9), key=lambda c: (ORD5.index(parent[c]), -(k9 == c).sum()))
 NUM = {c: i + 1 for i, c in enumerate(ORD9)}
-assert order == [json.loads(l)["uid"] for l in gzip.open("data/embeddings/embed_input.jsonl.gz", "rt")]  # rows align with k-means
+assert order == [json.loads(l)["uid"] for l in gzip.open("data/intermediate/embeddings/embed_input.jsonl.gz", "rt")]  # rows align with k-means
 assert len(R) == len(k9)
-from authors_common import names  # shared cleaner: aliases, handles, org bylines and scrape junk
+from field_overview.authors import names  # shared cleaner: aliases, handles, org bylines and scrape junk
 auth = [names(r["authors"]) if c else [] for r, c in zip(R, CNT)]
 
 ERAS = [("≤ 2022", lambda y: (y > 0) & (y <= 2022)), ("2023–24", lambda y: (y >= 2023) & (y <= 2024)),
@@ -353,7 +361,7 @@ save(fig, "s3_area_share_by_era", "Area shares by era",
      "they are narrow because n is large, so most shifts are real, not noise. Not corrected for per-era classifier "
      "error.")
 
-json.dump(STATS, open("data/stats/stats.json", "w"), indent=1, ensure_ascii=False)
+json.dump(STATS, open("data/output/stats/stats.json", "w"), indent=1, ensure_ascii=False)
 
 # ---------------------------------------------------------------- gallery
 g = STATS["growth"]

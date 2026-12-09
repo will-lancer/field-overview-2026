@@ -1,17 +1,17 @@
 __pycache__/
 .DS_Store
 .env
+.venv/
 
-# Scraped text and embeddings: on Hugging Face, not in git (see "What is in data/" in the README)
-data/raw/
-data/corpus/corpus.jsonl
-data/corpus/corpus_v1forums.jsonl
-data/embeddings/emb_jasper.npy
-data/embeddings/emb_specter.npy
-data/embeddings/emb_specter2.npy
+# Data: on Hugging Face (huggingface.co/datasets/wlancer/ai-safety-research-2026), downloaded when a script needs it.
+# Only the dataset card and the hand-made annotations are also kept in git. See data/README.md.
+/data/*
+!/data/README.md
+!/data/annotations/
 
-# System fonts used for the figures and the video; not redistributable
-data/video/fonts/
+# Files that stay on this machine: system fonts used for the figures and the video (not redistributable), and the
+# working files of the username matching (scraped profiles and unconfirmed leads).
+/local/
 
 # LaTeX build files
 paper/*.aux
@@ -21,13 +21,3 @@ paper/*.fls
 paper/*.log
 paper/*.out
 paper/*.synctex.gz
-
-# Working files of the username matching (scraped profiles and unconfirmed leads); the result is
-# data/corpus/author_handles_resolved.csv
-data/corpus/author_handles_profiles.jsonl
-data/corpus/author_handles_unresolved.jsonl
-data/corpus/author_handles_arxiv_cache.json
-data/corpus/author_handles_github_cache.json
-
-# Raw labels of the k-means stability fits; the summary is data/embeddings/k_tests.csv
-data/embeddings/ktests/

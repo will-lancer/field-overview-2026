@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Kirchner et al. 2022's figures and tables, redrawn on the 2026 data (headline Jev-only corpus, Jasper, k-means
 k = 9, the areas used throughout). The schematics (Fig 2a, 4a, 4c) are left out: they would look the same on any data.
-Usage (from field-overview-2026/):
-  uv run --with matplotlib --with numpy --with wordcloud python scripts/analysis/plots_kirchner.py
+Usage:
+  uv run python scripts/analysis/plots_kirchner.py
 Output: figures/kirchner_k9/*.png and .pdf, figures/kirchner_gallery.html (with Tables 1 and 2 as HTML)."""
 import collections
 import csv
@@ -16,11 +16,18 @@ import re
 import matplotlib
 import numpy as np
 
+from field_overview.data import need
+
+need("data/intermediate/embeddings/embed_input.jsonl.gz", "data/intermediate/corpus/corpus.jsonl",
+     "data/intermediate/embeddings/maps_main_jasper.json", "data/intermediate/corpus/excluded_from_counts.json",
+     "data/intermediate/embeddings/kmeans_sweep.csv", "data/annotations/classifier_check/key.jsonl",
+     "data/annotations/classifier_check/labels_opus/")
+
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 
 PAL = ["#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac", "#008a17", "#6a4ce2", "#ec4647"]
-import figstyle  # noqa: E402
+from field_overview import figstyle  # noqa: E402
 
 INK, INK2, AXIS, BGPT = figstyle.INK, figstyle.INK2, figstyle.HAIR, figstyle.FADE
 figstyle.apply()
@@ -66,32 +73,32 @@ def gini(x):
 
 
 # ------------------------------------------------------------------ data
-order = [json.loads(l)["uid"] for l in gzip.open("data/embeddings/embed_input.jsonl.gz", "rt")]
+order = [json.loads(l)["uid"] for l in gzip.open("data/intermediate/embeddings/embed_input.jsonl.gz", "rt")]
 rows, sweep_ax, af_v1 = {}, [], []
-for l in open("data/corpus/corpus.jsonl"):
+for l in open("data/intermediate/corpus/corpus.jsonl"):
     r = json.loads(l)
-    if r["source"] == "arxiv" and r["jev_p"] is not None and not r["curated"]:
-        sweep_ax.append(r["jev_p"])
-    if r["source"] == "af" and r.get("jev_p_v1") is not None:
-        af_v1.append(r["jev_p_v1"])
-    if r["in_jev"] or r["in_kirchner"] or (r["source"] == "arxiv" and r["curated"]):
+    if r["source"] == "arxiv" and r["classifier_score"] is not None and not r["curated"]:
+        sweep_ax.append(r["classifier_score"])
+    if r["source"] == "af" and r.get("classifier_score_v1") is not None:
+        af_v1.append(r["classifier_score_v1"])
+    if r["in_main"] or r["in_replication"] or (r["source"] == "arxiv" and r["curated"]):
         r.pop("text", None)
         rows[r["uid"]] = r
-J = [u for u in order if rows.get(u, {}).get("in_jev")]
+J = [u for u in order if rows.get(u, {}).get("in_main")]
 R = [rows[u] for u in J]
-M = json.load(open("data/embeddings/maps_in_jev_jasper.json"))
+M = json.load(open("data/intermediate/embeddings/maps_main_jasper.json"))
 XY = np.array(M["umap2d"])
-K = 9  # the k-means areas used throughout (scripts/analysis/areas.py)
-from areas import k9 as KK, ORD9 as ORD, NUM, L9 as LK, COL  # noqa: E402  same numbers and colours everywhere
+K = 9  # the k-means areas used throughout (src/field_overview/areas.py)
+from field_overview.areas import k9 as KK, ORD9 as ORD, NUM, L9 as LK, COL  # noqa: E402  same numbers and colours everywhere
 assert len(KK) == len(J)
 OUT = pathlib.Path(f"figures/kirchner_k{K}")
 OUT.mkdir(parents=True, exist_ok=True)
 year = np.array([r["year"] or 0 for r in R])
 frac_year = np.array([int(r["date"][:4]) + (int(r["date"][5:7]) - 0.5) / 12 if r.get("date") else 0 for r in R])
 src = np.array([SRC[r["source"]][0] for r in R])
-from authors_common import names  # shared cleaner: aliases, handles, org bylines and scrape junk
+from field_overview.authors import names  # shared cleaner: aliases, handles, org bylines and scrape junk
 auth = [names(r["authors"]) for r in R]
-FD = json.load(open("data/corpus/count_exclude.json"))["in_jev"]  # forum write-ups of arXiv papers: on the map, not counted
+FD = json.load(open("data/intermediate/corpus/excluded_from_counts.json"))["in_main"]  # forum write-ups of arXiv papers: on the map, not counted
 CNT = np.array([u not in FD for u in J])
 year = np.where(CNT, year, 0)
 src = np.where(CNT, src, "dup")
@@ -101,18 +108,18 @@ sweep_ax = np.array(sweep_ax)
 af_v1 = np.array(af_v1)
 
 # ------------------------------------------------------------------ Table 1 (HTML)
-EXC = json.load(open("data/corpus/count_exclude.json"))  # duplicates (exact handled upstream; fuzzy here) and post-cutoff items
+EXC = json.load(open("data/intermediate/corpus/excluded_from_counts.json"))  # duplicates (exact handled upstream; fuzzy here) and post-cutoff items
 t1 = collections.OrderedDict()
 for r in rows.values():
-    if not (r["in_jev"] or r["in_kirchner"]):
+    if not (r["in_main"] or r["in_replication"]):
         continue
     key = {"arxiv": "arXiv curated (level-0)" if r["curated"] else "arXiv updated (classifier sweep, cs.AI/LG/CL/CY)",
            "af": "Alignment Forum", "lw": "LessWrong (alignment posts)", "blog": f"Blogs: {r.get('org') or '?'}",
            "80k": "80,000 Hours podcast & articles", "an": "Alignment Newsletter summaries"}[r["source"]]
     t1.setdefault(key, [0, 0, 0])
-    t1[key][0] += r["in_jev"] and r["uid"] not in EXC["in_jev"]
-    t1[key][1] += r["in_kirchner"] and r["uid"] not in EXC["in_kirchner"]
-    t1[key][2] += bool(r["in_kirchner"] and (r.get("date") or "9") <= "2022-03-21" and not r.get("short"))
+    t1[key][0] += r["in_main"] and r["uid"] not in EXC["in_main"]
+    t1[key][1] += r["in_replication"] and r["uid"] not in EXC["in_replication"]
+    t1[key][2] += bool(r["in_replication"] and (r.get("date") or "9") <= "2022-03-21" and not r.get("short"))
 K22 = {"Alignment Forum": "2,138", "LessWrong (alignment posts)": "28,252 (all LW, baseline)",
        "arXiv curated (level-0)": "707", "arXiv updated (classifier sweep, cs.AI/LG/CL/CY)": "4,621 (cs.AI, LR classifier)",
        "Alignment Newsletter summaries": "420"}
@@ -122,7 +129,7 @@ main_rows = [k for k in ["Alignment Forum", "LessWrong (alignment posts)", "arXi
                          "80,000 Hours podcast & articles"] if k in t1]
 table1 = ("<table><tr><th>source</th><th>2026 headline</th><th>2026, replication rule</th>"
           "<th>our replication (to 2022-03-21)</th><th>Kirchner 2022</th></tr>")
-csv_rows = [["source", "2026_headline_jev_only", "2026_replication_rule", "replication_to_2022_03_21", "kirchner_2022"]]
+csv_rows = [["source", "2026_main_dataset", "2026_replication_rule", "replication_to_2022_03_21", "kirchner_2022"]]
 for k in main_rows + blog_rows:
     table1 += (f"<tr><td>{html.escape(k)}</td><td>{t1[k][0]:,}</td><td>{t1[k][1]:,}</td><td>{t1[k][2]:,}</td>"
                f"<td>{K22.get(k, '')}</td></tr>")
@@ -130,9 +137,9 @@ for k in main_rows + blog_rows:
 tot = [sum(v[i] for v in t1.values()) for i in range(3)]
 table1 += (f"<tr class='tot'><td>Total</td><td>{tot[0]:,}</td><td>{tot[1]:,}</td><td>{tot[2]:,}</td><td></td></tr></table>")
 csv_rows.append(["Total", *tot, ""])
-N_UNDATED = sum(1 for r in rows.values() if r["in_jev"] and r["uid"] not in EXC["in_jev"] and not r.get("year"))
-pathlib.Path("data/stats").mkdir(parents=True, exist_ok=True)
-with open("data/stats/table1.csv", "w", newline="") as f:
+N_UNDATED = sum(1 for r in rows.values() if r["in_main"] and r["uid"] not in EXC["in_main"] and not r.get("year"))
+pathlib.Path("data/output/stats").mkdir(parents=True, exist_ok=True)
+with open("data/output/stats/table1.csv", "w", newline="") as f:
     csv.writer(f).writerows(csv_rows)
 
 # ------------------------------------------------------------------ Figure 1
@@ -186,7 +193,7 @@ save(fig, "fig1", "Figure 1 — articles over time, per researcher, researchers 
 
 # ------------------------------------------------------------------ Figure 2 b–c (Kirchner's 2c, the map by date, is left
 # out: the growth video shows it better)
-sw = list(csv.DictReader(open("data/embeddings/kmeans_sweep.csv")))
+sw = list(csv.DictReader(open("data/intermediate/embeddings/kmeans_sweep.csv")))
 fig, axs = plt.subplots(1, 2, figsize=(11, 5.2), gridspec_kw={"wspace": 0.05})
 ax = axs[0]
 for g, c in GROUPS[::-1]:
@@ -271,7 +278,7 @@ letter(ax, "c")
 ax = fig.add_subplot(gs[3])
 x = np.arange(K)
 bottom = np.zeros(K)
-from venue_copies import exact_copies, NOTE as COPY_NOTE  # noqa: E402  venue view: copies on other venues count too
+from field_overview.venue_copies import exact_copies, NOTE as COPY_NOTE  # noqa: E402  venue view: copies on other venues count too
 UIDX = {u: i for i, u in enumerate(J)}
 _ec = [r for r in exact_copies() if r["dup_of"] in UIDX]
 src_v = np.array([SRC[r["source"]][0] if FD.get(u) != "post_cutoff" else "dup" for r, u in zip(R, J)]
@@ -314,17 +321,17 @@ save(fig, "fig3", "Figure 3 — what characterises each cluster",
      "(half the relative mean absolute difference), with 95% bootstrap intervals over researchers.")
 
 # ------------------------------------------------------------------ Figure 4
-key = {json.loads(l)["item"]: json.loads(l) for l in open("data/validation/key.jsonl")}
+key = {json.loads(l)["item"]: json.loads(l) for l in open("data/annotations/classifier_check/key.jsonl")}
 opus = {}
-for f in glob.glob("data/validation/labels_opus/*.csv"):
+for f in glob.glob("data/annotations/classifier_check/labels_opus/*.csv"):
     for r in csv.DictReader(open(f)):
         opus[r["item"]] = 1 if r["label"] == "in" else 0
 nst = collections.Counter(k["stratum"] for k in key.values())
 ids = [i for i, k in key.items() if k["source"] == "arxiv"]
 w = np.array([key[i]["stratum_pop"] / nst[key[i]["stratum"]] for i in ids])
-s = np.array([key[i]["jev_p"] for i in ids])
+s = np.array([key[i]["classifier_score"] for i in ids])
 y = np.array([opus[i] for i in ids])
-level0 = np.array([r["jev_p"] for r in rows.values() if r["source"] == "arxiv" and r["curated"] and r["jev_p"] is not None])
+level0 = np.array([r["classifier_score"] for r in rows.values() if r["source"] == "arxiv" and r["curated"] and r["classifier_score"] is not None])
 figstyle.apply(base_size=12)  # Fig. 12 is printed at ~0.47x: larger text so it reads at print size
 fig, (ax, bx, ex) = plt.subplots(1, 3, figsize=(12, 4.6), gridspec_kw={"wspace": 0.45})
 b = np.linspace(0, 1, 26)
@@ -367,7 +374,7 @@ bx.legend(loc="upper left", bbox_to_anchor=(0.09, 1.0), frameon=True, facecolor=
 letter(bx, "b")
 bins = np.arange(2005, 2028)
 src_raw = np.array([r["source"] for r in R])
-added = np.array([r["jev_added"] for r in R])
+added = np.array([r["added_by_classifier"] for r in R])
 for lab, m, col in [("arXiv updated", (src_raw == "arxiv") & added, PAL[0]),
                     ("arXiv curated", (src_raw == "arxiv") & ~added, PAL[6]),
                     ("Alignment Forum", src_raw == "af", PAL[1])]:

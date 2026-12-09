@@ -1,0 +1,32 @@
+[project]
+name = "field-overview"
+version = "1.0.0"
+description = "Code for the paper An Unsupervised Analysis of AI Safety Research (2026)"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12"
+# Versions are the ones the paper's figures were last built with (2026-12). uv.lock pins everything else.
+# The GPU steps (embeddings, UMAP, k-means sweep, video) run on Modal; the packages they use in the cloud are
+# declared in the image definitions inside scripts/embed/ and scripts/video/.
+dependencies = [
+    "numpy==2.5.5",
+    "scipy==1.18.1",
+    "scikit-learn==1.9.1",
+    "matplotlib==3.11.2",
+    "wordcloud==1.9.6",
+    "plotly==7.2.0",
+    "networkx==3.7",
+    "requests==2.34.2",
+    "beautifulsoup4==4.15.0",
+    "lxml==6.2.1",
+    "openpyxl==3.1.5",
+    "modal==1.7.0",
+    "huggingface_hub>=1.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/field_overview"]

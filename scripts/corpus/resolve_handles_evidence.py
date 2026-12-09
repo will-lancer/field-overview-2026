@@ -9,9 +9,9 @@ and the public GitHub profile with the same handle. A handle is "confirmed" only
   github         their GitHub profile (same handle) gives a name that the handle abbreviates, or that is an author
                  of a paper linked from their own post.
 "probable" = a GitHub profile with the same handle gives a name, with nothing else to back it. Everything else is
-"unresolved". Output: data/corpus/author_handles_resolved.csv and the evidence packets for unresolved handles in
-data/corpus/author_handles_unresolved.jsonl.
-Usage (from field-overview-2026/): python3 scripts/corpus/resolve_handles_evidence.py
+"unresolved". Output: data/annotations/author_handles_resolved.csv and the evidence packets for unresolved handles in
+local/author_handles/unresolved.jsonl.
+Usage: python3 scripts/corpus/resolve_handles_evidence.py
 """
 import collections
 import csv
@@ -20,12 +20,15 @@ import json
 import pathlib
 import re
 import subprocess
-import sys
 import time
 import urllib.request
 
-sys.path.insert(0, "scripts/analysis")
-from authors_common import names  # noqa: E402
+from field_overview.authors import names  # noqa: E402
+
+from field_overview.data import need
+
+need("data/intermediate/corpus/embedded_items.jsonl", "data/intermediate/corpus/excluded_from_counts.json",
+     "data/raw/lesswrong/posts.jsonl", "data/raw/alignmentforum/posts.jsonl")
 
 sq = lambda s: re.sub(r"[^a-z]", "", s.lower())
 realname = lambda s: bool(s) and len(s.split()) >= 2 and all(re.search(r"[A-Za-z]", t) for t in s.split())
@@ -50,9 +53,9 @@ def abbreviates(handle, name):
     return False
 
 
-S = [json.loads(l) for l in open("data/corpus/union_slim.jsonl")]
-EXC = set(json.load(open("data/corpus/count_exclude.json"))["in_jev"])
-H = [r for r in S if r.get("in_jev") and r["uid"] not in EXC]
+S = [json.loads(l) for l in open("data/intermediate/corpus/embedded_items.jsonl")]
+EXC = set(json.load(open("data/intermediate/corpus/excluded_from_counts.json"))["in_main"])
+H = [r for r in S if r.get("in_main") and r["uid"] not in EXC]
 paper_authors = {r["uid"].split(":", 1)[1]: r["authors"] for r in S if r["source"] == "arxiv"}
 corpus_real = collections.defaultdict(set)
 for r in H:
@@ -61,7 +64,7 @@ for r in H:
             if " " in n:
                 corpus_real[sq(n)].add(n)
 P = {}
-for l in open("data/corpus/author_handles_profiles.jsonl"):
+for l in open("local/author_handles/profiles.jsonl"):
     r = json.loads(l)
     P[r["corpus_name"]] = r
 raw = {}
@@ -85,7 +88,7 @@ for a in handles:
         t = (raw.get(r["uid"].split(":", 1)[1]) or {}).get("text") or ""
         linked[a] |= set(re.findall(r"arxiv\.org/(?:abs|pdf)/(\d{4}\.\d{4,5})", t))
 need = sorted({i for a in handles for i in linked[a] if i not in paper_authors})
-AX = pathlib.Path("data/corpus/author_handles_arxiv_cache.json")
+AX = pathlib.Path("local/author_handles/arxiv_cache.json")
 cache = json.load(open(AX)) if AX.exists() else {}
 for s in range(0, len(need), 100):
     batch = [i for i in need[s:s + 100] if i not in cache]
@@ -107,7 +110,7 @@ for s in range(0, len(need), 100):
 paper_authors.update(cache)
 
 # GitHub profile with the same handle (only asked for handles that are not settled by the first two rules)
-GH = pathlib.Path("data/corpus/author_handles_github_cache.json")
+GH = pathlib.Path("local/author_handles/github_cache.json")
 gh = json.load(open(GH)) if GH.exists() else {}
 rows, unresolved = [], []
 for a in sorted(handles, key=lambda a: -len(posts[a])):
@@ -156,11 +159,11 @@ for a in sorted(handles, key=lambda a: -len(posts[a])):
                                      for r in sorted(posts[a], key=lambda r: -(r.get("score") or 0))[:4]],
                            "linked_paper_authors": {i: paper_authors.get(i) for i in sorted(linked[a])[:6]}})
 GH.write_text(json.dumps(gh))
-with open("data/corpus/author_handles_resolved.csv", "w", newline="") as f:
+with open("data/annotations/author_handles_resolved.csv", "w", newline="") as f:
     w = csv.DictWriter(f, fieldnames=rows[0].keys())
     w.writeheader()
     w.writerows(rows)
-with open("data/corpus/author_handles_unresolved.jsonl", "w") as f:
+with open("local/author_handles/unresolved.jsonl", "w") as f:
     for u in unresolved:
         f.write(json.dumps(u) + "\n")
 c = collections.Counter((r["status"], r["evidence"].split(":")[0]) for r in rows)

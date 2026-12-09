@@ -1,9 +1,0 @@
-{
- "n_posts": 8303,
- "n_specific_tags": 447,
- "random_baseline": 0.05985299264963248,
- "specter": 0.3449957846561484,
- "specter2": 0.39610983981693365,
- "jasper": 0.48104299650728655,
- "winner": "jasper"
-}

@@ -3,9 +3,13 @@
 (a) items per year by source, (b) items per researcher (log y, overflow bar + names inset),
 (c) researchers per item by source (log y, overflow bar + largest author lists).
 Reuses the data loading of plots_kirchner.py. Output: figures/kirchner_k9/fig1_kstyle.{pdf,png}.
-Usage (from field-overview-2026/): uv run --with matplotlib --with numpy python scripts/analysis/plot_fig1_kirchner_style.py"""
+Usage: uv run python scripts/analysis/plot_fig1_kirchner_style.py"""
 import collections
 import pathlib
+
+from field_overview.data import need
+
+need()
 
 src_code = open("scripts/analysis/plots_kirchner.py").read()
 exec(src_code[:src_code.index("# ------------------------------------------------------------------ Table 1")])

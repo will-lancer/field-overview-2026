@@ -1,6 +1,7 @@
 # Data license
 
-This repository contains two kinds of data. They are licensed differently.
+The dataset (https://huggingface.co/datasets/wlancer/ai-safety-research-2026, the folder `data/` in the GitHub
+repository) contains two kinds of data. They are licensed differently.
 
 ## Our annotations: CC BY 4.0
 
@@ -10,14 +11,14 @@ as long as you give credit by citing the paper. This covers:
 
 - `data/ai_safety_publications_2026.csv` as a compilation, and in it the classifier scores, research areas
   and map positions;
-- the classifier scores in `data/jev/`, the labels in `data/validation/` and `data/holdout/`;
-- the embeddings, map coordinates and cluster labels in `data/embeddings/` and `data/clusters/`;
-- the statistics in `data/stats/` and the figures in `figures/`.
+- the classifier scores in `data/intermediate/scores/` and the labels and other annotations in `data/annotations/`;
+- the embeddings, map coordinates and cluster labels in `data/intermediate/embeddings/`;
+- the statistics in `data/output/` and the figures in `figures/`.
 
 ## Scraped papers and posts: original terms
 
-The titles, abstracts and full texts in `data/raw/` and `data/corpus/` were written by their authors and
-stay under their original terms. We redistribute them for research on the field. arXiv metadata is CC0;
+The titles, abstracts and full texts in `data/raw/` and `data/intermediate/corpus/` were written by their authors
+and stay under their original terms. We redistribute them for research on the field. arXiv metadata is CC0;
 forum posts, blog posts and podcast transcripts belong to their authors or publishers.
 
 If you are an author and want your text removed, open an issue at

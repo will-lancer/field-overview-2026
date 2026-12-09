@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Interactive 3D map of the headline corpus, coloured by k-means k = 9, with a clickable key.
-Usage (from field-overview-2026/): uv run --with numpy --with plotly python scripts/analysis/explorer3d_k9.py
+Usage: uv run python scripts/analysis/explorer3d_k9.py
 Output: figures/explorer_3d_k9.html (self-contained: plotly is inlined, so it works offline).
-Numbers and colours from scripts/analysis/areas.py, as in every other figure."""
+Numbers and colours from src/field_overview/areas.py, as in every other figure."""
 import collections
 import gzip
 import html
@@ -12,23 +12,29 @@ import pathlib
 import numpy as np
 import plotly.graph_objects as go
 
+from field_overview.data import need
+
+need("data/intermediate/embeddings/embed_input.jsonl.gz", "data/intermediate/corpus/corpus.jsonl",
+     "data/intermediate/embeddings/maps_main_jasper.json", "data/intermediate/corpus/excluded_from_counts.json",
+     "data/annotations/area_names.json")
+
 PAL = ["#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac", "#008a17", "#6a4ce2", "#ec4647"]
 
-order = [json.loads(l)["uid"] for l in gzip.open("data/embeddings/embed_input.jsonl.gz", "rt")]
+order = [json.loads(l)["uid"] for l in gzip.open("data/intermediate/embeddings/embed_input.jsonl.gz", "rt")]
 rows = {}
-for l in open("data/corpus/corpus.jsonl"):
+for l in open("data/intermediate/corpus/corpus.jsonl"):
     r = json.loads(l)
-    if r["in_jev"]:
+    if r["in_main"]:
         rows[r["uid"]] = r
 J = [u for u in order if u in rows]
 R = [rows[u] for u in J]
-M = json.load(open("data/embeddings/maps_in_jev_jasper.json"))
+M = json.load(open("data/intermediate/embeddings/maps_main_jasper.json"))
 XYZ = np.array(M["umap3d"])
-EXC = set(json.load(open("data/corpus/count_exclude.json"))["in_jev"])
+EXC = set(json.load(open("data/intermediate/corpus/excluded_from_counts.json"))["in_main"])
 CNT = np.array([u not in EXC for u in J])  # excluded items (duplicates, post-cutoff) are not drawn on the map either
-from areas import k9, ORD9 as ORD, NUM, COL  # noqa: E402  same numbers and colours everywhere
+from field_overview.areas import k9, ORD9 as ORD, NUM, COL  # noqa: E402  same numbers and colours everywhere
 assert len(k9) == len(J)
-LAB = json.load(open("data/clusters/labels_jev.json"))
+LAB = json.load(open("data/annotations/area_names.json"))
 L9 = {int(k): v for k, v in LAB["9"].items()}
 
 fig = go.Figure()

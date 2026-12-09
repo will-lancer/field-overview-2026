@@ -5,9 +5,9 @@
 2. Review candidates among the top 1,500 authors by item count: pairs with the same surname and compatible
    first names (same first initial, one is an initial or a prefix of the other, e.g. "J. Steinhardt" /
    "Jacob Steinhardt", "Dan Hendrycks" / "Daniel Hendrycks").
-Outputs (data/corpus/):
+Outputs (data/intermediate/corpus/):
   authors.csv               canonical name, n_items, sources, variants
-  author_alias_review.csv   name_a, name_b, n_a, n_b, sources_a, sources_b, merge (blank, filled in by hand: y/n)
+  author_alias_review.csv   name_a, name_b, n_a, n_b, sources_a, sources_b, merge (y/n), why
 """
 import collections
 import csv
@@ -15,6 +15,10 @@ import json
 import re
 import unicodedata
 
+
+from field_overview.data import need
+
+need("data/intermediate/corpus/corpus.jsonl", "data/annotations/author_handles_map.csv")
 
 def norm(n):
     n = unicodedata.normalize("NFKD", n).encode("ascii", "ignore").decode().lower()
@@ -24,9 +28,9 @@ def norm(n):
 items = collections.Counter()
 srcs = collections.defaultdict(collections.Counter)
 variants = collections.defaultdict(collections.Counter)
-for l in open("data/corpus/corpus.jsonl"):
+for l in open("data/intermediate/corpus/corpus.jsonl"):
     r = json.loads(l)
-    if not (r["in_jev"] or r["in_kirchner"]):
+    if not (r["in_main"] or r["in_replication"]):
         continue
     for a in r.get("authors") or []:
         if not a or not norm(a):
@@ -36,7 +40,7 @@ for l in open("data/corpus/corpus.jsonl"):
         srcs[k][r["source"]] += 1
         variants[k][a] += 1
 
-with open("data/corpus/authors.csv", "w", newline="") as f:
+with open("data/intermediate/corpus/authors.csv", "w", newline="") as f:
     w = csv.writer(f)
     w.writerow(["canonical", "n_items", "sources", "variants"])
     for k, n in items.most_common():
@@ -107,7 +111,7 @@ def find(x):
     return x
 
 
-with open("data/corpus/author_alias_review.csv", "w", newline="") as f:
+with open("data/intermediate/corpus/author_alias_review.csv", "w", newline="") as f:
     w = csv.writer(f)
     w.writerow(["name_a", "name_b", "n_a", "n_b", "sources_a", "sources_b", "merge", "why"])
     for a, b in sorted(pairs, key=lambda p: -(items[p[0]] + items[p[1]])):
@@ -118,8 +122,8 @@ with open("data/corpus/author_alias_review.csv", "w", newline="") as f:
             parent[find(small)] = find(big)
         w.writerow([ra, rb, items[a], items[b], ";".join(srcs[a]), ";".join(srcs[b]),
                     "n" if risky else "y", "East Asian name, initial/hyphen" if risky else "auto"])
-# LW handles -> real names (hand map, data/corpus/author_handles_map.csv; pseudonymous or unsure handles left as is)
-for r in csv.DictReader(open("data/corpus/author_handles_map.csv")):
+# LW handles -> real names (hand map, data/annotations/author_handles_map.csv; pseudonymous or unsure handles left as is)
+for r in csv.DictReader(open("data/annotations/author_handles_map.csv")):
     hk, rk = norm(r["handle"]), norm(r["real_name"])
     if hk in items:
         variants[rk][r["real_name"]] += 1000  # make the real name the display form
@@ -128,10 +132,10 @@ for r in csv.DictReader(open("data/corpus/author_handles_map.csv")):
 aliases = {k: find(k) for k in items if find(k) != k}
 json.dump({"alias_to_canonical_key": aliases,
            "canonical_display": {c: variants[c].most_common(1)[0][0] for c in set(aliases.values())}},
-          open("data/corpus/author_aliases.json", "w"), indent=1)
+          open("data/intermediate/corpus/author_aliases.json", "w"), indent=1)
 print(f"merged {len(aliases)} aliases; kept apart {sum(1 for a, b in pairs if find(a) != find(b))} pairs")
 # LW handles (one token, no real name): mapped to real names by hand
-with open("data/corpus/author_handles_review.csv", "w", newline="") as f:
+with open("data/intermediate/corpus/author_handles_review.csv", "w", newline="") as f:
     w = csv.writer(f)
     w.writerow(["handle", "n_items", "sources", "real_name"])
     for k, n in items.most_common():

@@ -1,10 +1,15 @@
 """Scrape 80,000 Hours podcast episodes (with transcripts) and articles/profiles via sitemaps.
-Run: uv run --python 3.12 --with beautifulsoup4 --with lxml nice -n 10 python3 -I scripts/scrape/eightyk_scrape.py [--limit N]
+Run: uv run python scripts/scrape/eightyk_scrape.py [--limit N]
 Resumable: already-fetched URLs (in the output jsonl) are skipped. Stops on 403/429/captcha.
 Sitemap XML files are cached in data/raw/80000hours/sitemaps/ (fetched by hand with curl, same UA).
 """
 import re, json, sys, time, os, urllib.request, urllib.error, html
 from bs4 import BeautifulSoup
+
+from field_overview.data import need
+
+need()
+
 OUT = 'data/raw/80000hours/'
 UA = 'field-overview-2026 research scraper'
 DELAY = 1.2

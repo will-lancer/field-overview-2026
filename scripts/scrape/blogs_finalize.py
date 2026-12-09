@@ -1,6 +1,6 @@
 """Post-pass over data/raw/blogs/*.jsonl: FAR.AI template fixes, consistent maybe_offtopic flags, dedupe,
 and (re)build meta.json (post counts, date ranges, method, skipped list).
-Run: nice -n 10 uv run --python 3.12 --with requests --with beautifulsoup4 --with lxml python scripts/scrape/blogs_finalize.py
+Run: uv run python scripts/scrape/blogs_finalize.py
 """
 import glob, json, os, re
 from datetime import datetime, timezone

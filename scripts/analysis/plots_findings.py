@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Highlight figures for the findings the paper leads with, on the headline corpus
-(in_jev minus count_exclude: 23,881 counted items). Areas: k-means k = 9, numbered and coloured as in the 3D explorer
-and the Kirchner gallery. Authors: scripts/analysis/authors_common.py.
+(in_main minus excluded_from_counts: 23,881 counted items). Areas: k-means k = 9, numbered and coloured as in the 3D explorer
+and the Kirchner gallery. Authors: src/field_overview/authors.py.
   h1 leaders then and now       h2 largest area each year       h3 year-over-year growth and arXiv share
   h4 growth 2022 -> 2026         h5 topics that appeared / faded  h6 two author communities
   h7 forum shift (AF vs LW)      h8 continuity of authorship by venue
-Usage: PYTHONPATH=scripts uv run -q --with matplotlib --with numpy python scripts/analysis/plots_findings.py
-Output: figures/findings/*.png, data/stats/findings_figs.json (the numbers drawn)."""
+Usage: uv run python scripts/analysis/plots_findings.py
+Output: figures/findings/*.png, data/output/stats/findings_figs.json (the numbers drawn)."""
 import collections
 import json
 import pathlib
@@ -14,15 +14,21 @@ import pathlib
 import matplotlib
 import numpy as np
 
+from field_overview.data import need
+
+need("data/intermediate/corpus/embedded_items.jsonl", "data/intermediate/corpus/excluded_from_counts.json",
+     "data/intermediate/embeddings/kmeans_labels_jasper.json", "data/annotations/area_names.json",
+     "data/intermediate/embeddings/maps_main_jasper.json", "data/output/stats/then_now.json")
+
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 
-from authors_common import names  # noqa: E402
+from field_overview.authors import names  # noqa: E402
 
 OUT = pathlib.Path("figures/findings")
 OUT.mkdir(parents=True, exist_ok=True)
-import figstyle  # noqa: E402
-from figstyle import INK, INK2, GRID, HAIR as AXIS  # noqa: E402
+from field_overview import figstyle  # noqa: E402
+from field_overview.figstyle import INK, INK2, GRID, HAIR as AXIS  # noqa: E402
 figstyle.apply()
 PAL = figstyle.PAL  # soft palette (no orange); Figs 1-2 keep the originals
 plt.rcParams.update({"figure.dpi": 100})
@@ -44,13 +50,13 @@ def shade(hexcol, f):
 
 
 # ---------------------------------------------------------------- data
-S = [json.loads(l) for l in open("data/corpus/union_slim.jsonl")]
-EXC_WHY = json.load(open("data/corpus/count_exclude.json"))["in_jev"]
+S = [json.loads(l) for l in open("data/intermediate/corpus/embedded_items.jsonl")]
+EXC_WHY = json.load(open("data/intermediate/corpus/excluded_from_counts.json"))["in_main"]
 EXC = set(EXC_WHY)
-KM = json.load(open("data/embeddings/kmeans_labels_jasper.json"))["in_jev"]
-LAB = json.load(open("data/clusters/labels_jev.json"))
-HDB = json.load(open("data/embeddings/maps_in_jev_jasper.json"))[LAB["hdbscan_key"]]
-J = [r for r in S if r.get("in_jev")]
+KM = json.load(open("data/intermediate/embeddings/kmeans_labels_jasper.json"))["in_main"]
+LAB = json.load(open("data/annotations/area_names.json"))
+HDB = json.load(open("data/intermediate/embeddings/maps_main_jasper.json"))[LAB["hdbscan_key"]]
+J = [r for r in S if r.get("in_main")]
 assert len(J) == len(KM["9"]) == len(HDB)
 k5, k9 = np.array(KM["5"]), np.array(KM["9"])
 ORD5 = sorted(range(5), key=lambda c: -(k5 == c).sum())
@@ -67,7 +73,7 @@ for p in ORD5:
     kids = [c for c in ORD9 if parent[c] == p]
     for c, f in zip(kids, SH[len(kids)]):
         COL[c] = shade(FAM[p], f)
-from areas import COL  # noqa: E402  one distinct hue per area, shared by every figure and the video
+from field_overview.areas import COL  # noqa: E402  one distinct hue per area, shared by every figure and the video
 COL = figstyle.pastel_areas(COL)
 CNT = np.array([r["uid"] not in EXC for r in J])
 H = [(r, int(a), int(t)) for r, a, t, c in zip(J, k9, HDB, CNT) if c]
@@ -76,8 +82,8 @@ VEN = {"arxiv": "arXiv", "af": "Alignment Forum", "lw": "LessWrong", "blog": "Bl
        "80k": "Blogs & podcasts", "an": "Alignment Newsletter"}
 LAST = "2026 runs to the 30 November cutoff (11 months)."
 AUTH = [(r, a, names(r["authors"])) for r, a, _ in H]
-# venue view: copies of a piece of work on other venues (scripts/analysis/venue_copies.py); used by h6 and h7 only
-from venue_copies import exact_copies, NOTE as COPY_NOTE  # noqa: E402
+# venue view: copies of a piece of work on other venues (src/field_overview/venue_copies.py); used by h6 and h7 only
+from field_overview.venue_copies import exact_copies, NOTE as COPY_NOTE  # noqa: E402
 COPIES = [r for r, c in zip(J, CNT) if not c and EXC_WHY.get(r["uid"]) != "post_cutoff"] + exact_copies()
 VAUTH = AUTH + [(r, None, names(r["authors"])) for r in COPIES]
 
@@ -197,7 +203,7 @@ save(fig, "h3_growth_yoy", "Year-over-year growth, and the move to arXiv",
      "of 2026). arXiv went from 12% of items in 2022 to 73% in 2026. Right: arXiv's share of each year's items. " + LAST + " Undated items (44) are not shown.")
 
 # ---------------------------------------------------------------- h4 growth multiples 2022 -> 2026 (headline base)
-TN = json.load(open("data/stats/then_now.json"))
+TN = json.load(open("data/output/stats/then_now.json"))
 gm = TN["growth_multiple_headline_base"]
 rows = sorted(gm.items(), key=lambda kv: -kv[1][2])
 cbyname = {f"{NUM[c]}. {L9[c]}": c for c in range(9)}
@@ -385,5 +391,5 @@ save(fig, "h8_continuity", "How much of today's work comes from the 2022 communi
      "Share of counted 2025–26 headline items that have at least one author (cleaned names) who also has an item "
      "dated up to 2022. Most AF posts still come from the 2022 community; most arXiv papers do not.")
 
-json.dump(ST, open("data/stats/findings_figs.json", "w"), indent=1, ensure_ascii=False)
+json.dump(ST, open("data/output/stats/findings_figs.json", "w"), indent=1, ensure_ascii=False)
 json.dump(FIGS, open(OUT / "figs.json", "w"), indent=1, ensure_ascii=False)

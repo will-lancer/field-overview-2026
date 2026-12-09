@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Publication curve: how many authors have n headline items, in doubling bins (all years, dated counted items, alias-merged names),
 as in the Community section (median 1, mean 2.2, SD 4.6). Same item set and name cleaning as scripts/analysis/community.py.
-Usage: uv run --with matplotlib --with numpy python scripts/analysis/publication_curve.py
+Usage: uv run python scripts/analysis/publication_curve.py
 Outputs: figures/community/publication_curve.{pdf,png}; prints the stats."""
 import collections
 import json
@@ -11,19 +11,23 @@ import statistics as st
 import matplotlib
 import numpy as np
 
+from field_overview.data import need
+
+need("data/intermediate/corpus/embedded_items.jsonl", "data/intermediate/corpus/excluded_from_counts.json")
+
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 
-from authors_common import names  # noqa: E402
+from field_overview.authors import names  # noqa: E402
 
-import figstyle  # noqa: E402
+from field_overview import figstyle  # noqa: E402
 
 figstyle.apply()
 INK, BLUE = figstyle.INK, figstyle.BLUE
 
-S = [json.loads(l) for l in open("data/corpus/union_slim.jsonl")]
-R = [r for r in S if r.get("in_jev")]
-FD = json.load(open("data/corpus/count_exclude.json"))["in_jev"]
+S = [json.loads(l) for l in open("data/intermediate/corpus/embedded_items.jsonl")]
+R = [r for r in S if r.get("in_main")]
+FD = json.load(open("data/intermediate/corpus/excluded_from_counts.json"))["in_main"]
 n = collections.Counter(a for r in R if r["uid"] not in FD and int(r.get("year") or 0)
                         for a in set(names(r.get("authors"))))
 v = np.array(list(n.values()))

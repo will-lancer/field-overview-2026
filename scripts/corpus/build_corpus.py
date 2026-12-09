@@ -5,16 +5,16 @@ Sources: AF/LW posts (LessWrong scrape; af=True posts are source "af"), arXiv (s
 lab/org blogs, 80,000 Hours, Alignment Newsletter summaries.
 
 Flags:
-  in_jev       headline version: Jev >= cutoff for every source (arXiv 0.8 on prompt v1, everything else 0.65 on
+  in_main       headline version: Jev >= cutoff for every source (arXiv 0.8 on prompt v1, everything else 0.65 on
                prompt v3, which also excludes newsletters, roundups, announcements and community posts)
-  in_kirchner  replication rule (as in Kirchner et al. 2022): AF posts, curated level-0 papers (Kirchner / StampyAI / Shallow Review lists)
+  in_replication  replication rule (as in Kirchner et al. 2022): AF posts, curated level-0 papers (Kirchner / StampyAI / Shallow Review lists)
                and AN summaries are in automatically; everything else needs Jev >= cutoff
-  jev_added    arXiv paper that is only in because of the sweep (not on a curated list)
+  added_by_classifier    arXiv paper that is only in because of the sweep (not on a curated list)
   short        text <= 500 chars (the 2022 recipe drops these before embedding)
 Cross-source duplicates (same normalized title, >= 4 words, or an AN summary pointing at an arXiv id) keep one
 canonical item per version, preferring arxiv > af > lw > blog > 80k > an; the others get dup_of and are not counted.
 
-Outputs: data/corpus/corpus.jsonl, data/corpus/meta.json
+Outputs: data/intermediate/corpus/corpus.jsonl, data/intermediate/corpus/meta.json
 """
 import collections
 import datetime as dt
@@ -23,15 +23,22 @@ import pathlib
 import re
 import unicodedata
 
+from field_overview.data import need
+
+need("data/intermediate/scores/", "data/raw/arxiv_sweep/first_dates.json", "data/raw/arxiv_sweep/records.jsonl",
+     "data/raw/alignmentforum/posts.jsonl", "data/raw/lesswrong/posts.jsonl", "data/raw/arxiv_curated/",
+     "data/raw/blogs/", "data/raw/alignment_newsletter/summaries.jsonl", "data/raw/80000hours/podcast.jsonl",
+     "data/raw/80000hours/articles.jsonl")
+
 CUT = {"arxiv": 0.8}
 DEFAULT_CUT = 0.65
 PRIORITY = {"arxiv": 0, "af": 1, "lw": 2, "blog": 3, "80k": 4, "an": 5}
-OUT = pathlib.Path("data/corpus")
+OUT = pathlib.Path("data/intermediate/corpus")
 OUT.mkdir(parents=True, exist_ok=True)
 
 
 def scores(path, idkey="id"):
-    return {json.loads(l)[idkey]: json.loads(l)["jev_p"] for l in open(path)} if pathlib.Path(path).exists() else {}
+    return {json.loads(l)[idkey]: json.loads(l)["classifier_score"] for l in open(path)} if pathlib.Path(path).exists() else {}
 
 
 def norm_title(t):
@@ -62,7 +69,7 @@ def first_date(arxiv_id, fallback):
 
 rows = []
 # --- forums
-lw_s, af_ids = scores("data/jev/lesswrong_scores.jsonl"), set()
+lw_s, af_ids = scores("data/intermediate/scores/lesswrong_scores.jsonl"), set()
 for l in open("data/raw/alignmentforum/posts.jsonl"):
     af_ids.add(json.loads(l)["id"])
 for l in open("data/raw/lesswrong/posts.jsonl"):
@@ -71,17 +78,17 @@ for l in open("data/raw/lesswrong/posts.jsonl"):
     text = r["text"] or ""
     rows.append({"source": src, "source_id": r["id"], "title": r["title"], "text": text[:3000],
                  "n_chars": len(text), "date": iso(r["date"]), "authors": r["authors"], "url": r["url"],
-                 "tags": r["tags"], "score": r["score"], "jev_p": lw_s.get(r["id"]), "curated": src == "af"})
+                 "tags": r["tags"], "karma": r["score"], "classifier_score": lw_s.get(r["id"]), "curated": src == "af"})
 # --- arXiv: sweep + level-0
-ax_s = scores("data/jev/arxiv_scores.jsonl")
-for k, v in scores("data/raw/arxiv_level0/dl/jev_scores.jsonl", "arxiv_id").items():
+ax_s = scores("data/intermediate/scores/arxiv_scores.jsonl")
+for k, v in scores("data/raw/arxiv_curated/dl/classifier_scores.jsonl", "arxiv_id").items():
     ax_s.setdefault(k, v)
-ax_s.update({k: v for k, v in scores("data/jev/level0_extra_scores.jsonl").items() if k not in ax_s})
+ax_s.update({k: v for k, v in scores("data/intermediate/scores/curated_extra_scores.jsonl").items() if k not in ax_s})
 lvl0 = {}
-for l in open("data/raw/arxiv_level0/level0.jsonl"):
+for l in open("data/raw/arxiv_curated/curated.jsonl"):
     r = json.loads(l)
     lvl0[r["arxiv_id"]] = r
-CUR = lambda s: s.startswith(("kirchner", "stampy", "shallow"))  # same rule as level0_build.py
+CUR = lambda s: s.startswith(("kirchner", "stampy", "shallow"))  # same rule as curated_build.py
 seen = set()
 for l in open("data/raw/arxiv_sweep/records.jsonl"):
     r = json.loads(l)
@@ -93,7 +100,7 @@ for l in open("data/raw/arxiv_sweep/records.jsonl"):
                  "n_chars": len(r["abstract"] or ""), "date": first_date(r["arxiv_id"], r["created"]),
                  "authors": r["authors"],
                  "url": f"https://arxiv.org/abs/{r['arxiv_id']}", "categories": r["categories"],
-                 "seed_sources": lv["seed_sources"] if lv else [], "jev_p": ax_s.get(r["arxiv_id"]),
+                 "seed_sources": lv["seed_sources"] if lv else [], "classifier_score": ax_s.get(r["arxiv_id"]),
                  "curated": bool(lv and any(CUR(s) for s in lv["seed_sources"]))})
 for i, r in lvl0.items():
     if i in seen:
@@ -101,51 +108,51 @@ for i, r in lvl0.items():
     rows.append({"source": "arxiv", "source_id": i, "title": r["title"], "text": r["abstract"] or "",
                  "n_chars": len(r["abstract"] or ""), "date": first_date(i, iso(r["date"])),
                  "authors": r["authors"], "url": f"https://arxiv.org/abs/{i}", "categories": r["categories"], "seed_sources": r["seed_sources"],
-                 "jev_p": ax_s.get(i), "curated": any(CUR(s) for s in r["seed_sources"])})
+                 "classifier_score": ax_s.get(i), "curated": any(CUR(s) for s in r["seed_sources"])})
 # --- blogs, 80k
-bl_s = scores("data/jev/blogs_scores.jsonl")
+bl_s = scores("data/intermediate/scores/blogs_scores.jsonl")
 for f in sorted(pathlib.Path("data/raw/blogs").glob("*.jsonl")):
     for l in open(f):
         r = json.loads(l)
         text = r.get("text") or ""
         rows.append({"source": "blog", "source_id": r["id"], "org": r["org"], "title": r["title"], "text": text[:3000],
                      "n_chars": len(text), "date": iso(r["date"]), "authors": r.get("authors") or [], "url": r["url"],
-                     "jev_p": bl_s.get(r["id"]), "curated": False})
-ek_s = scores("data/jev/80000hours_scores.jsonl")
+                     "classifier_score": bl_s.get(r["id"]), "curated": False})
+ek_s = scores("data/intermediate/scores/80000hours_scores.jsonl")
 for f in ("podcast", "articles"):
     for l in open(f"data/raw/80000hours/{f}.jsonl"):
         r = json.loads(l)
         text = r.get("text") or ""
         rows.append({"source": "80k", "source_id": r["id"], "kind": r.get("kind") or f, "title": r["title"],
                      "text": text[:3000], "n_chars": len(text), "date": iso(r["date"]),
-                     "authors": r.get("guests_or_authors") or [], "url": r["url"], "jev_p": ek_s.get(r["id"]),
+                     "authors": r.get("guests_or_authors") or [], "url": r["url"], "classifier_score": ek_s.get(r["id"]),
                      "curated": False})
 # --- Alignment Newsletter
-an_s = scores("data/jev/an_scores.jsonl")
+an_s = scores("data/intermediate/scores/an_scores.jsonl")
 for l in open("data/raw/alignment_newsletter/summaries.jsonl"):
     r = json.loads(l)
     text = r["summary_text"] or ""
     m = re.search(r"arxiv\.org/(?:abs|pdf)/(\d{4}\.\d{4,5})", r.get("url") or "")
     rows.append({"source": "an", "source_id": r["id"], "title": r["title"], "text": text[:3000], "n_chars": len(text),
                  "date": iso(r["date"]), "authors": r.get("authors") or [], "url": r.get("url"),
-                 "an_arxiv_id": m.group(1) if m else None, "jev_p": an_s.get(r["id"]), "curated": True})
+                 "an_arxiv_id": m.group(1) if m else None, "classifier_score": an_s.get(r["id"]), "curated": True})
 
 # --- flags. Non-arXiv items use prompt v3 (v1 + genre rule, 2026-12-03) where rescored; items with v1 < 0.4 were
-# not rescored and stay below the cutoff. arXiv keeps v1. The v1 score is kept as jev_p_v1.
-V3 = {json.loads(l)["uid"]: json.loads(l)["jev_p_v3"] for l in open("data/jev/v3_nonarxiv_scores.jsonl")} \
-    if pathlib.Path("data/jev/v3_nonarxiv_scores.jsonl").exists() else {}
+# not rescored and stay below the cutoff. arXiv keeps v1. The v1 score is kept as classifier_score_v1.
+V3 = {json.loads(l)["uid"]: json.loads(l)["classifier_score_v3"] for l in open("data/intermediate/scores/nonarxiv_prompt_v3_scores.jsonl")} \
+    if pathlib.Path("data/intermediate/scores/nonarxiv_prompt_v3_scores.jsonl").exists() else {}
 for n, r in enumerate(rows):
     r["uid"] = f"{r['source']}:{r['source_id']}"
-    r["jev_p_v1"] = r["jev_p"]
-    if r["source"] != "arxiv" and r["jev_p"] is not None and V3:
-        r["jev_p"] = V3.get(r["uid"], min(r["jev_p"], 0.4))
+    r["classifier_score_v1"] = r["classifier_score"]
+    if r["source"] != "arxiv" and r["classifier_score"] is not None and V3:
+        r["classifier_score"] = V3.get(r["uid"], min(r["classifier_score"], 0.4))
     r["year"] = int(r["date"][:4]) if r.get("date") else None
-    p = r["jev_p"]
-    r["jev_pass"] = p is not None and p >= CUT.get(r["source"], DEFAULT_CUT)
+    p = r["classifier_score"]
+    r["passes_cutoff"] = p is not None and p >= CUT.get(r["source"], DEFAULT_CUT)
     r["short"] = r["n_chars"] <= 500
-    r["jev_added"] = r["source"] == "arxiv" and not r["curated"]
-    r["in_jev"] = r["jev_pass"]
-    r["in_kirchner"] = r["curated"] or r["jev_pass"]
+    r["added_by_classifier"] = r["source"] == "arxiv" and not r["curated"]
+    r["in_main"] = r["passes_cutoff"]
+    r["in_replication"] = r["curated"] or r["passes_cutoff"]
 
 # --- cross-source dedupe, per version
 groups = collections.defaultdict(list)
@@ -166,7 +173,7 @@ for g in groups.values():
     if len({r["source"] for r in g}) < 2:
         continue  # only dedupe across sources (same-title posts within LW are kept)
     g.sort(key=lambda r: (PRIORITY[r["source"]], r["date"] or "9999"))
-    for flag in ("in_jev", "in_kirchner"):
+    for flag in ("in_main", "in_replication"):
         kept = [r for r in g if r[flag]]
         for r in kept[1:]:
             if r["source"] == kept[0]["source"]:
@@ -184,9 +191,9 @@ def tab(flag):
     return dict(c), sum(c.values())
 
 meta = {"built": dt.datetime.now().isoformat(timespec="seconds"), "n_rows": len(rows),
-        "cutoffs": {"arxiv": 0.8, "other": DEFAULT_CUT}, "unscored": sum(r["jev_p"] is None for r in rows),
-        "in_jev": tab("in_jev"), "in_kirchner": tab("in_kirchner"), "dedup_removed": dict(n_dup),
-        "in_jev_runA_drops_jev_added": sum(r["in_jev"] and r["jev_added"] for r in rows),
-        "in_jev_short": sum(r["in_jev"] and r["short"] for r in rows)}
+        "cutoffs": {"arxiv": 0.8, "other": DEFAULT_CUT}, "unscored": sum(r["classifier_score"] is None for r in rows),
+        "in_main": tab("in_main"), "in_replication": tab("in_replication"), "dedup_removed": dict(n_dup),
+        "in_main_added_by_classifier": sum(r["in_main"] and r["added_by_classifier"] for r in rows),
+        "in_main_short": sum(r["in_main"] and r["short"] for r in rows)}
 (OUT / "meta.json").write_text(json.dumps(meta, indent=2))
 print(json.dumps(meta, indent=2))

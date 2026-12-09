@@ -2,14 +2,22 @@
 """Then vs now: Kirchner's 2022 clusters (our replication, SPECTER, k = 5, items to 2022-03-21) against the 2026
 headline areas (Jasper, k = 9).
 Each 2022 item gets a 2026 area by nearest headline k = 9 centroid in Jasper space (so every 2022 item is placed,
-including ones the 2026 classifier drops). Usage: uv run --with matplotlib --with numpy python scripts/analysis/then_now.py
-Outputs: data/stats/then_now.json, figures/then_now/*.png, figures/then_now_gallery.html."""
+including ones the 2026 classifier drops). Usage: uv run python scripts/analysis/then_now.py
+Outputs: data/output/stats/then_now.json, figures/then_now/*.png, figures/then_now_gallery.html."""
 import collections
 import json
 import pathlib
 
 import matplotlib
 import numpy as np
+
+from field_overview.data import need
+
+need("data/intermediate/corpus/embedded_items.jsonl", "data/intermediate/embeddings/emb_jasper.npy",
+     "data/annotations/area_names.json", "data/intermediate/embeddings/kmeans_labels_jasper.json",
+     "data/intermediate/corpus/replication_mask.json",
+     "data/intermediate/embeddings/maps_replication2022_specter.json",
+     "data/intermediate/corpus/excluded_from_counts.json", "data/intermediate/embeddings/maps_main_jasper.json")
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
@@ -18,8 +26,8 @@ from matplotlib.patches import PathPatch  # noqa: E402
 
 OUT = pathlib.Path("figures/then_now")
 OUT.mkdir(parents=True, exist_ok=True)
-import figstyle  # noqa: E402
-from figstyle import INK, INK2, GRID, HAIR as AXIS  # noqa: E402
+from field_overview import figstyle  # noqa: E402
+from field_overview.figstyle import INK, INK2, GRID, HAIR as AXIS  # noqa: E402
 BGPT = figstyle.HAIR
 figstyle.apply()
 PAL = figstyle.PAL  # soft palette (no orange); Figs 1-2 keep the originals
@@ -41,15 +49,15 @@ def shade(hexcol, f):
     return matplotlib.colors.to_hex(rgb)
 
 
-S = [json.loads(l) for l in open("data/corpus/union_slim.jsonl")]
-E = np.load("data/embeddings/emb_jasper.npy").astype(np.float32)
+S = [json.loads(l) for l in open("data/intermediate/corpus/embedded_items.jsonl")]
+E = np.load("data/intermediate/embeddings/emb_jasper.npy").astype(np.float32)
 E /= np.linalg.norm(E, axis=1, keepdims=True)
-LAB = json.load(open("data/clusters/labels_jev.json"))
+LAB = json.load(open("data/annotations/area_names.json"))
 L9 = {int(k): v["label"] for k, v in LAB["9"].items()}
 RK = {int(k): v for k, v in LAB["replication2022"].items()}
-KM = json.load(open("data/embeddings/kmeans_labels_jasper.json"))["in_jev"]
+KM = json.load(open("data/intermediate/embeddings/kmeans_labels_jasper.json"))["in_main"]
 k5, k9 = np.array(KM["5"]), np.array(KM["9"])
-JR = np.where([bool(r.get("in_jev")) for r in S])[0]
+JR = np.where([bool(r.get("in_main")) for r in S])[0]
 ORD5 = sorted(range(5), key=lambda c: -(k5 == c).sum())
 FAM = {c: PAL[i] for i, c in enumerate(ORD5)}
 parent = {c: collections.Counter(k5[k9 == c]).most_common(1)[0][0] for c in range(9)}
@@ -61,13 +69,13 @@ for p in ORD5:
     kids = [c for c in ORD9 if parent[c] == p]
     for c, f in zip(kids, SH[len(kids)]):
         COL[c] = shade(FAM[p], f)
-from areas import COL  # noqa: E402  one distinct hue per area, shared by every figure and the video
+from field_overview.areas import COL  # noqa: E402  one distinct hue per area, shared by every figure and the video
 COL = figstyle.pastel_areas(COL)
 
-mask = np.array(json.load(open("data/corpus/replication_mask.json"))["mask"], bool)
+mask = np.array(json.load(open("data/intermediate/corpus/replication_mask.json"))["mask"], bool)
 RR = np.where(mask)[0]
-R22 = np.array(json.load(open("data/embeddings/maps_replication2022_specter.json"))["k5"])
-XY22 = np.array(json.load(open("data/embeddings/maps_replication2022_specter.json"))["umap2d"])
+R22 = np.array(json.load(open("data/intermediate/embeddings/maps_replication2022_specter.json"))["k5"])
+XY22 = np.array(json.load(open("data/intermediate/embeddings/maps_replication2022_specter.json"))["umap2d"])
 assert len(RR) == len(R22)
 cent = np.stack([E[JR[k9 == c]].mean(0) for c in range(9)])
 cent /= np.linalg.norm(cent, axis=1, keepdims=True)
@@ -87,7 +95,7 @@ ST["flow"] = {KNAME[k]: {f"{NUM[c]}. {L9[c]}": int(flow[i, j]) for j, c in enume
 
 # ---------------------------------------------------------------- alluvial: 2022 clusters -> 2026 areas, + growth
 year = np.array([int(S[i].get("year") or 0) for i in JR])
-FD = json.load(open("data/corpus/count_exclude.json"))["in_jev"]
+FD = json.load(open("data/intermediate/corpus/excluded_from_counts.json"))["in_main"]
 CNT = np.array([S[i]["uid"] not in FD for i in JR])
 now = np.array([((k9 == c) & CNT).sum() for c in ORD9])
 then = flow.sum(0)
@@ -171,7 +179,7 @@ save(fig, "tn1_flow", "Then vs now: where Kirchner's 2022 clusters went",
      f"multiples are larger, see then_now.json growth_multiple_headline_base).")
 
 # ---------------------------------------------------------------- maps: 2022 map, and the 2022 field inside the 2026 map
-XY = np.array(json.load(open("data/embeddings/maps_in_jev_jasper.json"))["umap2d"])
+XY = np.array(json.load(open("data/intermediate/embeddings/maps_main_jasper.json"))["umap2d"])
 assert len(XY) == len(CNT)
 XY[~CNT] = np.nan  # excluded items (duplicates, post-cutoff) are not drawn on the map either
 fig, axs = plt.subplots(1, 2, figsize=(11, 5.2))
@@ -208,7 +216,7 @@ save(fig, "tn2_maps", "2022 map and 2026 map",
      "occupies the right-hand (forum/theory) side; the whole left half — jailbreaks, RLHF, LLM evals, agent safety — "
      "is new. Grey numbers mark the 2026 areas: " + "; ".join(f"{NUM[c]} {L9[c]}" for c in ORD9) + ".")
 
-json.dump(ST, open("data/stats/then_now.json", "w"), indent=1, ensure_ascii=False)
+json.dump(ST, open("data/output/stats/then_now.json", "w"), indent=1, ensure_ascii=False)
 cards = "".join(f'<figure><h2>{t}</h2><img src="{f}" loading="lazy"><figcaption>{c}</figcaption></figure>'
                 for f, t, c in FIGS)
 pathlib.Path("figures/then_now_gallery.html").write_text(f"""<!doctype html><html><head><meta charset="utf-8">

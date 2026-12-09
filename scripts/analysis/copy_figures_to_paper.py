@@ -13,6 +13,10 @@ import shutil
 import sys
 
 
+from field_overview.data import need
+
+need()
+
 def same(a, b):  # equal apart from the creation date matplotlib stamps into each PDF
     strip = lambda p: re.sub(rb"/CreationDate \([^)]*\)", b"", p.read_bytes())
     return strip(a) == strip(b)

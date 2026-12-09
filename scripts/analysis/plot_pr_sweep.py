@@ -1,14 +1,19 @@
 #!/usr/bin/env python3
 """Plot Jev precision/recall vs cutoff (Opus labels) -> figures/validation/pr_sweep.png
-Usage: uv run --with matplotlib python scripts/analysis/plot_pr_sweep.py"""
+Usage: uv run python scripts/analysis/plot_pr_sweep.py"""
 import json
 import matplotlib
+
+from field_overview.data import need
+
+need("data/annotations/classifier_check/pr_sweep_v1_opus.json")
+
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-import figstyle
+from field_overview import figstyle
 
 figstyle.apply(8)
-d = json.load(open("data/validation/pr_sweep_v1_opus.json"))
+d = json.load(open("data/annotations/classifier_check/pr_sweep_v1_opus.json"))
 fig, axes = plt.subplots(2, 1, figsize=(3.3, 3.7), sharex=True)
 for ax, (src, title, cut) in zip(axes, [("arxiv", "arXiv (501k papers)", 0.8), ("lesswrong", "LessWrong (53k posts)", 0.65)]):
     c = [r[0] for r in d[src]]

@@ -8,7 +8,7 @@
 - Time is uneven: up to 2021 in ~3.5 s, 2021 to the cutoff in ~9.5 s, then one full 360-degree orbit (12 s). Night look: glowing points on a deep-blue sky.
 - Camera: perspective, slow orbit (~110 degrees) with rising elevation; it pulls back as the field grows, framing the
   smoothed spread of the visible points.
-Usage: uv run --with matplotlib --with numpy --with scipy python scripts/video/render_video.py data/video/aligned_f10.npz
+Usage: uv run python scripts/video/render_video.py data/intermediate/video/aligned_f10.npz
 Output: figures/video/growth_{tag}.mp4 (1920x1080, 30 fps)."""
 import collections
 import json
@@ -26,7 +26,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 from matplotlib.font_manager import FontProperties as FP  # noqa: E402
 
-SRC = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else "data/video/aligned_f10.npz")
+SRC = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else "data/intermediate/video/aligned_f10.npz")
 THEME = sys.argv[2] if len(sys.argv) > 2 else "dark"  # "light" (white, like the HTML pages) or "dark"
 TAG = SRC.stem.replace("aligned_", "") + "_" + THEME
 FPS, W, H = 30, 1920, 1080
@@ -36,7 +36,7 @@ if THEME == "light":
 else:
     BG, INK, INK2, FLASH, NUMC = "#0f1013", "#f2f2f2", "#9a9aa2", (1.0, 1.0, 1.0), "#f2f2f2"
 PAL = ["#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac", "#008a17", "#6a4ce2", "#ec4647"]
-AREA_COL = {1: "#257de0", 2: "#c2369b", 3: "#b8a4f7", 4: "#9bd14b", 5: "#ec4647", 6: "#38c6f4", 7: "#2fa84f", 8: "#f2a600", 9: "#ee7fac"}  # by area number; same as scripts/analysis/areas.py. Shades of one hue were too close (user, 2026-12-03)
+AREA_COL = {1: "#257de0", 2: "#c2369b", 3: "#b8a4f7", 4: "#9bd14b", 5: "#ec4647", 6: "#38c6f4", 7: "#2fa84f", 8: "#f2a600", 9: "#ee7fac"}  # by area number; same as src/field_overview/areas.py. Shades of one hue were too close (user, 2026-12-03)
 
 Z = np.load(SRC)
 ends, labels, uids, dates = Z["ends"], Z["labels"], Z["uids"], Z["dates"]
@@ -71,11 +71,11 @@ Rot = np.stack([Vt[0], Vt[2], Vt[1]], 1)
 P = [(p_ - cF) @ Rot for p_ in P]
 
 # colours: headline k = 9 areas, numbered as in the explorer
-S = [json.loads(l) for l in open("data/corpus/union_slim.jsonl")]
-J = [r["uid"] for r in S if r.get("in_jev")]
-KM = json.load(open("data/embeddings/kmeans_labels_jasper.json"))["in_jev"]
+S = [json.loads(l) for l in open("data/intermediate/corpus/embedded_items.jsonl")]
+J = [r["uid"] for r in S if r.get("in_main")]
+KM = json.load(open("data/intermediate/embeddings/kmeans_labels_jasper.json"))["in_main"]
 k5, k9 = np.array(KM["5"]), np.array(KM["9"])
-LAB = json.load(open("data/clusters/labels_jev.json"))
+LAB = json.load(open("data/annotations/area_names.json"))
 L9 = {int(k): v["label"] for k, v in LAB["9"].items()}
 ORD5 = sorted(range(5), key=lambda c: -(k5 == c).sum())
 FAM = {c: PAL[i] for i, c in enumerate(ORD5)}
@@ -94,7 +94,7 @@ COL = {}
 for p in ORD5:
     for c, f in zip([c for c in ORD9 if parent[c] == p], SH[len([c for c in ORD9 if parent[c] == p])]):
         COL[c] = shade(FAM[p], f)
-COL = {c: np.array(matplotlib.colors.to_rgb(AREA_COL[NUM[c]])) for c in ORD9}  # one distinct hue per area (scripts/analysis/areas.py)
+COL = {c: np.array(matplotlib.colors.to_rgb(AREA_COL[NUM[c]])) for c in ORD9}  # one distinct hue per area (src/field_overview/areas.py)
 area = dict(zip(J, k9.tolist()))
 lab = np.array([area[u] for u in uids])
 base = np.array([COL[c] for c in lab])
@@ -184,8 +184,8 @@ def project(X, k):
 # ---------------------------------------------------------------- look: a night palette (Whistler's nocturnes, Pandora's spirit seeds)
 # Points are light: drawn on black, then bloomed (soft glow at two radii) and added onto a deep-blue gradient sky.
 # Type: Didot for the year and numerals, Bodoni 72 Oldstyle italic for the legend, Baskerville for numerals, Gill Sans Light in tracked capitals for small print
-# (faces extracted from the macOS system collections into data/video/fonts/).
-FD = pathlib.Path("data/video/fonts")
+# (faces extracted from the macOS system collections into local/fonts/).
+FD = pathlib.Path("local/fonts")
 FONT = {k: FP(fname=str(FD / f"{v}.ttf")) for k, v in {"year": "Didot", "num": "Baskerville", "name": "Bodoni_72_Oldstyle_Book_Italic",
                                                      "caps": "Gill_Sans_Light", "numb": "Baskerville_SemiBold"}.items()}
 IVORY, SLATE, MIST, NIGHT = "#f4ecdc", "#a9bccf", "#7e90a4", "#081120"

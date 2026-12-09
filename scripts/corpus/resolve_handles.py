@@ -3,18 +3,23 @@
 
 Step 1 (this script): for every LessWrong / Alignment Forum author in the headline corpus, fetch the public
 LessWrong profile (username, display name, the "full name" field, bio, job title, organisation, links).
-Output: data/corpus/author_handles_profiles.jsonl, one line per forum user id. Reruns skip users already fetched.
-Usage (from field-overview-2026/): python3 scripts/corpus/resolve_handles.py
+Output: local/author_handles/profiles.jsonl, one line per forum user id. Reruns skip users already fetched.
+Usage: python3 scripts/corpus/resolve_handles.py
 """
 import json
 import pathlib
 import subprocess
 import time
 
-OUT = pathlib.Path("data/corpus/author_handles_profiles.jsonl")
-EXC = set(json.load(open("data/corpus/count_exclude.json"))["in_jev"])
-keep = {r["uid"] for r in map(json.loads, open("data/corpus/union_slim.jsonl"))
-        if r.get("in_jev") and r["uid"] not in EXC and r["source"] in ("lw", "af")}
+from field_overview.data import need
+
+need("data/intermediate/corpus/excluded_from_counts.json", "data/intermediate/corpus/embedded_items.jsonl",
+     "data/raw/lesswrong/posts.jsonl", "data/raw/alignmentforum/posts.jsonl")
+
+OUT = pathlib.Path("local/author_handles/profiles.jsonl")
+EXC = set(json.load(open("data/intermediate/corpus/excluded_from_counts.json"))["in_main"])
+keep = {r["uid"] for r in map(json.loads, open("data/intermediate/corpus/embedded_items.jsonl"))
+        if r.get("in_main") and r["uid"] not in EXC and r["source"] in ("lw", "af")}
 ids = {}  # LessWrong user id -> author string as it appears in the corpus
 for f in ("data/raw/lesswrong/posts.jsonl", "data/raw/alignmentforum/posts.jsonl"):
     for l in open(f):

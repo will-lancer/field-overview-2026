@@ -8,17 +8,23 @@ Strata (per source arXiv and LW):
 Plus blogs and 80k: 30 each (15 >= 0.65, 15 < 0.65), and 60 papers from Kirchner's 2022 level-0 list
 that Jev scored < 0.65 (to tell rubric disagreement apart from Jev errors).
 
-Outputs (data/validation/):
+Outputs (data/annotations/classifier_check/):
   batches/batch_XX.jsonl  blind items {item, title, text} in shuffled order, 30 per batch (no source, no score)
-  key.jsonl               {item, source, id, jev_p, stratum, weight_pop, year}
+  key.jsonl               {item, source, id, classifier_score, stratum, weight_pop, year}
 """
 import collections
 import json
 import pathlib
 import random
 
+from field_overview.data import need
+
+need("data/intermediate/scores/", "data/raw/arxiv_sweep/records.jsonl", "data/raw/lesswrong/posts.jsonl",
+     "data/raw/arxiv_curated/", "data/raw/blogs/", "data/raw/80000hours/podcast.jsonl",
+     "data/raw/80000hours/articles.jsonl")
+
 random.seed(2026)
-OUT = pathlib.Path("data/validation")
+OUT = pathlib.Path("data/annotations/classifier_check")
 (OUT / "batches").mkdir(parents=True, exist_ok=True)
 CUT = 0.65
 BANDS = [(0.9, 1.01, 60, True), (0.8, 0.9, 60, True), (0.65, 0.8, 60, True), (0.5, 0.65, 40, False),
@@ -27,7 +33,7 @@ BANDS = [(0.9, 1.01, 60, True), (0.8, 0.9, 60, True), (0.65, 0.8, 60, True), (0.
 
 
 def scores(src):
-    return {json.loads(l)["id"]: json.loads(l)["jev_p"] for l in open(f"data/jev/{src}_scores.jsonl")}
+    return {json.loads(l)["id"]: json.loads(l)["classifier_score"] for l in open(f"data/intermediate/scores/{src}_scores.jsonl")}
 
 
 def load_texts(path, idkey, fn, wanted=None):
@@ -43,7 +49,7 @@ ax_s, lw_s = scores("arxiv"), scores("lesswrong")
 ax_year = load_texts("data/raw/arxiv_sweep/records.jsonl", "arxiv_id", lambda r: int(r["created"][:4]))
 lw_year = load_texts("data/raw/lesswrong/posts.jsonl", "id", lambda r: int(r["date"][:4]))
 
-picked = []  # (source, id, jev_p, stratum, pop_size)
+picked = []  # (source, id, classifier_score, stratum, pop_size)
 for src, sc, yr in (("arxiv", ax_s, ax_year), ("lesswrong", lw_s, lw_year)):
     for lo, hi, n, split in BANDS:
         pool = [i for i, p in sc.items() if lo <= p < hi]
@@ -67,11 +73,11 @@ for src in ("blogs", "80000hours"):
             picked.append((src, i, sc[i], f"{src}:{tag}", len(pool)))
 
 # Kirchner 2022 level-0 arXiv papers that Jev rejects
-kir = set(json.load(open("data/raw/arxiv_level0/dl/s1_s4_ids.json"))["s1"])
+kir = set(json.load(open("data/raw/arxiv_curated/dl/s1_s4_ids.json"))["s1"])
 kjs = {}
-for l in open("data/raw/arxiv_level0/dl/jev_scores.jsonl"):
+for l in open("data/raw/arxiv_curated/dl/classifier_scores.jsonl"):
     r = json.loads(l)
-    kjs[r["arxiv_id"]] = r["jev_p"]
+    kjs[r["arxiv_id"]] = r["classifier_score"]
 for i, p in ax_s.items():
     kjs.setdefault(i, p)
 already = {(s, i) for s, i, *_ in picked}
@@ -86,7 +92,7 @@ for s, i, *_ in picked:
 texts = {}
 ax_ids = need["arxiv"] | need["kirchner_l0"]
 ax_t = load_texts("data/raw/arxiv_sweep/records.jsonl", "arxiv_id", lambda r: (r["title"], r["abstract"]), ax_ids)
-for f in ("data/raw/arxiv_level0/level0.jsonl", "data/raw/arxiv_level0/candidates_rejected.jsonl"):
+for f in ("data/raw/arxiv_curated/curated.jsonl", "data/raw/arxiv_curated/candidates_rejected.jsonl"):
     for k, v in load_texts(f, "arxiv_id", lambda r: (r["title"], r.get("abstract") or ""), ax_ids).items():
         ax_t.setdefault(k, v)
 for i in ax_ids:
@@ -107,7 +113,7 @@ with open(OUT / "key.jsonl", "w") as kf:
     for n, (s, i, p, stratum, pop) in enumerate(picked):
         item = f"v{n:04d}"
         title, text = texts[(s, i)]
-        kf.write(json.dumps({"item": item, "source": s, "id": i, "jev_p": p, "stratum": stratum,
+        kf.write(json.dumps({"item": item, "source": s, "id": i, "classifier_score": p, "stratum": stratum,
                              "stratum_pop": pop}) + "\n")
         batch.append({"item": item, "title": title, "text": text})
         if len(batch) == 30 or n == len(picked) - 1:

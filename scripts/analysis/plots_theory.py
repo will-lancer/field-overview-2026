@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Theoretical alignment beyond agent foundations: where SLT, computational mechanics, natural abstractions, etc. sit.
-Usage (from field-overview-2026/): uv run --with matplotlib --with numpy python scripts/analysis/plots_theory.py
-Inputs: data/theory/theory_hits.jsonl (scripts/corpus/theory_extract.py), data/corpus/jev_slim.jsonl (plots_venues.py),
+Usage: uv run python scripts/analysis/plots_theory.py
+Inputs: data/intermediate/corpus/theory_hits.jsonl (scripts/corpus/theory_extract.py), data/intermediate/corpus/main_items.jsonl (plots_venues.py),
 maps/k-means/labels as in scripts/analysis/plots.py. Output: figures/theory/*.png, figures/theory_gallery.html."""
 import collections
 import gzip
@@ -12,14 +12,21 @@ import random
 import matplotlib
 import numpy as np
 
+from field_overview.data import need
+
+need("data/intermediate/corpus/theory_hits.jsonl", "data/intermediate/embeddings/embed_input.jsonl.gz",
+     "data/intermediate/corpus/main_items.jsonl", "data/intermediate/corpus/excluded_from_counts.json",
+     "data/intermediate/embeddings/maps_main_jasper.json",
+     "data/intermediate/embeddings/kmeans_labels_jasper.json", "data/annotations/area_names.json")
+
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 from matplotlib.colors import LinearSegmentedColormap  # noqa: E402
 
 OUT = pathlib.Path("figures/theory")
 OUT.mkdir(parents=True, exist_ok=True)
-import figstyle  # noqa: E402
-from figstyle import INK, INK2, GRID, HAIR as AXIS  # noqa: E402
+from field_overview import figstyle  # noqa: E402
+from field_overview.figstyle import INK, INK2, GRID, HAIR as AXIS  # noqa: E402
 PAL = ["#1d4f7a", "#4f8cc0", "#a9cbea", "#8aa89b", "#c9b88f", "#b08fa8", "#d9a08c", "#7d8fa3"]  # calm categorical (subfields)
 BGPT = figstyle.HAIR
 SEQ = figstyle.SEQ
@@ -37,18 +44,18 @@ def save(fig, name, title, caption):
 
 
 # ---------------------------------------------------------------- data
-hits = [json.loads(l) for l in open("data/theory/theory_hits.jsonl")]
-order = [json.loads(l)["uid"] for l in gzip.open("data/embeddings/embed_input.jsonl.gz", "rt")]
-jev = {json.loads(l)["uid"] for l in open("data/corpus/jev_slim.jsonl")}
+hits = [json.loads(l) for l in open("data/intermediate/corpus/theory_hits.jsonl")]
+order = [json.loads(l)["uid"] for l in gzip.open("data/intermediate/embeddings/embed_input.jsonl.gz", "rt")]
+jev = {json.loads(l)["uid"] for l in open("data/intermediate/corpus/main_items.jsonl")}
 J = [u for u in order if u in jev]
-EXC = set(json.load(open("data/corpus/count_exclude.json"))["in_jev"])  # duplicates, post-cutoff: not counted
+EXC = set(json.load(open("data/intermediate/corpus/excluded_from_counts.json"))["in_main"])  # duplicates, post-cutoff: not counted
 idx = {u: i for i, u in enumerate(J) if u not in EXC}
-M = json.load(open("data/embeddings/maps_in_jev_jasper.json"))
+M = json.load(open("data/intermediate/embeddings/maps_main_jasper.json"))
 XY = np.array(M["umap2d"])
 XY[[i for i, u in enumerate(J) if u in EXC]] = np.nan  # excluded items (duplicates, post-cutoff) are not drawn on the map either
-KM = json.load(open("data/embeddings/kmeans_labels_jasper.json"))["in_jev"]
+KM = json.load(open("data/intermediate/embeddings/kmeans_labels_jasper.json"))["in_main"]
 k5, k9 = np.array(KM["5"]), np.array(KM["9"])
-LAB = json.load(open("data/clusters/labels_jev.json"))
+LAB = json.load(open("data/annotations/area_names.json"))
 L9 = {int(k): v["label"] for k, v in LAB["9"].items()}
 ORD5 = sorted(range(5), key=lambda c: -(k5 == c).sum())
 parent = {c: collections.Counter(k5[k9 == c]).most_common(1)[0][0] for c in range(9)}
@@ -167,8 +174,8 @@ ax.set_ylabel("publications per year")
 ax.legend(loc="upper left")
 ST4["n_publications"] = len(T4)
 ST4["n_arxiv"] = sum(h["source"] == "arxiv" for h in T4)
-ST4["n_pass_classifier"] = sum(bool(h["in_jev"]) for h in T4)
-json.dump(ST4, open("data/stats/theory_subfields.json", "w"), indent=1)
+ST4["n_pass_classifier"] = sum(bool(h["in_main"]) for h in T4)
+json.dump(ST4, open("data/output/stats/theory_subfields.json", "w"), indent=1)
 save(fig, "t4_growth", "Theory subfields over time",
      "The arXiv, LessWrong, the Alignment Forum, blogs and podcasts; all non-short items that mention each subfield, "
      "whether or not the classifier kept them. Each item is counted once: an item mentioning several subfields is counted "

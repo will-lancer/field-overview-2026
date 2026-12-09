@@ -1,5 +1,10 @@
 """Write data/raw/80000hours/meta.json from podcast.jsonl and articles.jsonl."""
 import json, collections, datetime, os
+
+from field_overview.data import need
+
+need("data/raw/80000hours/podcast.jsonl", "data/raw/80000hours/articles.jsonl")
+
 D = 'data/raw/80000hours/'
 def load(n): return [json.loads(l) for l in open(D + n)]
 p, a = load('podcast.jsonl'), load('articles.jsonl')

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Score Jev against the blind Sonnet labels (data/validation/labels/*.csv + key.jsonl).
+"""Score Jev against the blind Sonnet labels (data/annotations/classifier_check/labels_sonnet/*.csv + key.jsonl).
 
 For arXiv and LW, the sample is stratified by Jev score band. Each stratum's share labelled "in" is
 weighted by its population size, which gives the estimated number of true positives in every band.
@@ -14,9 +14,13 @@ import json
 import random
 import sys
 
+from field_overview.data import need
+
+need("data/annotations/classifier_check/labels_sonnet/", "data/annotations/classifier_check/key.jsonl")
+
 random.seed(0)
-LABELS = sys.argv[1] if len(sys.argv) > 1 else "data/validation/labels"
-key = {json.loads(l)["item"]: json.loads(l) for l in open("data/validation/key.jsonl")}
+LABELS = sys.argv[1] if len(sys.argv) > 1 else "data/annotations/classifier_check/labels_sonnet"
+key = {json.loads(l)["item"]: json.loads(l) for l in open("data/annotations/classifier_check/key.jsonl")}
 lab = {}
 for f in sorted(glob.glob(f"{LABELS}/batch_*.csv")):
     for r in csv.DictReader(open(f)):

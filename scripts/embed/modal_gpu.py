@@ -1,6 +1,6 @@
 """GPU jobs on Modal: embeddings (Jasper-600M, SPECTER, SPECTER2), bake-off, UMAP sweep, k-means stability sweep.
 
-Usage (from field-overview-2026/):
+Usage:
   modal run scripts/embed/modal_gpu.py --stage embed     # 3 embeddings in parallel (H100)
   modal run scripts/embed/modal_gpu.py --stage sweep     # bake-off, then UMAP and k-means sweeps fanned out (L4)
   modal run scripts/embed/modal_gpu.py --stage all
@@ -9,8 +9,8 @@ Usage (from field-overview-2026/):
   modal run scripts/embed/modal_gpu.py --stage final     # final k-means (k = 5, 9), both corpus versions
   modal run scripts/embed/modal_gpu.py --stage maps      # UMAP 2D/3D (nn 250), HDBSCAN check, 2022 SPECTER replication
   modal run scripts/embed/modal_gpu.py --stage replication   # only the 2022 SPECTER replication
-Input:  data/embeddings/embed_input.jsonl.gz (28,948 union items), uploaded to the Modal volume "field-overview-2026".
-Output: data/embeddings/ (emb_*.npy fp16, L2-normalized; uids.json; bakeoff.json; umap_sweep.csv;
+Input:  data/intermediate/embeddings/embed_input.jsonl.gz (28,948 union items), uploaded to the Modal volume "field-overview-2026".
+Output: data/intermediate/embeddings/ (emb_*.npy fp16, L2-normalized; uids.json; bakeoff.json; umap_sweep.csv;
         kmeans_sweep.csv; kmeans_stability.csv; k_tests.csv; ktests/*.npz; umap2d_*.npy for seed 0).
 """
 import json
@@ -22,8 +22,8 @@ app = modal.App("field-overview-2026")
 vol = modal.Volume.from_name("field-overview-2026", create_if_missing=True)
 hf = modal.Volume.from_name("hf-cache", create_if_missing=True)
 VOLS = {"/vol": vol, "/root/.cache/huggingface": hf}
-LOCAL_IN = pathlib.Path("data/embeddings/embed_input.jsonl.gz")
-LOCAL_OUT = pathlib.Path("data/embeddings")
+LOCAL_IN = pathlib.Path("data/intermediate/embeddings/embed_input.jsonl.gz")
+LOCAL_OUT = pathlib.Path("data/intermediate/embeddings")
 
 st_image = modal.Image.debian_slim(python_version="3.12").pip_install(
     "torch==2.6.0", "transformers>=4.51,<5", "sentence-transformers>=4.1", "accelerate", "numpy")
@@ -138,7 +138,7 @@ def _X(win):
     vol.reload()
     rows = _rows()
     E = np.load(f"/vol/out/emb_{win}.npy").astype(np.float32)
-    return E[np.array([r["in_jev"] for r in rows])]
+    return E[np.array([r["in_main"] for r in rows])]
 
 
 @app.function(image=cu_image, gpu="L4", volumes=VOLS, timeout=3600)
@@ -251,7 +251,7 @@ def k_tests(emb, k, runs=100):
     rows = _rows()
     E = np.load(f"/vol/out/emb_{emb}.npy").astype(np.float32)
     assert len(E) == len(rows), (len(E), len(rows))
-    X = np.ascontiguousarray(E[np.array([r["in_jev"] for r in rows])])
+    X = np.ascontiguousarray(E[np.array([r["in_main"] for r in rows])])
     n = len(X)
     get = lambda a: np.asarray(a.get() if hasattr(a, "get") else a)
     fit = lambda D, seed, ni: cuml.KMeans(n_clusters=k, random_state=seed, n_init=ni).fit(D)
@@ -345,7 +345,7 @@ def k_tests(emb, k, runs=100):
 
 @app.function(image=cu_image, gpu="L4", volumes=VOLS, timeout=3600)
 def final_kmeans(win, version, ks):
-    """Final k-means fits (n_init=10, seed 0) on one corpus version ('in_jev' or 'in_kirchner'). Returns labels per k
+    """Final k-means fits (n_init=10, seed 0) on one corpus version ('in_main' or 'in_replication'). Returns labels per k
     aligned to that version's rows (in uids.json order)."""
     import cuml
     import numpy as np
@@ -396,6 +396,9 @@ def _download(prefix=""):
 def main(stage: str = "all"):
     import csv
     import gzip
+
+    from field_overview.data import need
+    need(str(LOCAL_IN), "data/intermediate/corpus/replication_mask.json")
     if stage in ("embed", "all"):
         with vol.batch_upload(force=True) as b:
             b.put_file(str(LOCAL_IN), "/embed_input.jsonl.gz")
@@ -463,14 +466,14 @@ def main(stage: str = "all"):
         stage = "final+maps"
     if stage in ("final", "final+maps"):
         win = json.loads((LOCAL_OUT / "bakeoff.json").read_text())["winner"]
-        res = dict(zip(("in_jev", "in_kirchner"), final_kmeans.map([win] * 2, ["in_jev", "in_kirchner"], [[5, 9]] * 2)))
+        res = dict(zip(("in_main", "in_replication"), final_kmeans.map([win] * 2, ["in_main", "in_replication"], [[5, 9]] * 2)))
         (LOCAL_OUT / f"kmeans_labels_{win}.json").write_text(json.dumps(res))
         print("final k-means done", flush=True)
     if stage in ("maps", "final+maps", "replication"):
         rows = [json.loads(l) for l in gzip.open(LOCAL_IN, "rt")]
-        meta = json.loads(pathlib.Path("data/corpus/replication_mask.json").read_text())
-        jobs = [("jasper", "in_jev", [r["in_jev"] for r in rows], (), True),
-                ("jasper", "in_kirchner", [r["in_kirchner"] for r in rows], (), True),
+        meta = json.loads(pathlib.Path("data/intermediate/corpus/replication_mask.json").read_text())
+        jobs = [("jasper", "main", [r["in_main"] for r in rows], (), True),
+                ("jasper", "replication", [r["in_replication"] for r in rows], (), True),
                 ("specter", "replication2022", meta["mask"], (5,), False)]
         if stage == "replication":
             jobs = jobs[2:]

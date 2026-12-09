@@ -1,11 +1,12 @@
 #!/usr/bin/env bash
 # Regenerate every statistics file and figure from the corpus and the embeddings (no GPU work).
-# Run from the repository root: bash scripts/analysis/run_all_figures.sh
+# Usage: bash scripts/analysis/run_all_figures.sh
 set -euo pipefail
+cd "$(dirname "$0")/../.."
 export OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2
 A=scripts/analysis
-U=(uv run -q --with-requirements requirements.txt python)
-"${U[@]}" scripts/corpus/fuzzy_apply.py
+U=(uv run -q python)
+"${U[@]}" scripts/corpus/exclude_from_counts.py
 "${U[@]}" $A/plots.py | tail -1
 "${U[@]}" $A/plots_kirchner.py | tail -1
 "${U[@]}" $A/plot_fig1_kirchner_style.py | tail -1

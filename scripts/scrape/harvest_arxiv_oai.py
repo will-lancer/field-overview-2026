@@ -18,6 +18,10 @@ import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 
+from field_overview.data import need
+
+need()
+
 BASE = "https://oaipmh.arxiv.org/oai"
 SETS = ["cs", "stat"]
 KEEP_CATS = {"cs.AI", "cs.LG", "cs.CL", "cs.CY"}

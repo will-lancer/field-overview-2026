@@ -1,29 +1,35 @@
 #!/usr/bin/env python3
 """Per-cluster digest for labelling (headline Jev-only corpus, Jasper embeddings).
-Usage: cluster_digest.py            -> k-means k = 5 and 9 (data/embeddings/kmeans_labels_jasper.json)
-       cluster_digest.py hdbscan_mcs150 -> that HDBSCAN run (data/embeddings/maps_in_jev_jasper.json); noise (-1) skipped
+Usage: cluster_digest.py            -> k-means k = 5 and 9 (data/intermediate/embeddings/kmeans_labels_jasper.json)
+       cluster_digest.py hdbscan_mcs150 -> that HDBSCAN run (data/intermediate/embeddings/maps_main_jasper.json); noise (-1) skipped
 For each cluster: size, source mix, median year, c-TF-IDF keywords (title + text), the 15 titles closest to the
 centroid, 8 random titles from the outer half, and top authors (aliases merged).
-Output: data/clusters/digest_k{k}.md"""
+Output: data/intermediate/clusters/digest_k{k}.md"""
 import collections, json, random, re
 import numpy as np
 from sklearn.feature_extraction.text import CountVectorizer
 
-uids = json.load(open("data/embeddings/uids.json"))
+from field_overview.data import need
+
+need("data/intermediate/embeddings/uids.json", "data/intermediate/embeddings/maps_main_jasper.json",
+     "data/intermediate/embeddings/kmeans_labels_jasper.json", "data/intermediate/corpus/corpus.jsonl",
+     "data/intermediate/embeddings/emb_jasper.npy")
+
+uids = json.load(open("data/intermediate/embeddings/uids.json"))
 import sys
 if len(sys.argv) > 1:
-    labs = {sys.argv[1]: json.load(open("data/embeddings/maps_in_jev_jasper.json"))[sys.argv[1]]}
+    labs = {sys.argv[1]: json.load(open("data/intermediate/embeddings/maps_main_jasper.json"))[sys.argv[1]]}
 else:
-    labs = {f"k{k}": v for k, v in json.load(open("data/embeddings/kmeans_labels_jasper.json"))["in_jev"].items()}
-from authors_common import names  # shared cleaner: aliases, handles, org bylines and scrape junk
+    labs = {f"k{k}": v for k, v in json.load(open("data/intermediate/embeddings/kmeans_labels_jasper.json"))["in_main"].items()}
+from field_overview.authors import names  # shared cleaner: aliases, handles, org bylines and scrape junk
 rows = {}
-for l in open("data/corpus/corpus.jsonl"):
+for l in open("data/intermediate/corpus/corpus.jsonl"):
     r = json.loads(l)
-    if r["in_jev"]:
+    if r["in_main"]:
         rows[r["uid"]] = r
 idx = [i for i, u in enumerate(uids) if u in rows]
 sel = [uids[i] for i in idx]
-E = np.load("data/embeddings/emb_jasper.npy", mmap_mode="r")[idx].astype(np.float32)
+E = np.load("data/intermediate/embeddings/emb_jasper.npy", mmap_mode="r")[idx].astype(np.float32)
 docs = [re.sub(r"https?://\S+|www\.\S+|\S+\.(com|org)\S*", " ", (rows[u]["title"] or "") + " " + (rows[u]["text"] or "")[:1500])
         for u in sel]
 STOP = list(__import__("sklearn.feature_extraction.text", fromlist=["x"]).ENGLISH_STOP_WORDS) + \
@@ -59,5 +65,5 @@ for name, L in labs.items():
         out.append("**outer half (random):**")
         out += [f"- [{rows[sel[i]]['source']} {rows[sel[i]]['year']}] {rows[sel[i]]['title'][:110]}"
                 for i in random.sample(list(order[len(order) // 2:]), 8)]
-    open(f"data/clusters/digest_{name}.md", "w").write("\n".join(out) + "\n")
+    open(f"data/intermediate/clusters/digest_{name}.md", "w").write("\n".join(out) + "\n")
     print("wrote", name)

@@ -4,7 +4,7 @@ Medium's own pages sit behind a Cloudflare challenge, and its RSS feed has only 
 Machine has archived copies of the other posts, so: list every archived post URL (CDX API), fetch the newest archived
 copy of each (raw `id_` snapshot), and parse title, date, author and body from the page. RSS records already in
 data/raw/blogs/deepmind_safety_medium.jsonl are kept; archive copies fill in the rest (deduped by post id).
-Usage (from field-overview-2026/): uv run --with beautifulsoup4 --with lxml --with requests python scripts/scrape/blogs_medium_wayback.py
+Usage: uv run python scripts/scrape/blogs_medium_wayback.py
 """
 import json
 import re

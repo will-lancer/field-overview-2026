@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Community shifts on the headline corpus: author movement between areas, newcomers, retention, and the
-co-authorship network per era. Authors are alias-merged (data/corpus/author_aliases.json); duplicates removed.
-Usage: uv run --with matplotlib --with numpy --with networkx python scripts/analysis/community.py
-Outputs: data/stats/community.json, figures/community/*.png, figures/community_gallery.html."""
+co-authorship network per era. Authors are alias-merged (data/intermediate/corpus/author_aliases.json); duplicates removed.
+Usage: uv run python scripts/analysis/community.py
+Outputs: data/output/stats/community.json, figures/community/*.png, figures/community_gallery.html."""
 import collections
 import itertools
 import json
@@ -13,14 +13,19 @@ import matplotlib
 import networkx as nx
 import numpy as np
 
+from field_overview.data import need
+
+need("data/intermediate/corpus/embedded_items.jsonl", "data/intermediate/embeddings/kmeans_labels_jasper.json",
+     "data/annotations/area_names.json", "data/intermediate/corpus/excluded_from_counts.json")
+
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 from matplotlib.colors import LinearSegmentedColormap  # noqa: E402
 
 OUT = pathlib.Path("figures/community")
 OUT.mkdir(parents=True, exist_ok=True)
-import figstyle  # noqa: E402
-from figstyle import INK, INK2, GRID, HAIR as AXIS  # noqa: E402
+from field_overview import figstyle  # noqa: E402
+from field_overview.figstyle import INK, INK2, GRID, HAIR as AXIS  # noqa: E402
 SEQ = figstyle.SEQ
 figstyle.apply()
 PAL = figstyle.PAL  # soft palette (no orange); Figs 1-2 keep the originals
@@ -42,12 +47,12 @@ def shade(hexcol, f):
     return matplotlib.colors.to_hex(rgb)
 
 
-S = [json.loads(l) for l in open("data/corpus/union_slim.jsonl")]
-R = [r for r in S if r.get("in_jev")]
-KM = json.load(open("data/embeddings/kmeans_labels_jasper.json"))["in_jev"]
+S = [json.loads(l) for l in open("data/intermediate/corpus/embedded_items.jsonl")]
+R = [r for r in S if r.get("in_main")]
+KM = json.load(open("data/intermediate/embeddings/kmeans_labels_jasper.json"))["in_main"]
 k5, k9 = np.array(KM["5"]), np.array(KM["9"])
 assert len(R) == len(k9)
-LAB = json.load(open("data/clusters/labels_jev.json"))
+LAB = json.load(open("data/annotations/area_names.json"))
 L9 = {int(k): v["label"] for k, v in LAB["9"].items()}
 ORD5 = sorted(range(5), key=lambda c: -(k5 == c).sum())
 FAM = {c: PAL[i] for i, c in enumerate(ORD5)}
@@ -60,10 +65,10 @@ for p in ORD5:
     kids = [c for c in ORD9 if parent[c] == p]
     for c, f in zip(kids, SH[len(kids)]):
         COL[c] = shade(FAM[p], f)
-from areas import COL  # noqa: E402  one distinct hue per area, shared by every figure and the video
+from field_overview.areas import COL  # noqa: E402  one distinct hue per area, shared by every figure and the video
 COL = figstyle.pastel_areas(COL)
-FD = json.load(open("data/corpus/count_exclude.json"))["in_jev"]
-from authors_common import names  # shared cleaner: aliases, handles, org bylines and scrape junk
+FD = json.load(open("data/intermediate/corpus/excluded_from_counts.json"))["in_main"]
+from field_overview.authors import names  # shared cleaner: aliases, handles, org bylines and scrape junk
 ERAS = ["≤ 2022", "2023–24", "2025–26"]
 era_of = lambda y: None if not y else (0 if y <= 2022 else 1 if y <= 2024 else 2)
 items = []  # (era, area, authors, source)
@@ -237,7 +242,7 @@ save(fig, "c4_network_maps", "Who works with whom, by era",
      "The 250 most prolific authors of each era, joined if they share an item in that era; colour = their main area "
      "then; size = items. Spring layout, so tightly linked groups sit together.")
 
-json.dump(ST, open("data/stats/community.json", "w"), indent=1, ensure_ascii=False)
+json.dump(ST, open("data/output/stats/community.json", "w"), indent=1, ensure_ascii=False)
 cards = "".join(f'<figure><h2>{t}</h2><img src="{f}" loading="lazy"><figcaption>{c}</figcaption></figure>'
                 for f, t, c in FIGS)
 pathlib.Path("figures/community_gallery.html").write_text(f"""<!doctype html><html><head><meta charset="utf-8">

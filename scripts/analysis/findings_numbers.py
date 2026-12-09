@@ -1,9 +1,9 @@
 """Headline numbers quoted in the paper: one pass over the headline corpus.
 
-Headline corpus = in_jev minus count_exclude["in_jev"] (duplicates, post-cutoff). Areas: k-means k = 9 on Jasper embeddings,
-numbered as in the 3D explorer. Authors: scripts/analysis/authors_common.py (aliases and handles
-merged; org bylines and scrape junk dropped), all authors per item. Output: data/stats/findings_numbers.json (and a
-readable dump on stdout), data/corpus/authors_headline.csv (items per author in the headline corpus).
+Headline corpus = in_main minus excluded_from_counts["in_main"] (duplicates, post-cutoff). Areas: k-means k = 9 on Jasper embeddings,
+numbered as in the 3D explorer. Authors: src/field_overview/authors.py (aliases and handles
+merged; org bylines and scrape junk dropped), all authors per item. Output: data/output/stats/findings_numbers.json (and a
+readable dump on stdout), data/output/authors_main_dataset.csv (items per author in the headline corpus).
 Usage: python3 scripts/analysis/findings_numbers.py
 """
 import collections
@@ -11,13 +11,18 @@ import json
 import re
 import statistics
 
-S = [json.loads(l) for l in open("data/corpus/union_slim.jsonl")]
-EXC = set(json.load(open("data/corpus/count_exclude.json"))["in_jev"])
-KM = json.load(open("data/embeddings/kmeans_labels_jasper.json"))["in_jev"]
-LAB = json.load(open("data/clusters/labels_jev.json"))
-from authors_common import names  # shared cleaner: aliases, handles, org bylines and scrape junk
+from field_overview.data import need
 
-J = [r for r in S if r.get("in_jev")]
+need("data/intermediate/corpus/embedded_items.jsonl", "data/intermediate/corpus/excluded_from_counts.json",
+     "data/intermediate/embeddings/kmeans_labels_jasper.json", "data/annotations/area_names.json")
+
+S = [json.loads(l) for l in open("data/intermediate/corpus/embedded_items.jsonl")]
+EXC = set(json.load(open("data/intermediate/corpus/excluded_from_counts.json"))["in_main"])
+KM = json.load(open("data/intermediate/embeddings/kmeans_labels_jasper.json"))["in_main"]
+LAB = json.load(open("data/annotations/area_names.json"))
+from field_overview.authors import names  # shared cleaner: aliases, handles, org bylines and scrape junk
+
+J = [r for r in S if r.get("in_main")]
 assert len(J) == len(KM["9"])
 k5, k9 = KM["5"], KM["9"]
 cnt5 = collections.Counter(k5)
@@ -92,7 +97,7 @@ OUT["top_per_era"] = {e: per_era[e].most_common(8) for e in ("â‰¤ 2022", "2023â€
 OUT["authors_per_item"] = {v: {"median": statistics.median(x), "mean": round(statistics.mean(x), 2),
                                "single": round(sum(n == 1 for n in x) / len(x), 3), "max": max(x), "n": len(x)}
                            for v, x in nauth.items()}
-# headline author table (the older data/corpus/authors.csv is the alias-building table over all scraped rows)
+# headline author table (the older data/intermediate/corpus/authors.csv is the alias-building table over all scraped rows)
 import csv
 yrs_of = collections.defaultdict(list)
 ven_of = collections.defaultdict(collections.Counter)
@@ -101,7 +106,7 @@ for r, _, _ in H:
         if r["year"]:
             yrs_of[x].append(r["year"])
         ven_of[x][VEN[r["source"]]] += 1
-with open("data/corpus/authors_headline.csv", "w", newline="") as f:
+with open("data/output/authors_main_dataset.csv", "w", newline="") as f:
     w = csv.writer(f)
     w.writerow(["author", "items", "first_year", "last_year", "venues"])
     for x, n in items_per.most_common():
@@ -110,6 +115,6 @@ with open("data/corpus/authors_headline.csv", "w", newline="") as f:
                     "; ".join(f"{v} {k}" for v, k in ven_of[x].most_common())])
 OUT["undated_note"] = ("items without a date are counted in totals, venue and area shares and author counts, but in no "
                        "year or era")
-json.dump(OUT, open("data/stats/findings_numbers.json", "w"), indent=1, ensure_ascii=False)
+json.dump(OUT, open("data/output/stats/findings_numbers.json", "w"), indent=1, ensure_ascii=False)
 for k, v in OUT.items():
     print(f"## {k}\n{json.dumps(v, ensure_ascii=False)}\n")

@@ -1,7 +1,12 @@
 #!/usr/bin/env python3
 """One pass over the full corpus: tag items that mention a theoretical-alignment subfield (not agent foundations).
-Keyword rules on title + first 2,000 chars. Output: data/theory/theory_hits.jsonl (one row per matched item)."""
+Keyword rules on title + first 2,000 chars. Output: data/intermediate/corpus/theory_hits.jsonl (one row per matched item)."""
 import json, re
+
+from field_overview.data import need
+
+need("data/intermediate/corpus/corpus.jsonl")
+
 TH = {
  "Singular learning theory / dev interp": r"singular learning theory|local learning coefficient|\bRLCT\b|developmental interpretability|devinterp",
  "Computational mechanics": r"computational mechanics|epsilon[- ]machines?\b|ε\$?-machine|belief[- ]state geometry|mixed[- ]state presentation",
@@ -35,8 +40,8 @@ EXCLUDE = {
 PAT = {k: re.compile(p, re.I) for k, p in TH.items()}
 REQ = {k: re.compile(p, re.I | re.S) for k, p in REQUIRE.items()}
 EXC = {k: re.compile(p, re.I) for k, p in EXCLUDE.items()}
-with open("data/theory/theory_hits.jsonl", "w") as out:
-    for l in open("data/corpus/corpus.jsonl"):
+with open("data/intermediate/corpus/theory_hits.jsonl", "w") as out:
+    for l in open("data/intermediate/corpus/corpus.jsonl"):
         r = json.loads(l)
         t = (r["title"] or "") + " " + (r["text"] or "")[:2000]
         hit = [k for k, p in PAT.items() if p.search(t)]
@@ -44,5 +49,5 @@ with open("data/theory/theory_hits.jsonl", "w") as out:
             hit = [k for k in hit if (k not in REQ or REQ[k].search(t)) and (k not in EXC or not EXC[k].search(t))]
         if hit:
             out.write(json.dumps({k: r.get(k) for k in ("uid", "source", "title", "date", "year", "authors", "url",
-                       "jev_p", "jev_p_v1", "in_jev", "in_kirchner", "short", "score")} | {"sub": hit}) + "\n")
+                       "classifier_score", "classifier_score_v1", "in_main", "in_replication", "short", "karma")} | {"sub": hit}) + "\n")
 print("done")

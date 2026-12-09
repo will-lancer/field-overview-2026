@@ -1,6 +1,6 @@
 """Shared helpers for the blogs_* scrapers.
 
-Run with: uv run --python 3.12 --with requests --with beautifulsoup4 --with lxml python scripts/scrape/blogs_<x>.py
+Run with: uv run python scripts/scrape/blogs_<x>.py
 Polite fetching (>=1 s per host, robots.txt respected, no circumvention of blocks),
 HTML -> markdown-ish text extraction, JSONL output, resumable.
 """

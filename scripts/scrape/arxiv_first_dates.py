@@ -4,9 +4,9 @@
 The OAI-PMH harvest (harvest_arxiv_oai.py) stores `created`, which for a revised paper is the date of its latest
 version, not of its first. build_corpus.py uses the dates written here instead.
 
-Input: data/embeddings/uids.json (the arXiv papers in either corpus version).
+Input: data/intermediate/embeddings/uids.json (the arXiv papers in either corpus version).
 Output: data/raw/arxiv_sweep/first_dates.json {arxiv_id: "YYYY-MM-DD"}. Resumable: rerun to fetch what is missing.
-Usage (from the repository root): python3 scripts/scrape/arxiv_first_dates.py
+Usage: python3 scripts/scrape/arxiv_first_dates.py
 """
 import json
 import pathlib
@@ -14,9 +14,13 @@ import re
 import time
 import urllib.request
 
+from field_overview.data import need
+
+need("data/intermediate/embeddings/uids.json")
+
 OUT = pathlib.Path("data/raw/arxiv_sweep/first_dates.json")
 BATCH = 200
-ids = sorted(u.split(":", 1)[1] for u in json.load(open("data/embeddings/uids.json")) if u.startswith("arxiv:"))
+ids = sorted(u.split(":", 1)[1] for u in json.load(open("data/intermediate/embeddings/uids.json")) if u.startswith("arxiv:"))
 res = json.load(open(OUT)) if OUT.exists() else {}
 todo = [i for i in ids if i not in res]
 print(len(ids), "arXiv papers,", len(todo), "to fetch", flush=True)

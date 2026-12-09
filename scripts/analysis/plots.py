@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """All analysis figures for the headline (Jev-only) corpus, plus the 2022 replication. One command regenerates all.
-Usage (from field-overview-2026/): uv run --with matplotlib --with numpy --with plotly python scripts/analysis/plots.py
-Inputs: data/embeddings/embed_input.jsonl.gz (row order), data/corpus/corpus.jsonl, data/embeddings/{kmeans_labels_jasper,
-maps_in_jev_jasper,maps_replication2022_specter}.json, data/clusters/labels_jev.json, data/embeddings/kmeans_sweep.csv.
+Usage: uv run python scripts/analysis/plots.py
+Inputs: data/intermediate/embeddings/embed_input.jsonl.gz (row order), data/intermediate/corpus/corpus.jsonl, data/intermediate/embeddings/{kmeans_labels_jasper,
+maps_main_jasper,maps_replication2022_specter}.json, data/annotations/area_names.json, data/intermediate/embeddings/kmeans_sweep.csv.
 Output: figures/main/*.png, figures/main/explorer_3d.html, figures/gallery.html
 House style: dataviz reference palette (light), categorical slots in fixed order, max 8 hues (9 clusters -> small
 multiples), thin marks, recessive grid, direct labels."""
@@ -17,13 +17,22 @@ import re
 import matplotlib
 import numpy as np
 
+from field_overview.data import need
+
+need("data/intermediate/embeddings/embed_input.jsonl.gz", "data/intermediate/corpus/corpus.jsonl",
+     "data/intermediate/embeddings/maps_main_jasper.json",
+     "data/intermediate/embeddings/kmeans_labels_jasper.json", "data/annotations/area_names.json",
+     "data/intermediate/corpus/excluded_from_counts.json",
+     "data/intermediate/embeddings/maps_replication2022_specter.json",
+     "data/intermediate/corpus/replication_mask.json", "data/intermediate/embeddings/kmeans_sweep.csv")
+
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 
 OUT = pathlib.Path("figures/main")
 OUT.mkdir(parents=True, exist_ok=True)
 PAL = ["#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac", "#008a17", "#6a4ce2", "#ec4647"]
-import figstyle  # noqa: E402
+from field_overview import figstyle  # noqa: E402
 figstyle.apply()
 INK, INK2, GRID, AXIS = figstyle.INK, figstyle.INK2, figstyle.GRID, figstyle.HAIR
 BGPT = "#dcdcdc"  # grey background points of figure M1 only (colours locked)
@@ -61,32 +70,32 @@ def strip_axes(ax):
 
 
 # ---------------------------------------------------------------- data
-order = [json.loads(l)["uid"] for l in gzip.open("data/embeddings/embed_input.jsonl.gz", "rt")]
+order = [json.loads(l)["uid"] for l in gzip.open("data/intermediate/embeddings/embed_input.jsonl.gz", "rt")]
 rows = {}
-for l in open("data/corpus/corpus.jsonl"):
+for l in open("data/intermediate/corpus/corpus.jsonl"):
     r = json.loads(l)
-    if r["in_jev"] or r["in_kirchner"] or r["uid"] in set():
+    if r["in_main"] or r["in_replication"] or r["uid"] in set():
         rows[r["uid"]] = r
-J = [u for u in order if rows.get(u, {}).get("in_jev")]
+J = [u for u in order if rows.get(u, {}).get("in_main")]
 R = [rows[u] for u in J]
-M = json.load(open("data/embeddings/maps_in_jev_jasper.json"))
-KM = json.load(open("data/embeddings/kmeans_labels_jasper.json"))["in_jev"]
-LAB = json.load(open("data/clusters/labels_jev.json"))
+M = json.load(open("data/intermediate/embeddings/maps_main_jasper.json"))
+KM = json.load(open("data/intermediate/embeddings/kmeans_labels_jasper.json"))["in_main"]
+LAB = json.load(open("data/annotations/area_names.json"))
 XY = np.array(M["umap2d"])
 XYZ = np.array(M["umap3d"])
-from areas import k9, ORD9, NUM, L9, COL  # one numbering and colour per area, shared by all figures
+from field_overview.areas import k9, ORD9, NUM, L9, COL  # one numbering and colour per area, shared by all figures
 assert len(k9) == len(J)
 HKEY = LAB.get("hdbscan_key", "hdbscan_mcs150")
 H = np.array(M[HKEY])
 year = np.array([r["year"] or 0 for r in R])
 src = np.array([SRC_GROUP[r["source"]] for r in R])
-FD = json.load(open("data/corpus/count_exclude.json"))["in_jev"]  # forum write-ups of arXiv papers: on the map, not counted
+FD = json.load(open("data/intermediate/corpus/excluded_from_counts.json"))["in_main"]  # forum write-ups of arXiv papers: on the map, not counted
 CNT = np.array([u not in FD for u in J])
 year = np.where(CNT, year, 0)
 src = np.where(CNT, src, "dup")
 XY[~CNT] = np.nan  # excluded items (duplicates, post-cutoff) are not drawn on the map either
-# venue view: every venue a piece of work appears on (copies included; scripts/analysis/venue_copies.py)
-from venue_copies import exact_copies, NOTE as COPY_NOTE  # noqa: E402
+# venue view: every venue a piece of work appears on (copies included; src/field_overview/venue_copies.py)
+from field_overview.venue_copies import exact_copies, NOTE as COPY_NOTE  # noqa: E402
 UIDX = {u: i for i, u in enumerate(J)}
 _ec = [r for r in exact_copies() if r["dup_of"] in UIDX]
 src_v = np.concatenate([np.array([SRC_GROUP[r["source"]] if FD.get(u) != "post_cutoff" else "dup" for r, u in zip(R, J)]),
@@ -95,7 +104,7 @@ k9_v = np.concatenate([k9, np.array([k9[UIDX[r["dup_of"]]] for r in _ec], dtype=
 XYZ[~CNT] = np.nan
 LH = {int(k): v["label"] for k, v in LAB.get("hdbscan", {}).items()}
 NAME = {c: f"{NUM[c]}. {L9[c]}" for c in ORD9}
-from authors_common import names  # shared cleaner: aliases, handles, org bylines and scrape junk
+from field_overview.authors import names  # shared cleaner: aliases, handles, org bylines and scrape junk
 YEARS = np.arange(2008, 2027)
 
 
@@ -277,8 +286,8 @@ save(fig, "10_top_authors", "Top authors per area",
      "Kirchner's Table 2.")
 
 # ---------------------------------------------------------------- 11. 2022 replication map
-Rp = json.load(open("data/embeddings/maps_replication2022_specter.json"))
-mask = json.load(open("data/corpus/replication_mask.json"))["mask"]
+Rp = json.load(open("data/intermediate/embeddings/maps_replication2022_specter.json"))
+mask = json.load(open("data/intermediate/corpus/replication_mask.json"))["mask"]
 rsel = [u for u, m in zip(order, mask) if m]
 RXY, RL = np.array(Rp["umap2d"]), np.array(Rp["k5"])
 KN = {int(k): v for k, v in LAB.get("replication2022", {}).items()}
@@ -294,10 +303,10 @@ if KN:
          "SPECTER, k = 5, UMAP n_neighbors 250, the 2022 replication dataset (cut at their date). All five of their clusters "
          "reappear; names assigned by matching top authors to their Table 2.")
     # 12. where the 2022 clusters went in 2026
-    KR = json.load(open("data/embeddings/kmeans_labels_jasper.json"))["in_kirchner"]["9"]
-    Kv = [u for u in order if rows.get(u, {}).get("in_kirchner")]
+    KR = json.load(open("data/intermediate/embeddings/kmeans_labels_jasper.json"))["in_replication"]["9"]
+    Kv = [u for u in order if rows.get(u, {}).get("in_replication")]
     pos = {u: i for i, u in enumerate(Kv)}
-    L9K = {int(k): v["label"] for k, v in LAB.get("9_kirchner", LAB["9"]).items()}
+    L9K = {int(k): v["label"] for k, v in LAB.get("9_replication", LAB["9"]).items()}
     new = np.array([KR[pos[u]] for u in rsel])
     rowsK = sorted(KN, key=lambda c: KN[c]["kirchner_cluster"])
     colsK = sorted(range(9), key=lambda c: -(new == c).sum())
@@ -337,7 +346,7 @@ if LH:
          "inside the k = 9 areas.")
 
 # ---------------------------------------------------------------- 14. k-means sweep
-sw = list(csv.DictReader(open("data/embeddings/kmeans_sweep.csv")))
+sw = list(csv.DictReader(open("data/intermediate/embeddings/kmeans_sweep.csv")))
 ks = [int(r["k"]) for r in sw]
 fig, axs = plt.subplots(1, 2, figsize=(10, 3.6))
 axs[0].plot(ks, [float(r["stability_ari_mean"]) for r in sw], color=PAL[0], lw=2, marker="o", ms=4, label="mean")
@@ -356,8 +365,8 @@ save(fig, "14_kmeans_sweep", "Choosing k",
      "k = 9, the most stable value in the sweep (mean ARI 0.83).")
 
 # ---------------------------------------------------------------- 15. Jev v1 vs v3 on forum items
-v1 = np.array([r["jev_p_v1"] for r in rows.values() if r["source"] != "arxiv" and r.get("jev_p_v1") and r["jev_p_v1"] >= 0.4])
-v3 = np.array([r["jev_p"] for r in rows.values() if r["source"] != "arxiv" and r.get("jev_p_v1") and r["jev_p_v1"] >= 0.4])
+v1 = np.array([r["classifier_score_v1"] for r in rows.values() if r["source"] != "arxiv" and r.get("classifier_score_v1") and r["classifier_score_v1"] >= 0.4])
+v3 = np.array([r["classifier_score"] for r in rows.values() if r["source"] != "arxiv" and r.get("classifier_score_v1") and r["classifier_score_v1"] >= 0.4])
 if len(v1):
     fig, ax = plt.subplots(figsize=(5.5, 5))
     hb = ax.hexbin(v1, v3, gridsize=40, bins="log", cmap=cmap, mincnt=1, linewidths=0.2, edgecolors="white")

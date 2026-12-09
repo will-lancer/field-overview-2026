@@ -15,7 +15,7 @@ an algorithm group them by topic, and counted. It is an update of Kirchner et al
 **Also start here:**
 
 - Read the paper: [`paper/field-overview-2026.pdf`](paper/field-overview-2026.pdf)
-- Get the dataset: [`data/ai_safety_publications_2026.csv`](data/ai_safety_publications_2026.csv), one row per publication. It opens in Excel, pandas or R.
+- Get the dataset: [`ai_safety_publications_2026.csv`](https://huggingface.co/datasets/wlancer/ai-safety-research-2026/blob/main/ai_safety_publications_2026.csv) on Hugging Face, one row per publication. It opens in Excel, pandas or R.
 - Explore the field in 3D: download [`figures/explorer_3d_k9.html`](figures/explorer_3d_k9.html) and open it in a browser. Every dot is a publication.
 
 ## What we found
@@ -27,8 +27,8 @@ an algorithm group them by topic, and counted. It is an update of Kirchner et al
 
 ## The dataset in one file
 
-[`data/ai_safety_publications_2026.csv`](data/ai_safety_publications_2026.csv) is the dataset the paper analyzes:
-23,881 AI safety publications, one per row.
+[`ai_safety_publications_2026.csv`](https://huggingface.co/datasets/wlancer/ai-safety-research-2026/blob/main/ai_safety_publications_2026.csv) is the dataset the paper analyzes:
+23,881 AI safety publications, one per row. It is on Hugging Face, with the rest of the data.
 
 | Column | Meaning |
 | --- | --- |
@@ -48,13 +48,13 @@ For example, to count publications per area and year in Python:
 ```python
 import pandas as pd
 
-df = pd.read_csv("data/ai_safety_publications_2026.csv")
+df = pd.read_csv("https://huggingface.co/datasets/wlancer/ai-safety-research-2026/resolve/main/ai_safety_publications_2026.csv")
 df["year"] = df["date"].str[:4]
 print(df.groupby(["year", "area_name"]).size().unstack(fill_value=0).tail())
 ```
 
-The file has titles and links, not the text of the publications. The scraped text is on Hugging Face, described
-below. `scripts/corpus/make_dataset.py` rebuilds the file from the other data.
+The file has titles and links, not the text of the publications. The scraped text is in the same Hugging Face
+dataset, described below. `scripts/corpus/make_dataset.py` rebuilds the file from the other data.
 
 ## How it works
 
@@ -74,65 +74,74 @@ The paper's Methods section explains each step, why we chose nine areas, and how
 
 ## Run it yourself
 
-You need Python 3.12 and [uv](https://docs.astral.sh/uv/). Run everything from the top folder of the
-repository.
+You need [uv](https://docs.astral.sh/uv/). It installs Python and the packages for you.
+
+```bash
+git clone https://github.com/will-lancer/field-overview-2026
+```
+
+```bash
+cd field-overview-2026
+```
 
 To redraw one group of figures:
 
 ```bash
-uv run --with-requirements requirements.txt python scripts/analysis/plots_findings.py
+uv run python scripts/analysis/plots_findings.py
 ```
 
-To recompute every statistic and redraw every figure (about seven minutes on a laptop; this needs the files
-on Hugging Face described below):
+To recompute every statistic and redraw every figure (about seven minutes on a laptop):
 
 ```bash
 bash scripts/analysis/run_all_figures.sh
 ```
 
-The results go to `data/stats/` (numbers) and `figures/` (plots). If you prefer pip, run
-`pip install -r requirements.txt` and call the scripts with `python`.
+The data is not in this repository. It is on Hugging Face, and every script downloads the files it needs into
+`data/` the first time it runs. The first run of `run_all_figures.sh` downloads about 1.3 GB. The results go to
+`data/output/stats/` (numbers) and `figures/` (plots).
+
+If you prefer pip, run `pip install -e .` and call the scripts with `python`. The exact package versions the
+paper was built with are in `uv.lock`.
 
 You do not need to rerun steps 1 to 4. They are slow (scraping is rate-limited, classification costs about
-20 USD, and embedding needs a GPU), and their results are already in `data/`. If you do want to rerun them,
+20 USD, and embedding needs a GPU), and their results are in the dataset. If you do want to rerun them,
 step 2 needs a Jev API key (set `JEV_API_KEY`, or put it in a `.env` file) and step 4 runs on
 [Modal](https://modal.com).
 
-## What is in `data/`
+## What is where
+
+| Folder | Contents |
+| --- | --- |
+| `paper/` | The paper: LaTeX source, figures and PDF. |
+| `scripts/` | One folder per step of the method (see above). Each script says at the top what it reads and writes. |
+| `src/field_overview/` | Code the scripts share: the data download, the nine areas and their colors, the cleaning of author names, the figure style. |
+| `figures/` | Every figure, the growth video and the 3D explorer. |
+| `data/` | The data. Only the hand-made files (`data/annotations/`) are in this repository. The rest is downloaded from Hugging Face. |
+
+The data is the Hugging Face dataset
+[wlancer/ai-safety-research-2026](https://huggingface.co/datasets/wlancer/ai-safety-research-2026). `data/` has the same
+layout as that dataset:
 
 | Folder | Contents |
 | --- | --- |
 | `data/ai_safety_publications_2026.csv` | The dataset in one file (see above). |
-| `data/corpus/` | The final dataset. `union_slim.jsonl` has one row per publication: title, authors, date, source and link. |
-| `data/jev/` | The classifier's score for every scraped item. |
-| `data/embeddings/` | 2D map coordinates and cluster labels. |
-| `data/clusters/` | The names of the nine areas. |
-| `data/stats/` | The numbers behind the figures and the text of the paper. |
-| `data/validation/`, `data/holdout/` | The checks of the classifier: 960 items labeled by Claude Opus, a small sample labeled by hand, and a list of landmark papers. |
-| `data/raw/` | Everything we scraped, one folder per source. On Hugging Face only. |
+| `data/raw/` | Everything we scraped, one folder per source. |
+| `data/annotations/` | What was made by hand or labeled by a language model: the names of the nine areas, the checks of the classifier (960 items labeled by Claude Opus, a small sample labeled by hand, a list of landmark papers), and the matches of forum usernames to real names. |
+| `data/intermediate/` | What the scripts build on the way: the classifier's score for every scraped item, the corpus, the embeddings, the map positions and the cluster labels. |
+| `data/output/` | The numbers behind the figures and the text of the paper. |
 
-Some files are working files we kept for transparency and are not needed to reproduce the paper: the labeling
-batches and HTML check pages in `data/validation/`, the author review tables in `data/corpus/`
-(`*_review.csv`, `fuzzy_candidates.jsonl`), and the HTML galleries in `figures/`.
+[`data/README.md`](data/README.md) describes every file and every column, and says which script builds it.
 
-The scraped text and the embeddings are too large for GitHub. They are on Hugging Face, at the same paths:
-[huggingface.co/datasets/wlancer/ai-safety-research-2026](https://huggingface.co/datasets/wlancer/ai-safety-research-2026).
-To download them into your copy of the repository:
+To download all of the data at once (3.1 GB) instead of file by file:
 
 ```bash
-uvx --from huggingface_hub hf download wlancer/ai-safety-research-2026 --repo-type dataset --include "data/*" --local-dir .
+uvx --from huggingface_hub hf download wlancer/ai-safety-research-2026 --repo-type dataset --local-dir data
 ```
 
-| File or folder | What it is | Script that rebuilds it |
-| --- | --- | --- |
-| `data/raw/` | the scrape, one folder per source | `scripts/scrape/` |
-| `data/corpus/corpus.jsonl` | every scraped item with its text and score | `scripts/corpus/build_corpus.py` |
-| `data/embeddings/emb_jasper.npy` | the Jasper embeddings | `modal run scripts/embed/modal_gpu.py --stage embed` |
-| `data/embeddings/emb_specter.npy`, `emb_specter2.npy` | SPECTER and SPECTER2 embeddings (embedder comparison, 2022 replication) | `modal run scripts/embed/modal_gpu.py --stage embed` |
-
-Most of the analysis works without them. A few scripts need them and will stop with a "file not found"
-error until you download them: `plots.py`, `plots_kirchner.py`, `plot_fig1_kirchner_style.py`, `stats.py`, `then_now.py` and
-`explorer3d_k9.py`. Rebuilding the corpus (`scripts/corpus/build_corpus.py`) needs `data/raw/`.
+The figures are set in Baskerville, a macOS system font that we cannot redistribute. Without it matplotlib
+falls back to Times or DejaVu Serif, so the figures look slightly different but show the same data. To use it,
+copy the Baskerville `.ttf` files into `local/fonts/`. The video needs its fonts there too (they are listed at
+the top of `scripts/video/render_video.py`).
 
 ## Which script makes which figure
 
@@ -155,27 +164,27 @@ Each figure in the paper comes from one script in `scripts/analysis/`:
 | Forum and arXiv authors; forum publications (Figs. 18, 19) | `plots_findings.py` |
 | Publications per month by venue (Fig. 20) | `plots_venues.py` |
 
-After redrawing, `python scripts/analysis/copy_figures_to_paper.py` copies the paper's figures into
+After redrawing, `uv run python scripts/analysis/copy_figures_to_paper.py` copies the paper's figures into
 `paper/figures/`.
 
 `scripts/analysis/cutoff_sweep.py` makes no figure. It recomputes the paper's main numbers with stricter
 classifier cutoffs (the robustness check in the paper's Verification section) and writes
-`data/stats/cutoff_sweep.json`.
+`data/output/stats/cutoff_sweep.json`.
 
 `scripts/analysis/lw_doubling_time.py` makes no figure. It computes the doubling time of AI safety posts on
 LessWrong alone and on the Alignment Forum alone, with the same method `stats.py` uses for the two together,
-and writes `data/stats/lw_doubling_time.json`. It needs `data/corpus/corpus.jsonl`.
+and writes `data/output/stats/lw_doubling_time.json`.
 
 Forum usernames are matched to real names by three scripts in `scripts/corpus/`, run in this order:
-`resolve_handles.py` downloads each user's public LessWrong profile, `resolve_handles_evidence.py` decides which
-usernames have a name that the person gives themselves (the table with the evidence is
-`data/corpus/author_handles_resolved.csv`), and `merge_resolved_handles.py` adds the confirmed ones to
-`data/corpus/author_aliases.json`. About 150 rows of the table were
-found by language-model agents reading the person's own pages, and rerunning `resolve_handles_evidence.py`
-overwrites them, so keep a copy of the table before you do.
+`resolve_handles.py` downloads each user's public LessWrong profile (into `local/`, which is not published),
+`resolve_handles_evidence.py` decides which usernames have a name that the person gives themselves (the table
+with the evidence is `data/annotations/author_handles_resolved.csv`), and `merge_resolved_handles.py` adds the
+confirmed ones to `data/intermediate/corpus/author_aliases.json`. About 150 rows of the table were found by
+language-model agents reading the person's own pages, and rerunning `resolve_handles_evidence.py` overwrites
+them, so keep a copy of the table before you do.
 
-The stability scores behind the choice of nine areas are in `data/embeddings/k_tests.csv` (one row per number of
-areas, for the Jasper and SPECTER embeddings). `modal run scripts/embed/modal_gpu.py --stage ktests` rebuilds it.
+The stability scores behind the choice of nine areas are in `data/intermediate/embeddings/k_tests.csv` (one row
+per number of areas, for the Jasper and SPECTER embeddings). `uv run modal run scripts/embed/modal_gpu.py --stage ktests` rebuilds it.
 
 ## License
 
