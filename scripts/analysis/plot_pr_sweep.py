@@ -15,7 +15,7 @@ from field_overview import figstyle
 figstyle.apply(8)
 d = json.load(open("data/annotations/classifier_check/pr_sweep_v1_opus.json"))
 fig, axes = plt.subplots(2, 1, figsize=(3.3, 3.7), sharex=True)
-for ax, (src, title, cut) in zip(axes, [("arxiv", "arXiv (501k papers)", 0.8), ("lesswrong", "LessWrong (53k posts)", 0.65)]):
+for ax, (src, title, cut) in zip(axes, [("arxiv", "arXiv (501k papers)", 0.8), ("lesswrong", "LW + AF (53k posts)", 0.65)]):
     c = [r[0] for r in d[src]]
     ax.plot(c, [r[1] for r in d[src]], color=figstyle.DEEP, lw=1.6, marker="o", ms=2.5, label="Precision")
     ax.plot(c, [r[2] for r in d[src]], color=figstyle.MID, lw=1.6, ls="--", marker="o", ms=2.5, label="Recall")
