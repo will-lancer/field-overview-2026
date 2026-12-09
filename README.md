@@ -135,10 +135,10 @@ To download all of the data at once (3.1 GB) instead of file by file:
 uvx --from huggingface_hub hf download wlancer/ai-safety-research-2026 --repo-type dataset --local-dir data
 ```
 
-The figures are set in Baskerville, a macOS system font that we cannot redistribute. Without it matplotlib
-falls back to Times or DejaVu Serif, so the figures look slightly different but show the same data. To use it,
-copy the Baskerville `.ttf` files into `local/fonts/`. The video needs its fonts there too (they are listed at
-the top of `scripts/video/render_video.py`).
+The figures are set in Baskerville, which comes with macOS. On other systems matplotlib falls back to Times or
+DejaVu Serif, so the figures look slightly different but show the same data. The video needs font files in
+`local/fonts/`, a folder that is not published (the fonts are listed at the top of
+`scripts/video/render_video.py`).
 
 ## Which script makes which figure
 
