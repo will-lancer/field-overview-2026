@@ -12,7 +12,7 @@
  [
   "findings/h3_growth_yoy.png",
   "Year-over-year growth, and the move to arXiv",
-  "Counted headline items. Left: items per year, arXiv vs forums, blogs and podcasts (AF, LessWrong, lab and org blogs, 80,000 Hours, Alignment Newsletter); ×-labels: the whole field's growth on the previous year. The field roughly doubled from 2021 to 2022 and again from 2025 to 2026 (with only 11 months of 2026). arXiv went from 12% of items in 2022 to 73% in 2026. Right: arXiv's share of each year's items. 2026 runs to the 30 November cutoff (11 months). Undated items (44) are not shown."
+  "Counted headline items. Left: items per year, arXiv vs forums, blogs and podcasts (AF, LessWrong, lab and org blogs, 80,000 Hours, Alignment Newsletter); ×-labels: the whole field's growth on the previous year. The field roughly doubled from 2021 to 2022 and again from 2025 to 2026 (with only 11 months of 2026). arXiv went from 14% of items in 2022 to 70% in 2026. Right: arXiv's share of each year's items. 2026 runs to the 30 November cutoff (11 months). Undated items (42) are not shown."
  ],
  [
   "findings/h4_growth_multiple.png",
@@ -37,7 +37,7 @@
  [
   "findings/h7_forum_shift.png",
   "The Alignment Forum faded; LessWrong carries the forum side",
-  "Headline items per year on the Alignment Forum (Alignment Forum posts are also on LessWrong and count for both), LessWrong, and lab/org blogs and podcasts. AF research posts peaked in 2023 (533) and in 2026 number 174, while LessWrong alignment posts grew from 1,110 in 2022 to 2,520. Work that appears on several venues (e.g. an arXiv paper and its lab-blog or forum post) counts once on each venue; Alignment Newsletter summaries do not count as copies. 2026 runs to the 30 November cutoff (11 months)."
+  "Headline items per year on the Alignment Forum (Alignment Forum posts are also on LessWrong and count for both), LessWrong, and lab/org blogs and podcasts. AF research posts peaked in 2023 (533) and in 2026 number 174, while LessWrong alignment posts grew from 1,110 in 2022 to 2,519. Work that appears on several venues (e.g. an arXiv paper and its lab-blog or forum post) counts once on each venue; Alignment Newsletter summaries do not count as copies. 2026 runs to the 30 November cutoff (11 months)."
  ],
  [
   "findings/h8_continuity.png",

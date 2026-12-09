@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Highlight figures for the findings the paper leads with, on the main dataset
-(in_main minus excluded_from_counts: 23,881 counted items). Areas: k-means k = 9, numbered and coloured as in the 3D explorer
+(in_main minus excluded_from_counts: 23,742 counted items). Areas: k-means k = 9, numbered and coloured as in the 3D explorer
 and the Kirchner gallery. Authors: src/field_overview/authors.py.
   h1 leaders then and now       h2 largest area each year       h3 year-over-year growth and arXiv share
   h4 growth 2022 -> 2026         h5 topics that appeared / faded  h6 two author communities
@@ -83,8 +83,8 @@ VEN = {"arxiv": "arXiv", "af": "Alignment Forum", "lw": "LessWrong", "blog": "Bl
 LAST = "2026 runs to the 30 November cutoff (11 months)."
 AUTH = [(r, a, names(r["authors"])) for r, a, _ in H]
 # venue view: copies of a piece of work on other venues (src/field_overview/venue_copies.py); used by h6 and h7 only
-from field_overview.venue_copies import exact_copies, NOTE as COPY_NOTE  # noqa: E402
-COPIES = [r for r, c in zip(J, CNT) if not c and EXC_WHY.get(r["uid"]) != "post_cutoff"] + exact_copies()
+from field_overview.venue_copies import exact_copies, NOT_A_COPY, NOTE as COPY_NOTE  # noqa: E402
+COPIES = [r for r, c in zip(J, CNT) if not c and EXC_WHY.get(r["uid"]) not in NOT_A_COPY] + exact_copies()
 VAUTH = AUTH + [(r, None, names(r["authors"])) for r in COPIES]
 
 # ---------------------------------------------------------------- h1 leaders then and now
@@ -200,7 +200,8 @@ for a in (ax, cx):
 save(fig, "h3_growth_yoy", "Year-over-year growth, and the move to arXiv",
      "Counted headline items. Left: items per year, arXiv vs forums, blogs and podcasts (AF, LessWrong, lab and org "
      "blogs, 80,000 Hours, Alignment Newsletter); ×-labels: the whole field's growth on the previous year. The field roughly doubled from 2021 to 2022 and again from 2025 to 2026 (with only 11 months "
-     "of 2026). arXiv went from 12% of items in 2022 to 73% in 2026. Right: arXiv's share of each year's items. " + LAST + " Undated items (44) are not shown.")
+     f"of 2026). arXiv went from {ash[6]:.0%} of items in 2022 to {ash[10]:.0%} in 2026. Right: arXiv's share of each year's items. " + LAST
+     + f" Undated items ({sum(not year(r) for r, _, _ in H)}) are not shown.")
 
 # ---------------------------------------------------------------- h4 growth multiples 2022 -> 2026 (main-dataset base)
 TN = json.load(open("data/output/stats/then_now.json"))

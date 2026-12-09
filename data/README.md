@@ -20,7 +20,7 @@ configs:
 
 # AI Safety Research 2026
 
-The dataset behind the paper *An Unsupervised Analysis of AI Safety Research* (Will Lancer, 2026): 23,881 AI
+The dataset behind the paper *An Unsupervised Analysis of AI Safety Research* (Will Lancer, 2026): 23,742 AI
 safety papers and posts published up to November 30, 2026, each assigned to one of nine research areas.
 
 It is an update of the 2022 dataset of Kirchner et al.
@@ -38,8 +38,8 @@ the only file most people need.
 | `id` | Our identifier: the source, then the source's own ID (for example `af:i3BTagvt3HbPMx6PN`). |
 | `source` | Where it was published: arXiv, LessWrong, Alignment Forum, Blog, 80,000 Hours or Alignment Newsletter. A post that is on both the Alignment Forum and LessWrong is listed as Alignment Forum. |
 | `title` | Title of the paper or post. |
-| `authors` | Author names, separated by `; `. Forum usernames are replaced by real names where we could match them. Empty for 738 publications, mostly blog posts with no byline. |
-| `date` | Publication date (`YYYY-MM-DD`). Empty for 44 publications with no date. |
+| `authors` | Author names, separated by `; `. Forum usernames are replaced by real names where we could match them. Empty for 716 publications, mostly blog posts with no byline. |
+| `date` | Publication date (`YYYY-MM-DD`). Empty for 42 publications with no date. |
 | `url` | Link to the publication. Empty for 13 Alignment Newsletter summaries. |
 | `classifier_score` | The classifier's score between 0 and 1 that this is AI safety research. Everything in the file passed the cutoff (0.8 for the arXiv, 0.65 for the rest). |
 | `area` | Research area, 1 to 9, from k-means on text embeddings. The numbers match the paper. |
@@ -121,6 +121,7 @@ These files are small. They are also in the GitHub repository, because the scrip
 | `author_handles_map.csv` | Forum usernames and the real names behind them, written by hand (76 authors). |
 | `author_handles_resolved.csv` | 1,570 forum usernames, each with a status (`confirmed`, `probable`, `pseudonym`, `unknown`), and for the confirmed ones the real name and the evidence for it. Only names the person gives publicly themselves count as confirmed. |
 | `title_fixes.csv` | The right titles of 33 blog posts (ARC and Goodfire) for which the scraper took the name of the site instead. `build_corpus.py` applies them. The embeddings of these posts were made with the scraped title. |
+| `repeated_works.csv` | 128 items in the main dataset that are a second copy of a work that is already in it (the same post on two sites, a repost, or a newsletter summary of the post), checked by hand, each with the copy that is kept. `exclude_from_counts.py` leaves them out of the counts. |
 | `classifier_check/` | The check of the classifier, described next. |
 
 `classifier_check/` holds a sample of 960 scraped items that were labeled "AI safety research" or not, without
@@ -158,8 +159,8 @@ showing the labeler the classifier's score:
 | `meta.json` | | When the corpus was built, the cutoffs, and the number of items per source in each version. |
 | `embedded_items.jsonl` | 30,079 | Every item that has an embedding, without its text. Row *i* is row *i* of the embeddings. `in_main` and `in_replication` say which dataset an item is in; 2,144 items are in neither, because they were embedded before the final filter dropped them. |
 | `main_items.jsonl` | 24,197 | A smaller copy of the main dataset (ID, source, date, title), made for the venue figures by `make_main_items.py`. |
-| `duplicate_candidates.jsonl` | 805 | Forum and blog posts that may be a write-up of an arXiv paper in the dataset: similar text, a shared author and close dates. |
-| `excluded_from_counts.json` | | The items that are left out of every count: the duplicates among those candidates, and items published after November 30, 2026. The main dataset has 24,197 items, and 23,881 are counted. |
+| `duplicate_candidates.jsonl` | 837 | Forum and blog posts that may be a write-up of an arXiv paper in the dataset: similar text, a shared author and close dates. |
+| `excluded_from_counts.json` | | The items that are left out of every count: the duplicates among those candidates, the works in `annotations/repeated_works.csv`, and items published after November 30, 2026. The main dataset has 24,197 items, and 23,742 are counted. |
 | `replication_mask.json` | | Which rows of `embedded_items.jsonl` are in the replication of the 2022 paper (items up to March 21, 2022). |
 | `authors.csv` | 41,759 | Every author name after cleaning, with the number of items and the spellings that were merged. |
 | `author_aliases.json` | | The table that maps each spelling or forum username of an author to one name. |

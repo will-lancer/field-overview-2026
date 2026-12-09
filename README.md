@@ -4,7 +4,7 @@ This repository holds the paper, code, data and figures for *An Unsupervised Ana
 (Will Lancer, 2026).
 
 The paper asks a simple question: what does the field of AI safety look like right now? To answer it, we
-collected every AI safety paper and blog post we could find (23,881 of them, up to November 30, 2026), let
+collected every AI safety paper and blog post we could find (23,742 of them, up to November 30, 2026), let
 an algorithm group them by topic, and counted. It is an update of Kirchner et al.'s 2022 paper,
 [*Researching Alignment Research: Unsupervised Analysis*](https://arxiv.org/abs/2206.02841).
 
@@ -20,23 +20,23 @@ an algorithm group them by topic, and counted. It is an update of Kirchner et al
 
 ## What we found
 
-1. **The field is growing very fast.** The number of publications grows by about 60% per year, and 37% of all AI safety work was published in 2026 alone.
+1. **The field is growing very fast.** The number of publications grows by about 61% per year, and 37% of all AI safety work was published in 2026 alone.
 2. **The field became empirical.** Up to 2022 it was mostly agent foundations and arguments about AI risk. In 2026, 78% of publications are empirical work such as LLM evaluations, jailbreak defenses and mechanistic interpretability.
 3. **Almost everyone is new.** 83% of the authors who published in 2025–2026 had never published in AI safety before.
-4. **The field moved to the arXiv.** In 2022, 83% of publications were forum posts. In 2026, 70% are arXiv papers.
+4. **The field moved to the arXiv.** In 2022, 84% of publications were forum posts. In 2026, 70% are arXiv papers.
 
 ## The dataset in one file
 
 [`ai_safety_publications_2026.csv`](https://huggingface.co/datasets/wlancer/ai-safety-research-2026/blob/main/ai_safety_publications_2026.csv) is the dataset the paper analyzes:
-23,881 AI safety publications, one per row. It is on Hugging Face, with the rest of the data.
+23,742 AI safety publications, one per row. It is on Hugging Face, with the rest of the data.
 
 | Column | Meaning |
 | --- | --- |
 | `id` | Our identifier: the source, then the source's own ID (for example `arxiv:2412.14093`). |
 | `source` | Where it was published: arXiv, LessWrong, Alignment Forum, Blog, 80,000 Hours or Alignment Newsletter. A post that is on both the Alignment Forum and LessWrong is listed as Alignment Forum. |
 | `title` | Title of the paper or post. |
-| `authors` | Author names, separated by `; `. Forum usernames are replaced by real names where we could match them. Empty for 738 publications, mostly blog posts with no byline. |
-| `date` | Publication date (`YYYY-MM-DD`). Empty for 44 publications with no date. |
+| `authors` | Author names, separated by `; `. Forum usernames are replaced by real names where we could match them. Empty for 716 publications, mostly blog posts with no byline. |
+| `date` | Publication date (`YYYY-MM-DD`). Empty for 42 publications with no date. |
 | `url` | Link to the publication. Empty for 13 Alignment Newsletter summaries. |
 | `classifier_score` | The classifier's score between 0 and 1 that this is AI safety research. Everything in the file passed the cutoff (0.8 for the arXiv, 0.65 for the rest). |
 | `area` | Research area, 1 to 9, from k-means. The numbers match the paper. |

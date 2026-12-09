@@ -278,10 +278,10 @@ letter(ax, "c")
 ax = fig.add_subplot(gs[3])
 x = np.arange(K)
 bottom = np.zeros(K)
-from field_overview.venue_copies import exact_copies, NOTE as COPY_NOTE  # noqa: E402  venue view: copies on other venues count too
+from field_overview.venue_copies import exact_copies, NOT_A_COPY, NOTE as COPY_NOTE  # noqa: E402  venue view: copies on other venues count too
 UIDX = {u: i for i, u in enumerate(J)}
 _ec = [r for r in exact_copies() if r["dup_of"] in UIDX]
-src_v = np.array([SRC[r["source"]][0] if FD.get(u) != "post_cutoff" else "dup" for r, u in zip(R, J)]
+src_v = np.array([SRC[r["source"]][0] if FD.get(u) not in NOT_A_COPY else "dup" for r, u in zip(R, J)]
                  + [SRC[r["source"]][0] for r in _ec])
 KK_v = np.concatenate([KK, np.array([KK[UIDX[r["dup_of"]]] for r in _ec], dtype=int)])
 for g, col in GROUPS:

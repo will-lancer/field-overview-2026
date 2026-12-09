@@ -5,10 +5,12 @@ Research counts (growth, areas, authors' output, Gini) count each piece of work 
 and on a blog or forum, the copy is dropped (exact title match in build_corpus.py, priority arxiv > af > lw > blog >
 80k > an; same-author write-ups in exclude_from_counts.py). But "where does work appear" should count every venue it appears
 on, so the venue figures add the copies back:
-  - fuzzy copies: in the main-dataset embedding (so they have their own area), excluded from counts by excluded_from_counts.json;
+  - fuzzy copies: in the main-dataset embedding (so they have their own area), excluded from counts by excluded_from_counts.json
+    (this includes the hand-checked copies on another venue from data/annotations/repeated_works.csv);
   - exact copies: not embedded; they take the area of the item they duplicate (dup_of).
 Alignment Newsletter summaries are not counted as copies: they summarise other people's work rather than being a
-place the authors published it. Items dated after the 2026-11-30 cutoff stay out.
+place the authors published it. Items dated after the 2026-11-30 cutoff stay out, and so does a second copy of a work
+on the same venue (value "repeat" in excluded_from_counts.json).
 Usage: from field_overview.venue_copies import exact_copies, fuzzy_copy_uids, NOTE (caption sentence)
 Cache: data/intermediate/corpus/venue_copies.json (rebuilt when corpus.jsonl or excluded_from_counts.json changes)."""
 import json
@@ -23,6 +25,7 @@ CORPUS, EXCL = ROOT / "data/intermediate/corpus/corpus.jsonl", ROOT / "data/inte
 CACHE = ROOT / "data/intermediate/corpus/venue_copies.json"
 CUT = "2026-11-30"
 KEEP = ("uid", "source", "date", "year", "authors", "title", "dup_of", "org")
+NOT_A_COPY = ("post_cutoff", "repeat")  # reasons in excluded_from_counts.json that leave an item out of the venue figures too
 NOTE = ("Work that appears on several venues (e.g. an arXiv paper and its lab-blog or forum post) counts once on each "
         "venue; Alignment Newsletter summaries do not count as copies.")
 
@@ -37,7 +40,7 @@ def _build():
         if (r.get("date") or "") > CUT:
             continue
         exact.append({k: r.get(k) for k in KEEP})
-    fuzzy = sorted(u for u, why in exc.items() if why != "post_cutoff")
+    fuzzy = sorted(u for u, why in exc.items() if why not in NOT_A_COPY)
     out = {"stamp": [CORPUS.stat().st_mtime, EXCL.stat().st_mtime], "exact": exact, "fuzzy": fuzzy}
     CACHE.write_text(json.dumps(out, ensure_ascii=False))
     return out

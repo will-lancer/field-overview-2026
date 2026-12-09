@@ -95,10 +95,10 @@ year = np.where(CNT, year, 0)
 src = np.where(CNT, src, "dup")
 XY[~CNT] = np.nan  # excluded items (duplicates, post-cutoff) are not drawn on the map either
 # venue view: every venue a piece of work appears on (copies included; src/field_overview/venue_copies.py)
-from field_overview.venue_copies import exact_copies, NOTE as COPY_NOTE  # noqa: E402
+from field_overview.venue_copies import exact_copies, NOT_A_COPY, NOTE as COPY_NOTE  # noqa: E402
 UIDX = {u: i for i, u in enumerate(J)}
 _ec = [r for r in exact_copies() if r["dup_of"] in UIDX]
-src_v = np.concatenate([np.array([SRC_GROUP[r["source"]] if FD.get(u) != "post_cutoff" else "dup" for r, u in zip(R, J)]),
+src_v = np.concatenate([np.array([SRC_GROUP[r["source"]] if FD.get(u) not in NOT_A_COPY else "dup" for r, u in zip(R, J)]),
                         np.array([SRC_GROUP[r["source"]] for r in _ec], dtype=object)]).astype(str)
 k9_v = np.concatenate([k9, np.array([k9[UIDX[r["dup_of"]]] for r in _ec], dtype=int)])
 XYZ[~CNT] = np.nan

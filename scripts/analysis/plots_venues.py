@@ -64,10 +64,10 @@ FD = json.load(open("data/intermediate/corpus/excluded_from_counts.json"))["in_m
 CNT = np.array([u not in FD for u in J])
 ven = np.where(CNT, ven, "dup")
 # venue view: every venue a piece of work appears on (copies included; src/field_overview/venue_copies.py)
-from field_overview.venue_copies import exact_copies, NOTE as COPY_NOTE  # noqa: E402
+from field_overview.venue_copies import exact_copies, NOT_A_COPY, NOTE as COPY_NOTE  # noqa: E402
 UIDX = {u: i for i, u in enumerate(J)}
 _ec = [r for r in exact_copies() if r["dup_of"] in UIDX]
-ven_v = np.array([VEN[r["source"]] if FD.get(u) != "post_cutoff" else "dup" for r, u in zip(R, J)]
+ven_v = np.array([VEN[r["source"]] if FD.get(u) not in NOT_A_COPY else "dup" for r, u in zip(R, J)]
                  + [VEN[r["source"]] for r in _ec])
 month_v = np.concatenate([month, np.array([(r["date"] or "0000-00")[:7] for r in _ec], dtype=month.dtype)])
 year_v = np.array([int(r["year"] or 0) for r in R] + [int(r["year"] or 0) for r in _ec])
