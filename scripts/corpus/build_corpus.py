@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """Assemble the analysis corpus: one row per item from every source, with Jev scores and inclusion flags.
 
-Sources: AF/LW posts (LessWrong scrape; af=True posts are source "af"), arXiv (sweep + curated level-0),
+Sources: AF/LW posts (LessWrong scrape; af=True posts are source "af"), arXiv (sweep + curated lists),
 lab/org blogs, 80,000 Hours, Alignment Newsletter summaries.
 
 Flags:
-  in_main       headline version: Jev >= cutoff for every source (arXiv 0.8 on prompt v1, everything else 0.65 on
+  in_main       the main dataset: Jev >= cutoff for every source (arXiv 0.8 on prompt v1, everything else 0.65 on
                prompt v3, which also excludes newsletters, roundups, announcements and community posts)
-  in_replication  replication rule (as in Kirchner et al. 2022): AF posts, curated level-0 papers (Kirchner / StampyAI / Shallow Review lists)
+  in_replication  replication rule (as in Kirchner et al. 2022): AF posts, curated-list papers (Kirchner / StampyAI / Shallow Review lists)
                and AN summaries are in automatically; everything else needs Jev >= cutoff
   added_by_classifier    arXiv paper that is only in because of the sweep (not on a curated list)
   short        text <= 500 chars (the 2022 recipe drops these before embedding)
@@ -79,7 +79,7 @@ for l in open("data/raw/lesswrong/posts.jsonl"):
     rows.append({"source": src, "source_id": r["id"], "title": r["title"], "text": text[:3000],
                  "n_chars": len(text), "date": iso(r["date"]), "authors": r["authors"], "url": r["url"],
                  "tags": r["tags"], "karma": r["score"], "classifier_score": lw_s.get(r["id"]), "curated": src == "af"})
-# --- arXiv: sweep + level-0
+# --- arXiv: sweep + curated lists
 ax_s = scores("data/intermediate/scores/arxiv_scores.jsonl")
 for k, v in scores("data/raw/arxiv_curated/dl/classifier_scores.jsonl", "arxiv_id").items():
     ax_s.setdefault(k, v)

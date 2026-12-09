@@ -78,9 +78,6 @@ You need [uv](https://docs.astral.sh/uv/). It installs Python and the packages f
 
 ```bash
 git clone https://github.com/will-lancer/field-overview-2026
-```
-
-```bash
 cd field-overview-2026
 ```
 

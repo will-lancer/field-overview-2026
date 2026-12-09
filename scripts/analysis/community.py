@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Community shifts on the headline corpus: author movement between areas, newcomers, retention, and the
+"""Community shifts on the main dataset: author movement between areas, newcomers, retention, and the
 co-authorship network per era. Authors are alias-merged (data/intermediate/corpus/author_aliases.json); duplicates removed.
 Usage: uv run python scripts/analysis/community.py
 Outputs: data/output/stats/community.json, figures/community/*.png, figures/community_gallery.html."""

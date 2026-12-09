@@ -1,4 +1,4 @@
-"""The nine research areas (k-means k = 9 on Jasper embeddings, headline corpus): one numbering and one colour per area,
+"""The nine research areas (k-means k = 9 on Jasper embeddings, main dataset): one numbering and one colour per area,
 shared by every figure. Numbers and colours match the 3D explorer, the Kirchner figures and the video.
 Each area has its own hue (AREA_COL). Usage: from field_overview.areas import k9, ORD9, NUM, L9, COL, area_name
 """

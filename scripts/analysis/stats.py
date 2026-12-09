@@ -126,7 +126,7 @@ def boot_true(src):
     return point, np.percentile(draws, 2.5, 0), np.percentile(draws, 97.5, 0), draws
 
 
-# observed headline counts (deduped), from the slim union
+# observed main-dataset counts (deduped), from the slim union
 S = [json.loads(l) for l in open("data/intermediate/corpus/embedded_items.jsonl")]
 FD = json.load(open("data/intermediate/corpus/excluded_from_counts.json"))["in_main"]
 order = json.load(open("data/intermediate/embeddings/uids.json"))

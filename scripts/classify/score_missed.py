@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Score the corpus items the overnight sweep missed, with prompt v1: level-0 papers outside the sweep,
+"""Score the corpus items the overnight sweep missed, with prompt v1: curated-list papers outside the sweep,
 and Alignment Newsletter summaries (title + summary text). Writes data/intermediate/scores/{curated_extra,an}_scores.jsonl."""
 import json
 import pathlib

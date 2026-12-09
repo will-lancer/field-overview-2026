@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Interactive 3D map of the headline corpus, coloured by k-means k = 9, with a clickable key.
+"""Interactive 3D map of the main dataset, coloured by k-means k = 9, with a clickable key.
 Usage: uv run python scripts/analysis/explorer3d_k9.py
 Output: figures/explorer_3d_k9.html (self-contained: plotly is inlined, so it works offline).
 Numbers and colours from src/field_overview/areas.py, as in every other figure."""

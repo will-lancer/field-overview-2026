@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Publication curve: how many authors have n headline items, in doubling bins (all years, dated counted items, alias-merged names),
+"""Publication curve: how many authors have n main-dataset items, in doubling bins (all years, dated counted items, alias-merged names),
 as in the Community section (median 1, mean 2.2, SD 4.6). Same item set and name cleaning as scripts/analysis/community.py.
 Usage: uv run python scripts/analysis/publication_curve.py
 Outputs: figures/community/publication_curve.{pdf,png}; prints the stats."""

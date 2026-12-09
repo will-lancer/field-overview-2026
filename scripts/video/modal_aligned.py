@@ -1,8 +1,8 @@
-"""Growth video, step 1: AlignedUMAP in 3D over cumulative half-year slices of the headline corpus (Modal, CPU).
+"""Growth video, step 1: AlignedUMAP in 3D over cumulative half-year slices of the main dataset (Modal, CPU).
 
-Each slice holds every counted headline item published up to that half-year's end (duplicates and post-cutoff items
+Each slice holds every counted main-dataset item published up to that half-year's end (duplicates and post-cutoff items
 excluded); consecutive slices are tied item-to-item, so the map drifts smoothly as the field grows. Inputs are the
-Jasper embeddings reduced to 50 dims by PCA (fit on all headline items). Slices start once they hold min_n items.
+Jasper embeddings reduced to 50 dims by PCA (fit on all main-dataset items). Slices start once they hold min_n items.
 
 Usage:
   uv run modal run scripts/video/modal_aligned.py --frac 0.1   # test

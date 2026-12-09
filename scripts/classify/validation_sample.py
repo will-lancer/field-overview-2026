@@ -5,7 +5,7 @@ Strata (per source arXiv and LW):
   accepted bands [0.9,1], [0.8,0.9), [0.65,0.8): 60 each, half created before 2024 and half from 2024 on
   rejected bands [0.5,0.65), [0.4,0.5), [0.3,0.4), [0.2,0.3), [0.1,0.2): 40 each
   [0,0.1): 40
-Plus blogs and 80k: 30 each (15 >= 0.65, 15 < 0.65), and 60 papers from Kirchner's 2022 level-0 list
+Plus blogs and 80k: 30 each (15 >= 0.65, 15 < 0.65), and 60 papers from Kirchner's 2022 curated list
 that Jev scored < 0.65 (to tell rubric disagreement apart from Jev errors).
 
 Outputs (data/annotations/classifier_check/):
@@ -72,7 +72,7 @@ for src in ("blogs", "80000hours"):
         for i in random.sample(pool, 15):
             picked.append((src, i, sc[i], f"{src}:{tag}", len(pool)))
 
-# Kirchner 2022 level-0 arXiv papers that Jev rejects
+# Kirchner 2022 curated-list arXiv papers that Jev rejects
 kir = set(json.load(open("data/raw/arxiv_curated/dl/s1_s4_ids.json"))["s1"])
 kjs = {}
 for l in open("data/raw/arxiv_curated/dl/classifier_scores.jsonl"):

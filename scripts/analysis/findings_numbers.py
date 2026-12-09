@@ -1,9 +1,9 @@
-"""Headline numbers quoted in the paper: one pass over the headline corpus.
+"""Headline numbers quoted in the paper: one pass over the main dataset.
 
-Headline corpus = in_main minus excluded_from_counts["in_main"] (duplicates, post-cutoff). Areas: k-means k = 9 on Jasper embeddings,
+Main dataset = in_main minus excluded_from_counts["in_main"] (duplicates, post-cutoff). Areas: k-means k = 9 on Jasper embeddings,
 numbered as in the 3D explorer. Authors: src/field_overview/authors.py (aliases and handles
 merged; org bylines and scrape junk dropped), all authors per item. Output: data/output/stats/findings_numbers.json (and a
-readable dump on stdout), data/output/authors_main_dataset.csv (items per author in the headline corpus).
+readable dump on stdout), data/output/authors_main_dataset.csv (items per author in the main dataset).
 Usage: python3 scripts/analysis/findings_numbers.py
 """
 import collections
@@ -97,7 +97,7 @@ OUT["top_per_era"] = {e: per_era[e].most_common(8) for e in ("â‰¤ 2022", "2023â€
 OUT["authors_per_item"] = {v: {"median": statistics.median(x), "mean": round(statistics.mean(x), 2),
                                "single": round(sum(n == 1 for n in x) / len(x), 3), "max": max(x), "n": len(x)}
                            for v, x in nauth.items()}
-# headline author table (the older data/intermediate/corpus/authors.csv is the alias-building table over all scraped rows)
+# main-dataset author table (the older data/intermediate/corpus/authors.csv is the alias-building table over all scraped rows)
 import csv
 yrs_of = collections.defaultdict(list)
 ven_of = collections.defaultdict(collections.Counter)

@@ -5,7 +5,7 @@ For arXiv and LW, the sample is stratified by Jev score band. Each stratum's sha
 weighted by its population size, which gives the estimated number of true positives in every band.
 From those we get precision and recall at each band-edge cutoff, with 95% bootstrap CIs (resampled
 within strata). Also reports precision before 2024 vs from 2024, the blogs/80k checks, and the
-Kirchner level-0 stratum.
+Kirchner curated-list stratum.
 """
 import collections
 import csv

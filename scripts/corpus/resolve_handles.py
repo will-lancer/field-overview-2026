@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Evidence for who is behind each forum handle, from sources the person published themselves.
 
-Step 1 (this script): for every LessWrong / Alignment Forum author in the headline corpus, fetch the public
+Step 1 (this script): for every LessWrong / Alignment Forum author in the main dataset, fetch the public
 LessWrong profile (username, display name, the "full name" field, bio, job title, organisation, links).
 Output: local/author_handles/profiles.jsonl, one line per forum user id. Reruns skip users already fetched.
 Usage: python3 scripts/corpus/resolve_handles.py

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Then vs now: Kirchner's 2022 clusters (our replication, SPECTER, k = 5, items to 2022-03-21) against the 2026
-headline areas (Jasper, k = 9).
-Each 2022 item gets a 2026 area by nearest headline k = 9 centroid in Jasper space (so every 2022 item is placed,
+main-dataset areas (Jasper, k = 9).
+Each 2022 item gets a 2026 area by nearest main-dataset k = 9 centroid in Jasper space (so every 2022 item is placed,
 including ones the 2026 classifier drops). Usage: uv run python scripts/analysis/then_now.py
 Outputs: data/output/stats/then_now.json, figures/then_now/*.png, figures/then_now_gallery.html."""
 import collections
@@ -80,7 +80,7 @@ assert len(RR) == len(R22)
 cent = np.stack([E[JR[k9 == c]].mean(0) for c in range(9)])
 cent /= np.linalg.norm(cent, axis=1, keepdims=True)
 A26 = (E[RR] @ cent.T).argmax(1)
-# sanity: agreement with the actual headline label where the 2022 item is also in the headline corpus
+# sanity: agreement with the actual main-dataset label where the 2022 item is also in the main dataset
 pos = {int(i): j for j, i in enumerate(JR)}
 both = [(a, k9[pos[int(i)]]) for i, a in zip(RR, A26) if int(i) in pos]
 ST["nearest_centroid_agreement"] = round(float(np.mean([a == b for a, b in both])), 3)
@@ -161,7 +161,7 @@ ax2.set_xlabel("2026 publications ÷ 2022 publications (log)")
 figstyle.panel_title(ax2, "How much each area grew")
 ST["growth_multiple"] = {f"{NUM[c]}. {L9[c]}": [int(t), int(n), round(float(m), 1)]
                          for c, t, n, m in zip(ORD9, then, now, mult)}
-# the same multiple with a headline-only base (counted headline items dated to 2022-03-21): the replication set is the
+# the same multiple with a main-dataset-only base (counted main-dataset items dated to 2022-03-21): the replication set is the
 # broader 2022 replication dataset, so this base is smaller and the multiples larger
 d22 = np.array([(S[i].get("date") or "9999") <= "2022-03-21" for i in JR])
 then_h = np.array([((k9 == c) & CNT & d22).sum() for c in ORD9])

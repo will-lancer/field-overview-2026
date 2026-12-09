@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Robustness of the headline numbers to the classifier cutoffs.
 
-Recomputes the paper's main numbers on the headline corpus with stricter Jev cutoffs: the arXiv cutoff alone, the
+Recomputes the paper's main numbers on the main dataset with stricter Jev cutoffs: the arXiv cutoff alone, the
 cutoff for everything else alone, and both together. Areas are the k = 9 areas of the paper (not re-clustered).
 Only stricter cutoffs are swept, because items below the paper's cutoffs (0.8 arXiv, 0.65 everything else) were
 never embedded. Output: data/output/stats/cutoff_sweep.json and a table on stdout.
@@ -27,7 +27,7 @@ J = [r for r in S if r.get("in_main")]
 assert len(J) == len(KM)
 for r, a in zip(J, KM):
     r["area"] = LAB[str(a)]["label"]
-H = [r for r in J if r["uid"] not in EXC and r.get("year")]  # dated headline items
+H = [r for r in J if r["uid"] not in EXC and r.get("year")]  # dated main-dataset items
 
 
 def numbers(R):

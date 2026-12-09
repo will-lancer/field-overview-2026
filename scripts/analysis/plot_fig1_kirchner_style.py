@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Kirchner 2022 Figure 1, redrawn closely in their layout on the 2026 headline corpus:
+"""Kirchner 2022 Figure 1, redrawn closely in their layout on the 2026 main dataset:
 (a) items per year by source, (b) items per researcher (log y, overflow bar + names inset),
 (c) researchers per item by source (log y, overflow bar + largest author lists).
 Reuses the data loading of plots_kirchner.py. Output: figures/kirchner_k9/fig1_kstyle.{pdf,png}.

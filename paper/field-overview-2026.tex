@@ -311,8 +311,9 @@ analysis (Figs.~\ref{fig:K2} and~\ref{fig:M1}).
     most other areas of AI safety, whose express goal is to make the models more aligned. Control is
     obtained through external controls, like guardrails~\citep{Inan:2023},
     monitors~\citep{Baker:2025}, sandboxes~\citep{Ruan:2023}, and sandbagging
-    evals~\citep{vanderWeij:2024} and sabotage~\citep{Benton:2024}. Research in AI control is
-    mostly published on the arXiv ($87\%$).
+    evals~\citep{vanderWeij:2024} and sabotage~\citep{Benton:2024}. This area also includes agent
+    security, which is concerned with protecting AI agents from outside attacks like prompt
+    injections. Research in AI control is mostly published on the arXiv ($87\%$).
     \item \textbf{Agent foundations \& decision theory}. Agent foundations and decision theory were
     historically synonymous with AI safety, as most of the original work in AI safety was agent
     foundations and decision theory work. These subjects are primarily concerned with the
@@ -381,7 +382,7 @@ authors comprising sizable fractions of the output of a given subject (Table~\re
 prolific interpretability researcher, Neel Nanda, comprises $5.3\%$ of all publications in mech
 interp, and Paul Christiano composes $2.3\%$ of alignment problem \& research agendas publications. 
 Restricting to 2025--2026, we can see that Neel Nanda is the most prolific AI safety researcher, 
-publishing a whopping $65$ times in $23$ months---a rate of one paper every $1.5$ weeks (with this rate going to one paper every $1.4$
+publishing a whopping $65$ times in $23$ months---a rate of one publication every $1.5$ weeks (with this rate going to one publication every $1.4$
 weeks in 2026 so far). Overall, $65\%$ of researchers have one publication, $92\%$ have fewer than five
 publications, and only $29$ have $\geq 60$.
 
@@ -454,7 +455,8 @@ in 2022 to $5.5\%$ in 2026---it outgrew standard ML work by around $13\times$. F
 \textbf{one of the most interesting statistics of all}: the doubling time of
 the number of arXiv safety papers is $1.01$ years, and the doubling time
 of AI safety LessWrong and Alignment Forum posts is $2.31$ years (Fig.~\ref{fig:S1}).
-The doubling time of AI safety on LessWrong alone is $1.38$ years.
+The doubling time of AI safety on LessWrong alone is $1.38$ years. These doubling times are computed
+from 2020 to 2025, with publication counts corrected for classifier error.
 
 \begin{figure*}[!tp]
   \centering
@@ -610,9 +612,9 @@ in this paper. More specifically, we did the following.
     \item \textbf{Analyze the corpus.}
     \begin{enumerate}
         \item \textbf{Embed the publications as vectors using Jasper.} The Jasper
-        embedder~\citep{Zhang:2024} takes in the string ``title [SEP] abstract'' for papers
-        (``title [SEP] first $3{,}000$ characters'' for everything else), where [SEP] is a special
-        separation token, and embeds it as a vector in a $2{,}048$-dimensional space. This embedder is the best small-model embedder we found, 
+        embedder~\citep{Zhang:2024} takes in the title, a blank line, and the abstract for papers
+        (the title, a blank line, and the first $3{,}000$ characters for everything else), and
+        embeds it as a vector in a $2{,}048$-dimensional space. This embedder is the best small-model embedder we found, 
         as shown in Sec.~\ref{ssec:verification}.
         \item \textbf{Cluster the data using $k$-means.} We used the $k$-means procedure to
         cluster the data ($10$ runs with independent seeds). We swept $k = 2, \ldots, 30$ to 

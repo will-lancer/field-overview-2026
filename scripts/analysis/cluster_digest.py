@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Per-cluster digest for labelling (headline Jev-only corpus, Jasper embeddings).
+"""Per-cluster digest for labelling (main dataset, Jasper embeddings).
 Usage: cluster_digest.py            -> k-means k = 5 and 9 (data/intermediate/embeddings/kmeans_labels_jasper.json)
        cluster_digest.py hdbscan_mcs150 -> that HDBSCAN run (data/intermediate/embeddings/maps_main_jasper.json); noise (-1) skipped
 For each cluster: size, source mix, median year, c-TF-IDF keywords (title + text), the 15 titles closest to the

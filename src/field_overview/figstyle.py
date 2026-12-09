@@ -62,6 +62,13 @@ def text_on(hexcol):
     return INK if 0.2126 * r + 0.7152 * g + 0.0722 * b > 0.5 else "white"
 
 
+def font_file():
+    """Path of a serif font file, for tools that need a file instead of a font name (the word cloud):
+    Baskerville if it is in local/fonts/, otherwise the serif font that comes with matplotlib."""
+    f = FONTS / "Baskerville.ttf"
+    return str(f) if f.exists() else font_manager.findfont("DejaVu Serif")
+
+
 def _register_fonts():
     for f in FONTS.glob("Baskerville*.ttf"):
         font_manager.fontManager.addfont(str(f))

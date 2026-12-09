@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Highlight figures for the findings the paper leads with, on the headline corpus
+"""Highlight figures for the findings the paper leads with, on the main dataset
 (in_main minus excluded_from_counts: 23,881 counted items). Areas: k-means k = 9, numbered and coloured as in the 3D explorer
 and the Kirchner gallery. Authors: src/field_overview/authors.py.
   h1 leaders then and now       h2 largest area each year       h3 year-over-year growth and arXiv share
@@ -202,7 +202,7 @@ save(fig, "h3_growth_yoy", "Year-over-year growth, and the move to arXiv",
      "blogs, 80,000 Hours, Alignment Newsletter); ×-labels: the whole field's growth on the previous year. The field roughly doubled from 2021 to 2022 and again from 2025 to 2026 (with only 11 months "
      "of 2026). arXiv went from 12% of items in 2022 to 73% in 2026. Right: arXiv's share of each year's items. " + LAST + " Undated items (44) are not shown.")
 
-# ---------------------------------------------------------------- h4 growth multiples 2022 -> 2026 (headline base)
+# ---------------------------------------------------------------- h4 growth multiples 2022 -> 2026 (main-dataset base)
 TN = json.load(open("data/output/stats/then_now.json"))
 gm = TN["growth_multiple_headline_base"]
 rows = sorted(gm.items(), key=lambda kv: -kv[1][2])

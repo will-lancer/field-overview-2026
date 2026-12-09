@@ -69,7 +69,7 @@ def n(sub, cond):
     return sum(1 for h in hits if sub in h["sub"] and cond(h))
 
 
-# order subfields by headline count
+# order subfields by main-dataset count
 SUBS.sort(key=lambda s: -n(s, lambda h: h["uid"] in idx))
 
 # ---------------------------------------------------------------- T1. funnel: mentioned vs kept by the filter

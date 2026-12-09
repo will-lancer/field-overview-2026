@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Kirchner et al. 2022's figures and tables, redrawn on the 2026 data (headline Jev-only corpus, Jasper, k-means
+"""Kirchner et al. 2022's figures and tables, redrawn on the 2026 data (main dataset, Jasper, k-means
 k = 9, the areas used throughout). The schematics (Fig 2a, 4a, 4c) are left out: they would look the same on any data.
 Usage:
   uv run python scripts/analysis/plots_kirchner.py
@@ -432,7 +432,7 @@ for ax, c in zip(np.ravel(axs), ORD):
     text = " ".join(titles[c]).lower()
     wc = WordCloud(width=600, height=520, background_color="white", stopwords=set(WordCloud().stopwords) | rm,
                    color_func=lambda *a, col=COL[c], **k: col, max_words=80, collocations=False,
-                   font_path=str(figstyle.FONTS / "Baskerville.ttf"), prefer_horizontal=0.95, random_state=0).generate(text)
+                   font_path=figstyle.font_file(), prefer_horizontal=0.95, random_state=0).generate(text)
     ax.imshow(wc, interpolation="bilinear")
     strip(ax)
     figstyle.panel_title(ax, f"clu. {NUM[c]}: {LK[c]}")

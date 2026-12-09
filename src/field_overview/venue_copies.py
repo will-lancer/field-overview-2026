@@ -5,7 +5,7 @@ Research counts (growth, areas, authors' output, Gini) count each piece of work 
 and on a blog or forum, the copy is dropped (exact title match in build_corpus.py, priority arxiv > af > lw > blog >
 80k > an; same-author write-ups in exclude_from_counts.py). But "where does work appear" should count every venue it appears
 on, so the venue figures add the copies back:
-  - fuzzy copies: in the headline embedding (so they have their own area), excluded from counts by excluded_from_counts.json;
+  - fuzzy copies: in the main-dataset embedding (so they have their own area), excluded from counts by excluded_from_counts.json;
   - exact copies: not embedded; they take the area of the item they duplicate (dup_of).
 Alignment Newsletter summaries are not counted as copies: they summarise other people's work rather than being a
 place the authors published it. Items dated after the 2026-11-30 cutoff stay out.
@@ -52,12 +52,12 @@ def _load():
 
 
 def exact_copies():
-    """Exact-title copies (not embedded): dicts with uid, source, date, year, authors, title, dup_of (a headline uid)."""
+    """Exact-title copies (not embedded): dicts with uid, source, date, year, authors, title, dup_of (a main-dataset uid)."""
     return _load()["exact"]
 
 
 def fuzzy_copy_uids():
-    """Headline (embedded) items that are same-author write-ups of an arXiv paper: on the map, not in research counts."""
+    """Main-dataset (embedded) items that are same-author write-ups of an arXiv paper: on the map, not in research counts."""
     return set(_load()["fuzzy"])
 
 

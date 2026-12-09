@@ -2,7 +2,7 @@
 """Author IDs for the corpus's arXiv papers, from Semantic Scholar, so that different people with the same name
 are not counted as one author.
 
-For every arXiv item in the headline corpus, asks the Semantic Scholar batch API for the paper's authors: each
+For every arXiv item in the main dataset, asks the Semantic Scholar batch API for the paper's authors: each
 comes with an authorId that Semantic Scholar has already disambiguated (two people called "Yang Liu" get two IDs).
 Output: data/intermediate/corpus/arxiv_author_ids.jsonl, one line per paper: {"uid", "authors": [{"authorId", "name"}, ...]}
 (authors null if Semantic Scholar does not know the paper). Reruns skip papers already fetched.

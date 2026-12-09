@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""All analysis figures for the headline (Jev-only) corpus, plus the 2022 replication. One command regenerates all.
+"""All analysis figures for the main dataset, plus the 2022 replication. One command regenerates all.
 Usage: uv run python scripts/analysis/plots.py
 Inputs: data/intermediate/embeddings/embed_input.jsonl.gz (row order), data/intermediate/corpus/corpus.jsonl, data/intermediate/embeddings/{kmeans_labels_jasper,
 maps_main_jasper,maps_replication2022_specter}.json, data/annotations/area_names.json, data/intermediate/embeddings/kmeans_sweep.csv.

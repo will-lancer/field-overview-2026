@@ -3,7 +3,7 @@
 
 - Positions are interpolated (smoothstep) between half-year slices; each slice is Procrustes-aligned to the one before,
   so the cloud never jumps. Items appear on their publication date, flash in a stronger version of their area colour for ~0.4 s, then settle to their
-  area colour (k = 9 headline areas, same colours and numbers as the 3D explorer).
+  area colour (k = 9 main-dataset areas, same colours and numbers as the 3D explorer).
 - Before the first slice (too few items for UMAP), items appear in their first-slice positions.
 - Time is uneven: up to 2021 in ~3.5 s, 2021 to the cutoff in ~9.5 s, then one full 360-degree orbit (12 s). Night look: glowing points on a deep-blue sky.
 - Camera: perspective, slow orbit (~110 degrees) with rising elevation; it pulls back as the field grows, framing the
@@ -70,7 +70,7 @@ _, _, Vt = np.linalg.svd(P[-1] - cF, full_matrices=False)
 Rot = np.stack([Vt[0], Vt[2], Vt[1]], 1)
 P = [(p_ - cF) @ Rot for p_ in P]
 
-# colours: headline k = 9 areas, numbered as in the explorer
+# colours: main-dataset k = 9 areas, numbered as in the explorer
 S = [json.loads(l) for l in open("data/intermediate/corpus/embedded_items.jsonl")]
 J = [r["uid"] for r in S if r.get("in_main")]
 KM = json.load(open("data/intermediate/embeddings/kmeans_labels_jasper.json"))["in_main"]
