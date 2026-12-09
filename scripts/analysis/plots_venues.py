@@ -138,7 +138,7 @@ save(fig, "v2_rate_by_venue_facets", "Publish rate by venue (own scales)",
 T = json.loads(TOT.read_text())
 fig, ax = plt.subplots(figsize=(10, 4))
 for s, g in (("af", "Alignment Forum"), ("lw", "LessWrong")):
-    num = per_month(ven == g)
+    num = per_month(ven_v == g, month_v)  # every post on the forum that passes the filter, copies of papers included
     den = np.array([T.get(f"{s}|{m}", 0) for m in MONTHS], float)
     den = np.convolve(den, np.ones(3) / 3, mode="same")
     ok = (den >= 5) & (mx >= (2018.5 if s == "af" else 2014))  # AF launched mid-2018; earlier posts are imports

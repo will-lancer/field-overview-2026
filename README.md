@@ -23,7 +23,7 @@ an algorithm group them by topic, and counted. It is an update of Kirchner et al
 1. **The field is growing very fast.** The number of publications grows by about 61% per year, and 37% of all AI safety work was published in 2026 alone.
 2. **The field became empirical.** Up to 2022 it was mostly agent foundations and arguments about AI risk. In 2026, 78% of publications are empirical work such as LLM evaluations, jailbreak defenses and mechanistic interpretability.
 3. **Almost everyone is new.** 83% of the authors who published in 2025–2026 had never published in AI safety before.
-4. **The field moved to the arXiv.** In 2022, 84% of publications were forum posts. In 2026, 70% are arXiv papers.
+4. **The field moved to the arXiv.** In 2022, 85% of publications were forum posts. In 2026, 70% are arXiv papers.
 
 ## The dataset in one file
 
@@ -33,7 +33,7 @@ an algorithm group them by topic, and counted. It is an update of Kirchner et al
 | Column | Meaning |
 | --- | --- |
 | `id` | Our identifier: the source, then the source's own ID (for example `arxiv:2412.14093`). |
-| `source` | Where it was published: arXiv, LessWrong, Alignment Forum, Blog, 80,000 Hours or Alignment Newsletter. A post that is on both the Alignment Forum and LessWrong is listed as Alignment Forum. |
+| `source` | Where it was published: arXiv, LessWrong, Alignment Forum, Blog, 80,000 Hours or Alignment Newsletter. A post that is on both the Alignment Forum and LessWrong is listed as Alignment Forum. A work that is on several sites (a paper and its forum or blog post) has one row, under the first of arXiv, Alignment Forum, LessWrong, blog. The paper's venue percentages count such a work on every site it is on; those numbers are in `on_every_venue` in `data/output/stats/findings_numbers.json`. |
 | `title` | Title of the paper or post. |
 | `authors` | Author names, separated by `; `. Forum usernames are replaced by real names where we could match them. Empty for 716 publications, mostly blog posts with no byline. |
 | `date` | Publication date (`YYYY-MM-DD`). Empty for 42 publications with no date. |

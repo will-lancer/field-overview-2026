@@ -4,6 +4,9 @@ Main dataset = in_main minus excluded_from_counts["in_main"] (duplicates, post-c
 numbered as in the 3D explorer. Authors: src/field_overview/authors.py (aliases and handles
 merged; org bylines and scrape junk dropped), all authors per item. Output: data/output/stats/findings_numbers.json (and a
 readable dump on stdout), data/output/authors_main_dataset.csv (items per author in the main dataset).
+Venue percentages come in two kinds. by_venue, venue_mix_per_area and area_mix_per_venue count each work once, under the
+one venue it is listed under in the dataset. on_every_venue counts a work on every venue it appears on (a paper and its
+forum or blog post are one work, on two venues); the paper quotes these, and the venue figures count the same way.
 Usage: python3 scripts/analysis/findings_numbers.py
 """
 import collections
@@ -14,7 +17,8 @@ import statistics
 from field_overview.data import need
 
 need("data/intermediate/corpus/embedded_items.jsonl", "data/intermediate/corpus/excluded_from_counts.json",
-     "data/intermediate/embeddings/kmeans_labels_jasper.json", "data/annotations/area_names.json")
+     "data/intermediate/embeddings/kmeans_labels_jasper.json", "data/annotations/area_names.json",
+     "data/intermediate/corpus/venue_month_totals.json")
 
 S = [json.loads(l) for l in open("data/intermediate/corpus/embedded_items.jsonl")]
 EXC = set(json.load(open("data/intermediate/corpus/excluded_from_counts.json"))["in_main"])
@@ -113,6 +117,77 @@ with open("data/output/authors_main_dataset.csv", "w", newline="") as f:
         y = yrs_of[x]
         w.writerow([x, n, min(y) if y else "", max(y) if y else "",
                     "; ".join(f"{v} {k}" for v, k in ven_of[x].most_common())])
+# ---- venues, counting a work on every venue it appears on (the paper's venue percentages; the venue figures count the same way)
+# A work is one counted item. Its venues are its own and those of its copies: the items left out of the counts as a copy of it
+# on another venue, and the exact-title copies dropped in build_corpus.py (src/field_overview/venue_copies.py). Alignment
+# Newsletter summaries are never copies. Shares are over works, so the shares of the venues can add up to more than 1.
+from field_overview.venue_copies import NOT_A_COPY, exact_copies  # noqa: E402
+
+WHY = json.load(open("data/intermediate/corpus/excluded_from_counts.json"))["in_main"]
+ITEM = {r["uid"]: r for r in J}
+FUZZY = [ITEM[u] for u, why in WHY.items() if why not in NOT_A_COPY and ITEM[u]["source"] != "an"]  # copies that are on the map
+EXACT = [r for r in exact_copies() if r["dup_of"] in ITEM]                                           # copies that are not
+
+
+def work_of(u):
+    """The counted item that the item u is a copy of (None when there is none)."""
+    seen = set()
+    while u in WHY:
+        if WHY[u] in NOT_A_COPY or u in seen:
+            return None
+        seen.add(u)
+        u = WHY[u]
+    return u if u in ITEM else None
+
+
+on = {r["uid"]: {VEN[r["source"]]} for r, _, _ in H}
+for r, w in [(r, work_of(r["uid"])) for r in FUZZY] + [(r, work_of(r["dup_of"])) for r in EXACT]:
+    if w:
+        on[w].add(VEN[r["source"]])
+WORKS = [(r["uid"], r["year"] or 0, NAME9[a]) for r, a, _ in H]
+FORUMS = {"LessWrong", "Alignment Forum"}
+
+
+def venue_shares(works):
+    """Share of these works that appear on each venue."""
+    n = max(len(works), 1)
+    out = {v: round(sum(v in on[u] for u in works) / n, 4) for v in VEN.values()}
+    out["LessWrong or Alignment Forum"] = round(sum(bool(on[u] & FORUMS) for u in works) / n, 4)
+    out["arXiv or LessWrong"] = round(sum(bool(on[u] & {"arXiv", "LessWrong"}) for u in works) / n, 4)
+    return out
+
+
+def area_mix(works):
+    """Share of these works in each area."""
+    c = collections.Counter(a for u, _, a in WORKS if u in works)
+    return {k: round(n / len(works), 4) for k, n in c.most_common()}
+
+
+def pick(test):
+    return {u for u, y, a in WORKS if test(u, y, a)}
+
+
+AF9 = NAME9[ORD9[8]]  # agent foundations
+# posts on LessWrong or the Alignment Forum that are AI safety (copies included, by their own date), over all posts there
+safe, site = collections.Counter(), collections.Counter()
+for r in [r for r, _, _ in H] + FUZZY + EXACT:
+    if r["source"] in ("lw", "af"):
+        safe[r["year"] or 0] += 1
+for key, n in json.load(open("data/intermediate/corpus/venue_month_totals.json")).items():
+    if key.split("|")[0] in ("lw", "af"):
+        site[int(key.split("|")[1][:4])] += n
+OUT["on_every_venue"] = {
+    "works_on_several_venues": sum(len(v) > 1 for v in on.values()),
+    "all": venue_shares(pick(lambda u, y, a: True)),
+    "by_year": {y: venue_shares(pick(lambda u, yy, a, y=y: yy == y)) for y in yrs},
+    "2025–26": venue_shares(pick(lambda u, y, a: y in (2025, 2026))),
+    "per_area": {k: venue_shares(pick(lambda u, y, a, k=k: a == k)) for k in OUT["area9"]},
+    "area_mix_per_venue": {v: area_mix(pick(lambda u, y, a, v=v: v in on[u])) for v in ("arXiv", "LessWrong", "Alignment Forum", "Blogs & orgs")},
+    "lesswrong_area_mix_by_era": {e: area_mix(pick(lambda u, y, a, e=e: "LessWrong" in on[u] and era(y) == e)) for e in ("≤ 2022", "2025–26")},
+    "agent_foundations_by_era": {e: venue_shares(pick(lambda u, y, a, e=e: a == AF9 and era(y) == e)) for e in ("≤ 2022", "2025–26")},
+    "ai_safety_share_of_forum_posts": {"2019–21": round(sum(safe[y] for y in (2019, 2020, 2021)) / sum(site[y] for y in (2019, 2020, 2021)), 4),
+                                       **{str(y): round(safe[y] / site[y], 4) for y in range(2019, 2027)}},
+}
 OUT["undated_note"] = ("items without a date are counted in totals, venue and area shares and author counts, but in no "
                        "year or era")
 json.dump(OUT, open("data/output/stats/findings_numbers.json", "w"), indent=1, ensure_ascii=False)

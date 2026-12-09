@@ -36,7 +36,7 @@ the only file most people need.
 | Column | Meaning |
 | --- | --- |
 | `id` | Our identifier: the source, then the source's own ID (for example `af:i3BTagvt3HbPMx6PN`). |
-| `source` | Where it was published: arXiv, LessWrong, Alignment Forum, Blog, 80,000 Hours or Alignment Newsletter. A post that is on both the Alignment Forum and LessWrong is listed as Alignment Forum. |
+| `source` | Where it was published: arXiv, LessWrong, Alignment Forum, Blog, 80,000 Hours or Alignment Newsletter. A post that is on both the Alignment Forum and LessWrong is listed as Alignment Forum. A work that is on several sites (a paper and its forum or blog post) has one row, under the first of arXiv, Alignment Forum, LessWrong, blog. The paper's venue percentages count such a work on every site it is on; those numbers are in `on_every_venue` in `output/stats/findings_numbers.json`. |
 | `title` | Title of the paper or post. |
 | `authors` | Author names, separated by `; `. Forum usernames are replaced by real names where we could match them. Empty for 716 publications, mostly blog posts with no byline. |
 | `date` | Publication date (`YYYY-MM-DD`). Empty for 42 publications with no date. |
