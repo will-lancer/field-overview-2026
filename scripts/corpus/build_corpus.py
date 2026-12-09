@@ -13,10 +13,12 @@ Flags:
   short        text <= 500 chars (the 2022 recipe drops these before embedding)
 Cross-source duplicates (same normalized title, >= 4 words, or an AN summary pointing at an arXiv id) keep one
 canonical item per version, preferring arxiv > af > lw > blog > 80k > an; the others get dup_of and are not counted.
+Titles listed in data/annotations/title_fixes.csv are corrected at the end, after the duplicate check.
 
 Outputs: data/intermediate/corpus/corpus.jsonl, data/intermediate/corpus/meta.json
 """
 import collections
+import csv
 import datetime as dt
 import json
 import pathlib
@@ -181,6 +183,13 @@ for g in groups.values():
             r[flag] = False
             r.setdefault("dup_of", kept[0]["uid"])
             n_dup[flag] += 1
+
+# --- titles corrected by hand: on these pages the scraper took the name of the site instead of the title of the post.
+# This comes after the duplicate check on purpose. The clusters and maps were computed on the items of each dataset,
+# so a corrected title must not change which items are in it.
+fixes = {r["uid"]: r["title"] for r in csv.DictReader(open("data/annotations/title_fixes.csv"))}
+for r in rows:
+    r["title"] = fixes.get(r["uid"], r["title"])
 
 with open(OUT / "corpus.jsonl", "w") as f:
     for r in rows:

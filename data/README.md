@@ -120,6 +120,7 @@ These files are small. They are also in the GitHub repository, because the scrip
 | `landmark_papers.csv` | 20 well-known alignment works, to test whether the method finds them. See "The landmark papers" below. |
 | `author_handles_map.csv` | Forum usernames and the real names behind them, written by hand (76 authors). |
 | `author_handles_resolved.csv` | 1,570 forum usernames, each with a status (`confirmed`, `probable`, `pseudonym`, `unknown`), and for the confirmed ones the real name and the evidence for it. Only names the person gives publicly themselves count as confirmed. |
+| `title_fixes.csv` | The right titles of 33 blog posts (ARC and Goodfire) for which the scraper took the name of the site instead. `build_corpus.py` applies them. The embeddings of these posts were made with the scraped title. |
 | `classifier_check/` | The check of the classifier, described next. |
 
 `classifier_check/` holds a sample of 960 scraped items that were labeled "AI safety research" or not, without
@@ -156,7 +157,7 @@ showing the labeler the classifier's score:
 | `corpus.jsonl` | 560,699 | Every scraped item, before filtering, with its text. The columns are listed below. |
 | `meta.json` | | When the corpus was built, the cutoffs, and the number of items per source in each version. |
 | `embedded_items.jsonl` | 30,079 | Every item that has an embedding, without its text. Row *i* is row *i* of the embeddings. `in_main` and `in_replication` say which dataset an item is in; 2,144 items are in neither, because they were embedded before the final filter dropped them. |
-| `main_items.jsonl` | 24,197 | A smaller copy of the main dataset (ID, source, date, title), made for the venue figures. |
+| `main_items.jsonl` | 24,197 | A smaller copy of the main dataset (ID, source, date, title), made for the venue figures by `make_main_items.py`. |
 | `duplicate_candidates.jsonl` | 805 | Forum and blog posts that may be a write-up of an arXiv paper in the dataset: similar text, a shared author and close dates. |
 | `excluded_from_counts.json` | | The items that are left out of every count: the duplicates among those candidates, and items published after November 30, 2026. The main dataset has 24,197 items, and 23,881 are counted. |
 | `replication_mask.json` | | Which rows of `embedded_items.jsonl` are in the replication of the 2022 paper (items up to March 21, 2022). |

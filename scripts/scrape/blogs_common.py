@@ -222,7 +222,11 @@ def page_meta(soup):
     """title, date, authors from a page's metadata."""
     title = meta(soup, "og:title", "twitter:title") or (soup.title.string.strip() if soup.title and soup.title.string else None)
     h1 = soup.find("h1")
-    if h1 and h1.get_text(strip=True):
+    paper_title = meta(soup, "citation_title")  # a paper's page (e.g. a link that redirects to arXiv): this is the title
+    if paper_title:
+        title = paper_title
+    elif h1 and h1.get_text(strip=True) and h1.get_text(" ", strip=True) != meta(soup, "og:site_name"):
+        # the first h1 is usually the title of the post, but on some sites it is the name of the site
         title = h1.get_text(" ", strip=True) if not title or len(h1.get_text(strip=True)) > 3 else title
     date = meta(soup, "article:published_time", "datePublished", "date", "og:article:published_time", "citation_publication_date", "citation_date", "dc.date")
     authors = []

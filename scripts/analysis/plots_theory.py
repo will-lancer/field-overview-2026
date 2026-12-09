@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Theoretical alignment beyond agent foundations: where SLT, computational mechanics, natural abstractions, etc. sit.
 Usage: uv run python scripts/analysis/plots_theory.py
-Inputs: data/intermediate/corpus/theory_hits.jsonl (scripts/corpus/theory_extract.py), data/intermediate/corpus/main_items.jsonl (plots_venues.py),
+Inputs: data/intermediate/corpus/theory_hits.jsonl (scripts/corpus/theory_extract.py), data/intermediate/corpus/main_items.jsonl (scripts/corpus/make_main_items.py),
 maps/k-means/labels as in scripts/analysis/plots.py. Output: figures/theory/*.png, figures/theory_gallery.html."""
 import collections
 import gzip

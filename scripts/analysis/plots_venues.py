@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Venue figures: publish rate per venue, and which research goes where.
 Usage: uv run python scripts/analysis/plots_venues.py
-Inputs: as scripts/analysis/plots.py. First run builds data/intermediate/corpus/main_items.jsonl and data/intermediate/corpus/venue_month_totals.json
-(one pass over the 1 GB corpus); later runs reuse them.
+Inputs: as scripts/analysis/plots.py, and data/intermediate/corpus/main_items.jsonl and venue_month_totals.json
+(scripts/corpus/make_main_items.py).
 Output: figures/venues/*.png and figures/venues_gallery.html."""
 import collections
 import gzip
@@ -45,18 +45,8 @@ def save(fig, name, title, caption):
     print("wrote", name)
 
 
-# ---------------------------------------------------------------- data (slim cache)
+# ---------------------------------------------------------------- data
 SLIM, TOT = pathlib.Path("data/intermediate/corpus/main_items.jsonl"), pathlib.Path("data/intermediate/corpus/venue_month_totals.json")
-if not SLIM.exists() or not TOT.exists():
-    tot = collections.Counter()
-    with open(SLIM, "w") as f:
-        for l in open("data/intermediate/corpus/corpus.jsonl"):
-            r = json.loads(l)
-            if r["source"] in ("lw", "af") and not r.get("short") and r.get("date"):
-                tot[f'{r["source"]}|{r["date"][:7]}'] += 1
-            if r["in_main"]:
-                f.write(json.dumps({k: r.get(k) for k in ("uid", "source", "date", "year", "title")}) + "\n")
-    TOT.write_text(json.dumps(tot))
 rows = {r["uid"]: r for r in map(json.loads, open(SLIM))}
 order = [json.loads(l)["uid"] for l in gzip.open("data/intermediate/embeddings/embed_input.jsonl.gz", "rt")]
 J = [u for u in order if u in rows]
