@@ -35,9 +35,9 @@ an algorithm group them by topic, and counted. It is an update of Kirchner et al
 | `id` | Our identifier: the source, then the source's own ID (for example `arxiv:2412.14093`). |
 | `source` | Where it was published: arXiv, LessWrong, Alignment Forum, Blog, 80,000 Hours or Alignment Newsletter. A post that is on both the Alignment Forum and LessWrong is listed as Alignment Forum. |
 | `title` | Title of the paper or post. |
-| `authors` | Author names, separated by `; `. Forum usernames are replaced by real names where we could match them. |
+| `authors` | Author names, separated by `; `. Forum usernames are replaced by real names where we could match them. Empty for 738 publications, mostly blog posts with no byline. |
 | `date` | Publication date (`YYYY-MM-DD`). Empty for 44 publications with no date. |
-| `url` | Link to the publication. |
+| `url` | Link to the publication. Empty for 13 Alignment Newsletter summaries. |
 | `classifier_score` | The classifier's score between 0 and 1 that this is AI safety research. Everything in the file passed the cutoff (0.8 for the arXiv, 0.65 for the rest). |
 | `area` | Research area, 1 to 9, from k-means. The numbers match the paper. |
 | `area_name` | Name of the area, for example "Mechanistic interpretability". |
@@ -77,9 +77,11 @@ The paper's Methods section explains each step, why we chose nine areas, and how
 You need [uv](https://docs.astral.sh/uv/). It installs Python and the packages for you.
 
 ```bash
-git clone https://github.com/will-lancer/field-overview-2026
+git clone --depth 1 https://github.com/will-lancer/field-overview-2026
 cd field-overview-2026
 ```
+
+`--depth 1` leaves out the history, which is five times larger than the files.
 
 To redraw one group of figures:
 

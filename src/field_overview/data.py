@@ -35,7 +35,9 @@ FOLDERS = ("data/raw/lesswrong", "data/raw/alignmentforum", "data/raw/arxiv_swee
 
 def _there(path):
     p = ROOT / path
-    return (p.is_dir() and any(p.iterdir())) if path.endswith("/") else p.exists()
+    if path.endswith("/"):  # a folder: there when it holds at least one file (need() creates empty sub-folders itself)
+        return p.is_dir() and any(f.is_file() for f in p.rglob("*"))
+    return p.exists()
 
 
 def _download(path):

@@ -25,6 +25,12 @@ VOLS = {"/vol": vol, "/root/.cache/huggingface": hf}
 LOCAL_IN = pathlib.Path("data/intermediate/embeddings/embed_input.jsonl.gz")
 LOCAL_OUT = pathlib.Path("data/intermediate/embeddings")
 
+# The model versions (Hugging Face commits) the published embeddings were made with, on 2026-12-03.
+REV = {"infgrad/Jasper-Token-Compression-600M": "e1373068c35fba2a37568da4eb4105377e17eae9",
+       "allenai/specter": "81cbfb43d4fc2e728d5b4201ce14987db8d0854c",
+       "allenai/specter2_base": "3447645e1def9117997203454fa4495937bfbd83"}
+# (the SPECTER2 adapter, allenai/specter2, was at commit 2081559630a80fc5851d8f798a05ba81e9468089)
+
 st_image = modal.Image.debian_slim(python_version="3.12").pip_install(
     "torch==2.6.0", "transformers>=4.51,<5", "sentence-transformers>=4.1", "accelerate", "numpy")
 ad_image = modal.Image.debian_slim(python_version="3.12").pip_install("torch==2.6.0", "adapters", "numpy")
@@ -71,7 +77,8 @@ def embed_specter(start=0):
     """2022 replication model: title [SEP] text, CLS token, 512 tokens. start > 0: embed only rows[start:] and append."""
     from transformers import AutoModel, AutoTokenizer
     vol.reload()
-    _cls_embed(AutoTokenizer.from_pretrained("allenai/specter"), AutoModel.from_pretrained("allenai/specter"),
+    name = "allenai/specter"
+    _cls_embed(AutoTokenizer.from_pretrained(name, revision=REV[name]), AutoModel.from_pretrained(name, revision=REV[name]),
                _rows()[start:], "specter", start)
 
 
@@ -80,8 +87,9 @@ def embed_specter2():
     """SPECTER2 base + proximity adapter (the card's recommended setup for paper similarity / clustering)."""
     from adapters import AutoAdapterModel
     from transformers import AutoTokenizer
-    tok = AutoTokenizer.from_pretrained("allenai/specter2_base")
-    model = AutoAdapterModel.from_pretrained("allenai/specter2_base")
+    name = "allenai/specter2_base"
+    tok = AutoTokenizer.from_pretrained(name, revision=REV[name])
+    model = AutoAdapterModel.from_pretrained(name, revision=REV[name])
     model.load_adapter("allenai/specter2", source="hf", load_as="specter2", set_active=True)
     _cls_embed(tok, model, _rows(), "specter2")
 
@@ -91,7 +99,8 @@ def embed_jasper(start=0):
     """Jasper-Token-Compression-600M: documents without a prompt, compression_ratio 0.8, up to 1024 tokens."""
     import torch
     from sentence_transformers import SentenceTransformer
-    m = SentenceTransformer("infgrad/Jasper-Token-Compression-600M", trust_remote_code=True, device="cuda",
+    name = "infgrad/Jasper-Token-Compression-600M"
+    m = SentenceTransformer(name, revision=REV[name], trust_remote_code=True, device="cuda",
                             model_kwargs={"torch_dtype": torch.bfloat16, "attn_implementation": "sdpa",
                                           "trust_remote_code": True},
                             tokenizer_kwargs={"padding_side": "left"})

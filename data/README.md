@@ -38,9 +38,9 @@ the only file most people need.
 | `id` | Our identifier: the source, then the source's own ID (for example `af:i3BTagvt3HbPMx6PN`). |
 | `source` | Where it was published: arXiv, LessWrong, Alignment Forum, Blog, 80,000 Hours or Alignment Newsletter. A post that is on both the Alignment Forum and LessWrong is listed as Alignment Forum. |
 | `title` | Title of the paper or post. |
-| `authors` | Author names, separated by `; `. Forum usernames are replaced by real names where we could match them. |
+| `authors` | Author names, separated by `; `. Forum usernames are replaced by real names where we could match them. Empty for 738 publications, mostly blog posts with no byline. |
 | `date` | Publication date (`YYYY-MM-DD`). Empty for 44 publications with no date. |
-| `url` | Link to the publication. |
+| `url` | Link to the publication. Empty for 13 Alignment Newsletter summaries. |
 | `classifier_score` | The classifier's score between 0 and 1 that this is AI safety research. Everything in the file passed the cutoff (0.8 for the arXiv, 0.65 for the rest). |
 | `area` | Research area, 1 to 9, from k-means on text embeddings. The numbers match the paper. |
 | `area_name` | Name of the area, for example "Mechanistic interpretability". |
@@ -155,7 +155,7 @@ showing the labeler the classifier's score:
 | --- | --- | --- |
 | `corpus.jsonl` | 560,699 | Every scraped item, before filtering, with its text. The columns are listed below. |
 | `meta.json` | | When the corpus was built, the cutoffs, and the number of items per source in each version. |
-| `embedded_items.jsonl` | 30,079 | The items that are in the main or the replication dataset, without their text. Row *i* is row *i* of the embeddings. |
+| `embedded_items.jsonl` | 30,079 | Every item that has an embedding, without its text. Row *i* is row *i* of the embeddings. `in_main` and `in_replication` say which dataset an item is in; 2,144 items are in neither, because they were embedded before the final filter dropped them. |
 | `main_items.jsonl` | 24,197 | A smaller copy of the main dataset (ID, source, date, title), made for the venue figures. |
 | `duplicate_candidates.jsonl` | 805 | Forum and blog posts that may be a write-up of an arXiv paper in the dataset: similar text, a shared author and close dates. |
 | `excluded_from_counts.json` | | The items that are left out of every count: the duplicates among those candidates, and items published after November 30, 2026. The main dataset has 24,197 items, and 23,881 are counted. |
@@ -174,9 +174,10 @@ in the order of `uids.json` (and of `embedded_items.jsonl`):
 | File | What it is |
 | --- | --- |
 | `uids.json` | The `uid` of each embedding row (30,079). |
+| `embed_input.jsonl.gz` | The title and text that were embedded, one row per embedding row. |
 | `emb_jasper.npy` | Jasper embeddings, 30,079 × 2,048, float16. The paper's maps and areas use these. |
-| `emb_specter.npy`, `emb_specter2.npy` | SPECTER and SPECTER2 embeddings (768 dimensions), for the comparison of embedding models and the replication of the 2022 paper. |
-| `embed_input.jsonl.gz` | The text that was embedded, one row per embedding row. |
+| `emb_specter.npy` | SPECTER embeddings (768 dimensions) of the same rows, for the comparison of embedding models and the replication of the 2022 paper. |
+| `emb_specter2.npy` | SPECTER2 embeddings (768 dimensions), for the comparison of embedding models only. It has the first 28,948 rows of `uids.json`, not all 30,079. |
 | `kmeans_labels_jasper.json` | The k-means cluster of every item, for each version of the dataset. `["in_main"]["9"]` are the nine areas of the paper, in the order of the `in_main` rows of `embedded_items.jsonl`. |
 | `maps_main_jasper.json` | The 2D and 3D map positions (UMAP) of the main dataset, and HDBSCAN clusters for comparison. Same row order. |
 | `maps_replication2022_specter.json` | Map positions and five clusters for the replication of the 2022 paper (5,628 items). |
@@ -232,7 +233,7 @@ time that the growth video is drawn from.
 
 We scraped the Alignment Forum, LessWrong, four arXiv categories, 25 lab and safety-org blogs, 80,000 Hours and
 the Alignment Newsletter. A classifier kept the items that are AI safety research. We embedded those with the
-Jasper embedding model and grouped them into nine areas with k-means. The paper describes each step and how we
+Jasper embedding model (`infgrad/Jasper-Token-Compression-600M`) and grouped them into nine areas with k-means. The paper describes each step and how we
 checked the classifier.
 
 ## The landmark papers
