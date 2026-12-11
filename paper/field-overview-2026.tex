@@ -130,37 +130,23 @@ about research publication venues.
 \subsection{Subject Areas}
 \label{ssec:subject-areas}
 
-Through the unsupervised analysis discussed in Sec.~\ref{ssec:pipeline} ($k$-means), we determined
+Through the unsupervised analysis discussed in Sec.~\ref{ssec:pipeline} ($k$-means;~\citealp{Lloyd:1982}), we determined
 that while there is no obvious way of dividing the subject into subareas, if one is to choose a
-division then it should be $k = 9$. This means the following: in unsupervised analysis, the
-\emph{silhouette score} is a measure of how tightly items bunch together, and it ranges from $-1$ to
-$1$. Values near $1$ mean that items tightly cluster into distinct regions, while values near zero
-mean that items are as close to adjacent clusters as they are to their designated cluster---that is,
-the subject is ``continuous'' in some sense. For our analysis of AI safety papers and blog posts, we
-found a silhouette score of $0.069$. This is weak evidence of the idea that there are no hard
+division then it should be $k = 9$. What we mean by this is that the silhouette score of AI safety~\citep{Rousseeuw:1987},
+as determined by our analysis, is low, at $0.069$. This is weak evidence of the idea that there are no hard
 boundaries in AI safety, but it does give some numerical verification of the commonly held belief that
 AI safety is ``pre-paradigmatic'' \citep{Kuhn:1962,Shimi:2021,zeshen:2022}. This might be due to the
 fact that, historically, young fields lack sharp dividing lines until they grow large enough to
 differentiate~\citep{Kuhn:1962,Price:1963,Mullins:1972}.
 
-However, there is still a ``privileged'' number of subareas in AI safety in some sense. For this we
-have to turn to a different metric: the adjusted Rand index (ARI). The ARI tells you how ``stable''
-the groupings of your $k$-means classification are. Its range is $0$ to $1$,\footnote{Actually, the 
-ARI can be negative---its real range is $[-0.5, 1]$. However, one only reaches the lower ARI bound 
-if the groupings are adversarially chosen, so the usual effective range for the ARI is approximately $[0, 1]$.}
-and a score near one means that whenever you run $k$-means on random subsets of your data with $k$ fixed, the same groups
-form every time. That is, each publication gets grouped in with the same items every single time you
-run this classification. This is opposed to an ARI score near $0$, which means that the assignment
-of items to groups is essentially random. Since we can't rely on the silhouette score, or other
-metrics like the inertia,\footnote{The usual way of determining $k$ is to plot the ``inertia'' of
-your classification and then pick $k$ at the ``elbow'' of your graph. However, our graph has no
-discernible elbow, and thus we have to turn to other metrics.} we instead choose $k$ by computing the ARI for
-$k \in \{2, \ldots, 30\}$. The ARI is highest for the smallest values of $k$ and falls as $k$
-grows. This is to be expected, and happens for almost any dataset. Therefore, we stick to the standard
-practice of looking for a local maximum in the ARI to choose $k$. Such a maximum only occurs at $k = 9$.
-The ARI score at $k = 9$ is $0.91$, while the ARI scores at $k = 8$ and $k = 10$ are $0.81$
-and $0.81$, respectively. Thus, if one is to slice up AI safety into discrete clusters, $k = 9$
-is likely the most principled way to do this.
+However, there is still a ``privileged'' number of subareas in AI safety in some sense.
+The standard practice for choosing $k$ in $k$-means is to plot the inertia~\citep{Thorndike:1953}
+of your data and choose $k$ at the ``elbow'' of your graph. Our graph did not have an elbow,
+so instead we used the adjusted Rand index (ARI)~\citep{Hubert:1985} to choose $k$. Concretely, we followed
+the usual convention of picking $k$ to be coincident with the local maximum
+of the ARI. This turned out to be $k = 9$, which had an ARI of $0.91$, with $k = 8$ and $k = 10$
+having ARIs of $0.81$. Thus, $k = 9$ seems to be the most principled choice of $k$ for our
+$k$-means analysis.
 
 Now to broadly frame the rest of this discussion. AI safety \emph{research} is broadly divided into
 \emph{technical work} and \emph{policy work}. Technical work is concerned with trying to make AI
@@ -616,10 +602,9 @@ in this paper. More specifically, we did the following.
         (the title, a blank line, and the first $3{,}000$ characters for everything else), and
         embeds it as a vector in a $2{,}048$-dimensional space. This embedder is the best small-model embedder we found, 
         as shown in Sec.~\ref{ssec:verification}.
-        \item \textbf{Cluster the data using $k$-means.} We used the $k$-means procedure to
-        cluster the data ($10$ runs with independent seeds). We swept $k = 2, \ldots, 30$ to 
-        find the most accurate value of $k$, and by the ARI criterion referenced earlier,
-        deduced that $k = 9$ is the most accurate.
+        \item \textbf{Cluster the data using $k$-means.} We used the $k$-means procedure with $k = 9$ to
+        cluster the data, keeping the best of $10$ random initializations. To choose $k$, we ran
+        $k$-means $100$ more times for each $k$ (see Sec.~\ref{ssec:verification}).
         \item \textbf{Run various analyses on the data to draw inferences from it.}
         \begin{enumerate}
             \item \textbf{Label the clusters.} We used Opus to draw $\sim 20$ samples from each
@@ -699,14 +684,10 @@ read the same text Jev saw (the abstract for papers, the first $3{,}000$ charact
 provided its verdict without seeing Jev's score. Jev ranks the items almost exactly as Opus does
 (AUC $= 0.996$ on the arXiv) at a tiny fraction of the cost (about \$$20$ for all $560{,}678$ raw items),
 and thus we chose it as our classifier. Using Jev presents another choice to make: where to place
-the probability cutoff. For reference, Jev is a classifier that outputs a probability score for a
-binary classification---in our case, it was a distribution over the statement, ``This paper or post
-is AI alignment / AI safety research,'' being true or false. We chose the cutoff probability to best
+the probability cutoff. We chose the cutoff probability to best
 balance precision and recall, as shown in Fig.~\ref{fig:X2}.
-Jev is not perfect at these cutoffs. For arXiv papers from 2024 onward, $82\%$ of the papers
-that Jev keeps are AI safety according to Opus (the precision), and Jev keeps $82\%$ of the papers
-that Opus calls AI safety (the recall). For arXiv papers before 2024, the precision is $65\%$ and
-the recall is $53\%$. The AUC is high mostly because the arXiv is full of ordinary machine learning
+Jev is not perfect at these cutoffs. For arXiv papers from 2024 onward, Jev's precision and recall against the Opus labels are
+both $82\%$. For arXiv papers before 2024, the precision is $65\%$ and the recall is $53\%$. The AUC is high mostly because the arXiv is full of ordinary machine learning
 papers, which are easy to reject.
 
 \begin{figure}[!tb]
@@ -738,9 +719,7 @@ Concretely, raising the arXiv cutoff from $0.8$ to $0.9$, and leaving the other
 cutoff the same ($0.65$), lowers the arXiv's percentage of 2026
 publications from $70\%$ to $60\%$ (and the field's growth rate from $61\%$ to $53\%$ per year).
 
-Finally, the choice of $k$ in $k$-means. As discussed in Sec.~\ref{ssec:subject-areas},
-the metrics of silhouette score and inertia were uninformative for our data, so
-we instead chose $k$ using the adjusted Rand index. For each $k$ from $2$ to $30$, we ran
+Finally, the choice of $k$ in $k$-means. For each $k$ from $2$ to $30$, we ran
 $k$-means on $100$ random subsets of the data ($80\%$ of the publications each) and averaged the ARI
 over every pair of runs. The ARI falls steadily as $k$ grows, from $0.98$ at $k = 2$ to $0.61$ at
 $k = 30$, with one exception: $k = 9$ scores $0.91$, while $k = 8$ and $k = 10$ both score $0.81$.
